@@ -1,0 +1,265 @@
+{
+ "dur": 321.84,
+ "wins": [
+  3.8,
+  2.4,
+  2.4,
+  2.4,
+  2.4
+ ],
+ "m": [
+  10.2,
+  25.85,
+  38.16,
+  48.55,
+  55.37,
+  65.79,
+  81.89,
+  97.27,
+  108.94,
+  118.33,
+  135.47,
+  147.23,
+  158.06,
+  168.97,
+  181.43,
+  191.75,
+  201.64,
+  214.36,
+  226.58,
+  241.81,
+  259.33,
+  269.72,
+  288.98,
+  307.15
+ ],
+ "div": [
+  [
+   7.8,
+   "06.12",
+   "PANEN PERTAMA DIMULAI"
+  ],
+  [
+   79.49,
+   "06.20",
+   "CEK HITUNG"
+  ],
+  [
+   94.87,
+   "06.24",
+   "JURUS MENGHITUNG"
+  ],
+  [
+   166.57,
+   "06.33",
+   "PANEN TEPAT"
+  ],
+  [
+   239.41,
+   "06.44",
+   "VOTING KEBUN"
+  ]
+ ],
+ "flash": [
+  [
+   127.67,
+   131.07
+  ],
+  [
+   234.26,
+   237.66
+  ],
+  [
+   280.98,
+   284.58
+  ]
+ ],
+ "posters": [
+  [
+   131.57,
+   134.17,
+   "SATU TOMAT, SATU ANGKA"
+  ],
+  [
+   285.08,
+   287.68,
+   "ANGKA TERAKHIR = JUMLAH"
+  ]
+ ],
+ "subs": [
+  [
+   10.2,
+   "Garden open: polybags number 1 to 10!"
+  ],
+  [
+   17.11,
+   "Polybags 1 to 10, lined up neatly!"
+  ],
+  [
+   25.85,
+   "23 tomatoes... wait, 27 earlier?"
+  ],
+  [
+   38.16,
+   "Two different numbers? Something's off!"
+  ],
+  [
+   48.55,
+   "Count again slowly, one more time!"
+  ],
+  [
+   55.37,
+   "I buy mine ready-made. But this is fun!"
+  ],
+  [
+   65.79,
+   "Hmph! My fingers are slow, not me!"
+  ],
+  [
+   71.6,
+   "Not my fault, my eyes are too honest!"
+  ],
+  [
+   81.89,
+   "Counting is about nothing skipped!"
+  ],
+  [
+   97.27,
+   "Move one tomato, say one number!"
+  ],
+  [
+   108.94,
+   "One, two, three... until the basket ends!"
+  ],
+  [
+   118.33,
+   "The last number you say IS the amount!"
+  ],
+  [
+   135.47,
+   "Polybag number = address. Count = amount!"
+  ],
+  [
+   147.23,
+   "No counting, no amount. Not vibes!"
+  ],
+  [
+   158.06,
+   "The honest last number holds it!"
+  ],
+  [
+   168.97,
+   "Okay... I skipped some and doubled some!"
+  ],
+  [
+   181.43,
+   "Sticker: move one, say one, last = total!"
+  ],
+  [
+   191.75,
+   "Next week: two judges, one garden!"
+  ],
+  [
+   201.64,
+   "Fine! Slowly, one by one. For real!"
+  ],
+  [
+   214.36,
+   "Last polybag number? And last count shows?"
+  ],
+  [
+   226.58,
+   "Number 10. Last count shows the amount!"
+  ],
+  [
+   241.81,
+   "Sounds simple, but it saves the harvest!"
+  ],
+  [
+   248.45,
+   "At 6.40: basket exactly 24!"
+  ],
+  [
+   259.33,
+   "Garden vote: 57% skipped, 43% doubled!"
+  ],
+  [
+   269.72,
+   "Your basket yesterday: 24, exact!"
+  ],
+  [
+   288.98,
+   "Slow but careful wins. Skips lead!"
+  ],
+  [
+   307.15,
+   "Tomorrow: fractions, half a spoon!"
+  ]
+ ],
+ "bursts": [
+  [
+   169.07,
+   171.27
+  ],
+  [
+   259.53,
+   262.53
+  ]
+ ],
+ "quiz": [
+  298.95,
+  306.45
+ ],
+ "end": [
+  316.84,
+  317.04,
+  319.34,
+  320.34
+ ],
+ "ma": [
+  213.36,
+  214.36
+ ],
+ "voff": 0.42,
+ "d": [
+  14.4,
+  11.064,
+  9.144,
+  5.568,
+  9.168,
+  12.096,
+  8.928,
+  10.416,
+  8.136,
+  8.04,
+  10.512,
+  9.576,
+  6.912,
+  11.208,
+  9.072,
+  8.64,
+  11.472,
+  10.968,
+  6.384,
+  13.824,
+  9.144,
+  9.96,
+  8.568,
+  8.088
+ ],
+ "intro": [
+  [
+   0.15,
+   4.2
+  ],
+  [
+   4.5,
+   7.6
+  ]
+ ],
+ "photos": [
+  0,
+  7,
+  20
+ ]
+}

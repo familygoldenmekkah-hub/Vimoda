@@ -34,6 +34,31 @@
 
 ## Riwayat ringkas
 
+- 2026-11-29 — VIDEO 22 rev25 (TEXT-LAYOUT ENGINE + FADE SEQUENCER): pemilik
+  menemukan 3 kesalahan fatal pada rev24 - (1) teks saling menimpa:
+  scap scene (y≈1670) vs subtitle (y≈1580) tampil bersamaan, qnote/qcta
+  bertumpuk saat kuis; (2) teks terlalu bawah: sub bottom:300px,
+  scap bottom:13%, qcta bottom:150px - semua di dalam zona UI sosmed
+  ±430px bawah; (3) fade in/out tak sinkron: sub crossfade 0.18s (dua
+  teks di slot sama), line baru 0.5s vs lama 0.65s. Perbaikan:
+  ZONA AMAN TikTok (semua teks berakhir < y1490; anchor baru bottom
+  440/470/545px; teks internal SVG scene dinaikkan di atas y1340);
+  ARBITER ZONA BAWAH (satu teks per zona: scene-cap/flash-notes/
+  quiz-note mengalahkan subtitle total); FADE SEQUENCER tanpa silang
+  (line lama hilang 0.24s -> baru mulai +0.3s; subtitle hand-off tepat
+  di batas beat; flash keluar serentak tanpa ghost). QA + fontcheck OK;
+  render ulang penuh; file: AKIOMIDA_VIDEO22_RP_916.mp4 (download/).
+- 2026-11-28 — VIDEO 22 "PANEN PERTAMA: Bilangan di Kebun (Teknik Menghitung)" selesai:
+  rombak total KEDUA desain per penolakan pemilik (GLOW v3 dinilai gagal:
+  masih kotak-kotak + gambar di-zoom) → sistem desain CAIR v4
+  (otak/DESAIN-CAIR.md): NON-KOTAK (nol bubble/kartu/panel; teks melayang
+  + lingkaran + blob organik) dan NON-ZOOM (NOL raster; semua digambar
+  SVG native 1080x1920; QA memblok <img>/data:image/backdrop-filter).
+  Dunia baru: kebun tomat, 5 chara. Bahan: teknik menghitung (geser satu
+  = ucap satu; angka terakhir = jumlah; nomor polybag = alamat). Voice
+  24 klip 5 suara; 3 komposisi SVG dunia; 2 poster tipografi; 3 diagram
+  lingkaran/blob; kuis 2 soal + 8 lingkaran; QA OK + fontcheck OK;
+  9:16 SAJA. File: AKIOMIDA_VIDEO22_RP_916.mp4 + thumbnail (download/).
 - 2026-11-25 10:50 — rev3 sistem saraf dua lapis: (1) eksperimen denyut
   15 menit memberi bukti keras batas platform ("96 daily executions exceeds
   limit 3, excess triggers will be ignored"); (2) sebagai jawabannya, layer

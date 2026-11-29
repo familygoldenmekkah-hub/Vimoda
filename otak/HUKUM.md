@@ -24,14 +24,15 @@ deskripsi/tombol/UI media sosial saat diposting:
 
 Verifikasi visual smoke frame wajib sebelum render penuh.
 
-## L4 - DESAIN GLOW v3 WAJIB (rombak total per penolakan pemilik 2026-11-28)
+## L4 - DESAIN CAIR v4 WAJIB (rombak total kedua per penolakan pemilik)
 
-Pemilik menilai desain PAGI CERIA 1/10 dan memerintahkan rombak total.
-Hukum baru: semua episode memakai sistem desain GLOW v3
-(`otak/DESAIN-GLOW.md`) - gradien hidup + blob bokeh, bubble glassmorphism,
-4 hero scene sinematik AI, bar progres cerita, palet plum-coral-mint-emas.
-Larangan: permukaan datar membosankan, panel gelap pekat. Tolakan desain
-pemilik = rombak total bahasa visual, bukan perbaikan permukaan.
+Pemilik menolak GLOW v3 (video 21) karena masih kotak-kotak dan gambar
+di-zoom jadi jelek. Hukum baru: semua episode memakai sistem desain CAIR
+v4 (`otak/DESAIN-CAIR.md`) - NON-KOTAK (nol bubble/kartu/panel persegi,
+teks melayang + lingkaran + blob organik) dan NON-ZOOM (nol raster, semua
+digambar native 1080x1920 vektor/tipografi, tanpa Ken Burns). QA wajib
+memblok engine dengan <img>, data:image, atau backdrop-filter. GLOW v3
+dicoret dari hukum.
 
 ## Hukum pendukung yang aktif otomatis
 

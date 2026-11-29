@@ -81,3 +81,30 @@
 [portrait] 9720/11027 frame, 3273.9s, avg 337 ms/frame
 [portrait] 9840/11027 frame, 3321.8s, avg 338 ms/frame
 [portrait] 9960/11027 frame, 3367.4s, avg 338 ms/frame
+[portrait] 10080/11027 frame, 3411.3s, avg 338 ms/frame
+[portrait] 10200/11027 frame, 3458.7s, avg 339 ms/frame
+[portrait] 10320/11027 frame, 3510.6s, avg 340 ms/frame
+[portrait] 10440/11027 frame, 3559.4s, avg 341 ms/frame
+[portrait] 10560/11027 frame, 3601.4s, avg 341 ms/frame
+[portrait] 10680/11027 frame, 3645.6s, avg 341 ms/frame
+[portrait] 10800/11027 frame, 3685.9s, avg 341 ms/frame
+[portrait] 10920/11027 frame, 3728.9s, avg 341 ms/frame
+[portrait] SELESAI 11027 frame (0..11026) dalam 3760.8s = 341 ms/frame
+nol emoji: engine bersih (hanya Dibaca v-v yang boleh)
+ilustrasi AI ok: 5 meme + hero scene GLOW (total 9 embed)
+4 ilustrasi dunia SVG ok (papan resep, takaran, dobel, voting)
+teks dialog 60px (2x lipat dari 30px) kedua orientasi ok
+tempo baca ok: 24 bubble, jeda >= 2.8 s
+papan misi 2 soal utuh + 8 kartu bantu ok
+stempel jam realistis 19.12 -> 19.58 malam dapur ok
+konsistensi waktu ok: semua stempel malam dapur 19.xx-20.xx nyambung kartu
+subtitle: 36 beat, tempo proporsional >= max(1.7s, len/17), jeda >= 1.7s ok
+[portrait] semua teks >= 24px ok
+audio ok: 367.58 s (TM.dur 367.58)
+durasi portrait ok: 367.57 s
+portrait: 24 frame sampling tidak kosong
+thumbnail portrait ok (281 KB)
+caption21.txt: bersih (1906 karakter)
+naskah21.md: bersih (5195 karakter)
+QA OK
+EXIT=0
