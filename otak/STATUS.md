@@ -34,6 +34,27 @@
 
 ## Riwayat ringkas
 
+- 2026-11-29 — REV27 ANIM v6 "BLOCKY SERIAL FILM" (perintah pemilik:
+  "kaya gaya roblox, banyak aksinya keliatan karakter, terasa seperti
+  serial film"). Hukum L7 baru (otak/DESAIN-ANIM.md): makhluk berbadan
+  blok ala Roblox ber-outline putih (torso, dua lengan, dua kaki), kepala
+  blok mengambang ber-gap tengkuk (L5 tetap: nol fitur rupa, nol leher),
+  AKSI KAYA wajib (siklus jalan kaki-lengan, angkut properti di atas
+  kepala, set-down squat, menunjuk, membuang dengan ayunan lengan,
+  celetuk stempel, lompat sorak), film dipecah SHOT wide/medium/close
+  dengan CUT kamera ala serial film (min 3 shot). Implementasi: rig baru
+  mkBlocky/tickBlocky/shotCam di frag_film.js + frag_film_b.js; FILM1
+  LAPAK 4 shot (BEM-NAD-DANI berjalan membawa kursi di atas kepala,
+  set-down squat, kursi berpop, badge 180 + sorak), FILM2 BALAI 4 shot
+  (NAD menunjuk angka terbang, KAMU menyusuri dan MEMBUANG kursi retak
+  satu per satu, stempel diceletukkan + sorak), FILM3 VOTING 3 shot
+  (jalan ke sisi blob, angkat lengan gestur vote, sorak pemenang).
+  Bug ditemukan dan diperbaiki saat smoke: offset indeks rig (properti
+  scene tertukar bagian makhluk), skala rig tak tersambung (k=1 vs 1.9),
+  torso menimpa kaki (pinggul), kepala menimpa torso (rumus gap), cabang
+  else menangkap makhluk yang belum masuk (kursi hantu), papan VOTING
+  terdorong watermark oleh kamera S2, judul PAPAN BALAI terpotong di S3
+  (fade-out sebelum cut). QA + fontcheck OK.
 - 2026-11-29 — REV26 ANIM v5 "SMOOTH FILM" + HUKUM MAKHLUK (dua perintah baru
   pemilik): animasi wajib smooth ala film Doraemon/Upin Ipin (gerak kontinu
   per frame, hop ber-arc + squash-stretch, anticipation, overshoot backOut,

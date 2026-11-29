@@ -266,9 +266,10 @@ requires = ("SEMUA HARUS TERHITUNG", "BILANGAN DI ACARA SEKAMPUNG",
             "ZONA AMAN TikTok", "tanpa crossfade", "tidak pernah tampil bersamaan",
             "caption sinematik",
             # rev26 ANIM v5 smooth film + L5 makhluk kepala mengambang
-            "ANIM v5", "KEPALA MENGAMBANG", "NOL FITUR RUPA MAKHLUK",
-            "FILMBUILD", "backOut", "springK", "hopPose",
-            "mkChara", "tickChara", "buildFilm1", "buildFilm2", "buildFilm3",
+            "ANIM v6", "KEPALA MENGAMBANG", "NOL FITUR RUPA MAKHLUK",
+            "BLOCKY", "SERIAL FILM", "FILMBUILD", "backOut", "springK",
+            "mkBlocky", "tickBlocky", "shotCam", "walkPhase",
+            "buildFilm1", "buildFilm2", "buildFilm3",
             "LAYAK PAKAI: 96", "BESOK: PAPAN HARGA LAPAK")
 for r in requires:
     if r not in eng_scan:

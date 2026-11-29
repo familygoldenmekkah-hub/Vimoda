@@ -42,3 +42,19 @@
    (stagger), aksi menjawab isi kalimat yang sedang bersuara, dan ada
    SATU puncak kecil (stamp/pop) di tiap film supaya seru seperti film,
    bukan pajangan.
+
+## L7 - BLOCKY SERIAL FILM (perintah pemilik 2026-11-29, rev27)
+
+1. Makhluk berbadan BLOCKY ala Roblox: torso blok membulat, dua lengan
+   blok, dua kaki blok - SEMUA ber-outline putih, NOL fitur rupa.
+2. Kepala tetap KEPALA MENGAMBANG: blok membulat melayang dengan GAP
+   leher di atas torso (nol leher, nol fitur rupa), aksesor di atasnya.
+3. AKSI DALAM MENDAPATKAN: berjalan dengan siklus kaki-lengan bergantian
+   (phase kontinu), membawa properti di atas kepala, set-down dengan
+   squat, menunjuk objek, membuang properti dengan ayunan lengan, celetuk
+   stempel, lompat sorak. Dilarang makhluk berdiri diam tanpa aksi lebih
+   dari 2 detik - selalu ada bob, napas, atau gestur.
+4. Film dibagi SHOT ala serial film: wide/medium/close dengan CUT kamera
+   (hard cut antar shot), kamera mengikuti aksi. Minimum 3 shot per film.
+5. Dialog tetap suara + line cerita; film memperlihatkan aksi yang
+   MENJAWAB kalimat yang sedang bersuara.

@@ -57,3 +57,12 @@ gerak kontinu per frame, hop ber-arc + squash-stretch, anticipation,
 overshoot, follow-through, kamera dolly per scene, gerak sekunder
 (bendera, bayangan, ambien). Dilarang scene diam total lebih dari 0.5
 detik. Rujukan: otak/DESAIN-ANIM.md.
+
+## L7 - BLOCKY SERIAL FILM (perintah pemilik 2026-11-29)
+
+Makhluk berbadan blok ala Roblox (torso, dua lengan, dua kaki ber-outline)
+dengan kepala blok mengambang ber-gap leher - tetap nol fitur rupa dan nol
+leher. Banyak AKSI: siklus jalan, angkut di atas kepala, squat set-down,
+menunjuk, buang, celetuk, lompat sorak; film dipecah SHOT wide/medium/
+close dengan cut kamera ala serial film (min. 3 shot per film). Rujukan:
+otak/DESAIN-ANIM.md L7.
