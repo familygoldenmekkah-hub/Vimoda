@@ -101,3 +101,5 @@ hidup berdampingan dengan katalog topik di atas.
   di `otak/INBOX/` dalam hitungan detik (refleks otomatis).
 
 Aktivasi sinkron sudah dilakukan; setiap kegiatan produksi otomatis ter-push.
+35. MAKHLUK tanpa wajah: nol mata, hidung, mulut, dan leher; bentuk resmi kepala mengambang dengan bayangan tanah sendiri; identitas dari warna cast dan aksesor di atas kepala (otak/DESAIN-ANIM.md L5, QA memblokir kata wajah).
+36. ANIMASI SMOOTH FILM ala Doraemon dan Upin Ipin: gerak kontinu per frame, hop ber-arc dengan squash-stretch, anticipation, overshoot backOut, follow-through, kamera dolly, gerak sekunder; dilarang scene diam total lebih dari 0.5 detik (otak/DESAIN-ANIM.md L6).

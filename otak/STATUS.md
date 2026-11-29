@@ -34,6 +34,23 @@
 
 ## Riwayat ringkas
 
+- 2026-11-29 — REV26 ANIM v5 "SMOOTH FILM" + HUKUM MAKHLUK (dua perintah baru
+  pemilik): animasi wajib smooth ala film Doraemon/Upin Ipin (gerak kontinu
+  per frame, hop ber-arc + squash-stretch, anticipation, overshoot backOut,
+  follow-through, kamera dolly, gerak sekunder, dilarang scene diam total
+  lebih dari 0.5 detik) dan SETIAP MAKHLUK tanpa mata/hidung/mulut, tanpa
+  leher: KEPALA MENGAMBANG (kepala blob ber-outline putih di atas bayangan
+  tanah sendiri, identitas dari warna cast + aksesor atas kepala). Hukum
+  tercatat di otak/DESAIN-ANIM.md (L5-L6) + otak/HUKUM.md + lawbook README.
+  Implementasi VIDEO 23: frag_film.js baru (mkChara/tickChara/hopPose,
+  backOut/springK) - 3 momen dunia jadi FILM PENUH: FILM1 LAPAK (tenda
+  bernapas, bendera kibar multi-sine, 10 kursi jatuh stagger backOut, BEM/
+  NAD/DANI melompat masuk ber-arc, badge 180 pop + ledakan dot), FILM2
+  BALAI (90/20 terbang ber-arc, 110 overshoot + ring denyut, 4 kursi retak
+  disorok keluar, stempel LAYAK 96 squash+wiggle), FILM3 VOTING (blob
+  elastis, suara menghitung naik 0 ke 55/45, kepala mengambang di atas
+  blob, teaser stamp). Avatar line cerita juga diberi bob hidup. QA baru:
+  kata mata/hidung/mulut/leher/wajah DIBLOK di engine. QA + fontcheck OK.
 - 2026-11-29 — VIDEO 23 "SEMUA HARUS TERHITUNG: Bilangan di Acara Sekampung"
   (bahan naskah drama Yuyanaka "Yusuha", tema kenapa manusia butuh bilangan):
   dunia BARU lapangan kampung menjelang makan bersama (lapak, tenda, kursi

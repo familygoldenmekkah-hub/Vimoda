@@ -31,14 +31,17 @@ function renderSub(t, zoneBusy){
    intro film (judul + produksi) ---------- */
 const PHOTOS=TM.photos;
 const SCENEW=PHOTOS.map(i=>[TM.m[i]-0.15,TM.m[i]+TM.d[i]+2.3]);
+/* ANIM v5: momen dunia = FILM PENUH (kepala mengambang hukum L5,
+   gerak kontinu per frame - otak/DESAIN-ANIM.md L5/L6) */
 const SCENES=PHOTOS.map((i,k)=>{
   const m=MSGS[i];
   const el=document.createElement('div');
   el.className='scn';
-  el.innerHTML=SVGS[m.svg]()
+  const F=window.FILMBUILD[k](m);
+  el.innerHTML=F.html
     +'<div class="scap">'+m.cap+'</div>';
   document.getElementById('scenes').appendChild(el);
-  return {el,scap:el.querySelector('.scap'),win:SCENEW[k]};
+  return {el,scap:el.querySelector('.scap'),win:SCENEW[k],tick:F.mount(el)};
 });
 const POSTERS=TM.posters.map(p=>{
   const el=document.createElement('div');
@@ -138,6 +141,7 @@ function renderFrame(t){
       L.el.style.opacity=k.toFixed(3);
       L.el.style.transform=`translateY(${((1-k)*36+drift).toFixed(1)}px) scale(1)`;
       if(L.ul) L.ul.style.width=(k*Math.min(W*0.46,420)).toFixed(0)+'px';
+      if(L.av) L.av.style.transform=`rotate(${(Math.sin(t*2.1+i)*4).toFixed(2)}deg) translateY(${(Math.sin(t*1.6+i*1.3)*3).toFixed(1)}px)`;
     }else if(!covered&&i===cur-1){
       const kOut=seg(t,TM.m[i+1],0.24);
       L.el.style.opacity=(1-kOut).toFixed(3);
@@ -159,6 +163,8 @@ function renderFrame(t){
     const kOut=clamp(1-seg(t,win[1]-0.55,0.3),0,1);
     sc.scap.style.opacity=(k1*kOut).toFixed(3);
     sc.scap.style.transform=`translateY(${(18*(1-k1)).toFixed(1)}px)`;
+    /* ANIM v5: film bergerak kontinu selama window terbuka */
+    if(sc.tick){ sc.tick(t-win[0]); }
   }
   /* poster sinematik + intro film */
   const POSTALL=POSTERS.concat([

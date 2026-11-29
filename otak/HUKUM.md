@@ -42,3 +42,18 @@ dicoret dari hukum.
   gabungan kata buatan dilarang permanen (hukum rev20)
 - Bahasa sopan, nol emoji, tanpa em dash, soft selling, teaser tanpa
   kata follow/subscribe (aturan 25, 32, 39, 40)
+
+## L5 - HUKUM MAKHLUK (perintah pemilik 2026-11-29)
+
+Setiap makhluk TANPA mata, hidung, mulut; TANPA leher: KEPALA MENGAMBANG
+(kepala blob di atas bayangan tanah). Identitas dari warna cast + aksesor
+atas kepala, bukan wajah. QA memblokir kata mata/hidung/mulut/leher/wajah
+di engine. Rujukan: otak/DESAIN-ANIM.md.
+
+## L6 - ANIM SMOOTH FILM (perintah pemilik 2026-11-29)
+
+Animasi wajib smooth ala film (acuan pemilik: Doraemon, Upin & Ipin):
+gerak kontinu per frame, hop ber-arc + squash-stretch, anticipation,
+overshoot, follow-through, kamera dolly per scene, gerak sekunder
+(bendera, bayangan, ambien). Dilarang scene diam total lebih dari 0.5
+detik. Rujukan: otak/DESAIN-ANIM.md.

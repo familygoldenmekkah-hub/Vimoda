@@ -167,7 +167,10 @@ banned = ("Jangan", "FOLLOW", "SUBSCRIBE", "IKUTI", "Kaisar", "\u2014", "\u2013"
           "06.50", "06.52", "06.54", "06.58",
           # kebersihan rev25: anchor zona lama tetap terlarang
           "bottom:300px", "bottom:270px", "bottom:150px", "bottom:13%",
-          "bottom:225px")
+          "bottom:225px",
+          # rev26 L5 hukum makhluk: nol fitur wajah
+          "mata", "MATA", "hidung", "HIDUNG", "mulut", "MULUT",
+          "leher", "LEHER", "wajah", "WAJAH")
 for b in banned:
     if b in eng_scan:
         fail(f"DILARANG ada di engine: {b!r}")
@@ -261,7 +264,12 @@ requires = ("SEMUA HARUS TERHITUNG", "BILANGAN DI ACARA SEKAMPUNG",
             "TEXT-LAYOUT ENGINE", "FADE SEQUENCER", "ARBITER ZONA BAWAH",
             "bottom:440px", "bottom:470px", "bottom:545px",
             "ZONA AMAN TikTok", "tanpa crossfade", "tidak pernah tampil bersamaan",
-            "caption sinematik")
+            "caption sinematik",
+            # rev26 ANIM v5 smooth film + L5 makhluk kepala mengambang
+            "ANIM v5", "KEPALA MENGAMBANG", "NOL FITUR RUPA MAKHLUK",
+            "FILMBUILD", "backOut", "springK", "hopPose",
+            "mkChara", "tickChara", "buildFilm1", "buildFilm2", "buildFilm3",
+            "LAYAK PAKAI: 96", "BESOK: PAPAN HARGA LAPAK")
 for r in requires:
     if r not in eng_scan:
         fail(f"WAJIB ada di engine: {r!r}")
