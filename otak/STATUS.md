@@ -34,6 +34,21 @@
 
 ## Riwayat ringkas
 
+- 2026-11-29 — VIDEO 23 "SEMUA HARUS TERHITUNG: Bilangan di Acara Sekampung"
+  (bahan naskah drama Yuyanaka "Yusuha", tema kenapa manusia butuh bilangan):
+  dunia BARU lapangan kampung menjelang makan bersama (lapak, tenda, kursi
+  bernomor, papan balai); chara BEM (arc tsun-dere kira-kira vs terhitung,
+  F4), NAD (daftar teliti), PAK RAH (neraca sembako), DANI (data & verifikasi
+  rumor), KAMU (empati semua kebagian, F8), AKUN KAMPUNG PUSAT. Ledger fakta
+  terverifikasi: 180 warga; beras 30 kg, ayam 20 kg, air 200 botol; kursi
+  150 vs 180 kurang 30; 90+20=110; sortasi layak 96; jarak 3 meter; rumor
+  300 vs data 180 selisih 120; voting 55/45. Kuis: 110-96=14 dan 300-180=120.
+  PENERAPAN KELIMA Formula Dialog F1-F8. Engine CAIR v4 + rev25 (zona aman,
+  arbiter, fade sequencer) + perbaikan baru: SVG gradient fill diganti SOLID
+  dua lapis (paint server url(#id) gagal render di headless Chromium halaman
+  besar - ditemukan saat smoke balai), judul flash dipatok SATU BARIS agar
+  tidak menimpa subtitle EN, grid kuis diturunkan top:660px agar tak menabrak
+  baris soal. QA + fontcheck OK; file: AKIOMIDA_VIDEO23_RP_916.mp4.
 - 2026-11-29 — VIDEO 22 rev25 (TEXT-LAYOUT ENGINE + FADE SEQUENCER): pemilik
   menemukan 3 kesalahan fatal pada rev24 - (1) teks saling menimpa:
   scap scene (y≈1670) vs subtitle (y≈1580) tampil bersamaan, qnote/qcta

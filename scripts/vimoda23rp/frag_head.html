@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+/* ---------- SEMUA HARUS TERHITUNG (VIDEO 23) - SISTEM DESAIN CAIR v4
+   (otak/DESAIN-CAIR.md, rombak total KEDUA per penolakan pemilik:
+   "masih kotak-kotak + gambar di-zoom jadi jelek").
+   DUA HUKUM POKOK:
+   1. NON-KOTAK - nol wadah obrolan, nol kartu, nol panel, nol kotak.
+      Line cerita = label pembicara + teks besar MELAYANG dengan glow
+      putih lembut; penanda pakai LINGKARAN, titik, dan lengkung organik.
+   3. TEXT-LAYOUT ENGINE + FADE SEQUENCER (rev25 per inspeksi pemilik:
+      teks menimpa teks, teks terlalu bawah ketutup deskripsi sosmed,
+      fade in/out kecepatan tak sinkron): ZONA AMAN TikTok - semua teks
+      berakhir di atas y=1490 (bottom 430px dikosongkan); SATU teks per
+      zona bawah (arbiter: scene-cap/flash-notes/quiz-note mengalahkan
+      subtitle); FADE SEQUENCER tanpa silang - teks lama SELESAI hilang
+      (0.24s) sebelum teks baru mulai muncul (+0.3s), subtitle hand-off
+      tepat di batas beat tanpa crossfade.
+   2. NON-ZOOM - NOL RASTER: tidak ada tag gambar raster, tidak ada
+      base64 gambar, tanpa efek zum. SEMUA visual digambar NATIVE 1080x1920
+      (SVG vektor + bentuk CSS + tipografi) - ketajaman penuh.
+   Format: caption sinematik ala motion-poster - satu line fokus besar di
+   tengah, pesan lama memudar ke atas; momen dunia = komposisi vektor
+   full-bleed (tenda lapak, kursi bernomor, papan balai, blob voting);
+   progres 5 TITIK BULAT; kuis angka dalam LINGKARAN; endcard lingkaran
+   mark. Palet lapangan kampung siang: krem #FFF6E8, teks hijau-arat
+   #2E3A28, aksen coral #F0417C, mint #2FBF8F, langit #3D8BE8, emas
+   #B87503. Materi: KENAPA MANUSIA BUTUH BILANGAN di acara sekampung -
+   jumlah, berat, ukuran, waktu, pencatatan; cek sumber sebelum kaget;
+   terhitung supaya semua kebagian (bahan naskah drama Yuyanaka
+   "Yusuha"). Formula Dialog AKIOMIDA v1 F1-F8. voice acting 24 klip,
+   TEXT-LAYOUT ENGINE + FADE SEQUENCER rev25. Produksi 9:16 SAJA
+   (L1 revisi). ---------- */
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:100%;height:100%;overflow:hidden;
+  font-family:'Poppins','Noto Color Emoji','DejaVu Sans','Noto Sans SC',sans-serif;
+  -webkit-font-smoothing:antialiased}
+body{background:#FFF6E8}
+/* ladang warna organik (radial-gradient raksasa, drift pelan, tanpa
+   filter blur berat - tepi sudah lembut) */
+#sky{position:absolute;inset:0;overflow:hidden;z-index:0}
+.field{position:absolute;border-radius:50%;will-change:transform;opacity:.72}
+#dots{position:absolute;inset:0}
+.dot{position:absolute;border-radius:50%;will-change:transform,opacity}
+.leaf{position:absolute;will-change:transform,opacity}
+/* progres: 5 TITIK BULAT (bukan bar) */
+#prog{position:absolute;top:44px;left:0;right:0;display:flex;justify-content:center;
+  gap:16px;z-index:30}
+.pd{width:18px;height:18px;border-radius:50%;background:rgba(46,58,40,.14);
+  position:relative;overflow:hidden}
+.pf{position:absolute;inset:0;border-radius:50%;
+  background:linear-gradient(135deg,#F0417C,#FFC94D);
+  transform:scale(0);will-change:transform}
+#wm{position:absolute;top:70px;left:0;right:0;text-align:center;z-index:30;
+  color:rgba(46,58,40,.5);font-weight:800;letter-spacing:.34em;text-indent:.34em;
+  font-size:26px}
+/* line cerita: LABEL + TEKS MELAYANG (nol wadah) */
+#lines{position:absolute;inset:0;z-index:10}
+.ln{position:absolute;left:64px;right:64px;text-align:center;opacity:0;
+  will-change:transform,opacity}
+.lnav{width:62px;height:62px;border-radius:50%;display:inline-block;
+  vertical-align:middle;margin-bottom:10px}
+.llab{display:block;font-size:30px;font-weight:800;letter-spacing:.16em;
+  text-indent:.16em;margin-top:4px}
+.ltx{margin-top:14px;font-size:54px;font-weight:800;line-height:1.26;color:#2E3A28;
+  text-shadow:0 2px 0 #FFFFFF,0 0 22px rgba(255,255,255,.9),0 0 46px rgba(255,255,255,.65),
+  0 12px 34px rgba(90,80,60,.14)}
+.ltx.you{color:#F0417C}
+.ltx.gold{color:#B87503}
+.lul{height:6px;width:0;margin:16px auto 0;border-radius:3px;will-change:width}
+.act{font-style:italic;font-weight:700;color:rgba(90,80,70,.62)}
+/* momen dunia: SVG vektor NATIVE full-bleed (nol raster, nol bingkai) */
+#scenes{position:absolute;inset:0;z-index:20}
+.scn{position:absolute;inset:0;opacity:0;will-change:opacity,transform}
+.scn svg{position:absolute;inset:0;width:100%;height:100%}
+.scap{position:absolute;left:64px;right:64px;bottom:470px;text-align:center;
+  font-size:46px;font-weight:800;line-height:1.3;color:#2E3A28;
+  text-shadow:0 2px 0 #FFFFFF,0 0 24px rgba(255,255,255,.95),0 0 50px rgba(255,255,255,.7);
+  will-change:opacity,transform}
+/* poster sinematik: gradien + tipografi raksasa + lengkung organik */
+#posters{position:absolute;inset:0;z-index:25}
+.pst{position:absolute;inset:0;opacity:0;will-change:opacity,transform}
+.pst svg{position:absolute;inset:0;width:100%;height:100%}
+.ptx{position:absolute;left:64px;right:64px;top:44%;text-align:center;
+  font-size:84px;font-weight:800;line-height:1.18;letter-spacing:.02em;
+  background:linear-gradient(120deg,#F0417C,#FF9E5E,#2FBF8F);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 10px 30px rgba(240,65,124,.22));
+  will-change:opacity,transform}
+/* diagram menyala CAIR: full-bleed cahaya lembut (bukan kartu) */
+#flash{position:absolute;inset:0;z-index:45;opacity:0;will-change:opacity,transform;
+  background:radial-gradient(ellipse at 50% 44%,rgba(255,255,255,.92) 0%,
+  rgba(255,246,232,.82) 52%,rgba(255,246,232,0) 100%)}
+.fkick{position:absolute;top:150px;left:0;right:0;text-align:center;
+  font-size:32px;font-weight:800;letter-spacing:.3em;text-indent:.3em;color:#2FBF8F}
+.fkick .fdot{display:inline-block;width:16px;height:16px;border-radius:50%;
+  background:linear-gradient(135deg,#F0417C,#FFC94D);margin-right:14px;
+  vertical-align:middle;box-shadow:0 4px 14px rgba(240,65,124,.4)}
+.ftitle{position:absolute;top:200px;left:64px;right:64px;text-align:center;
+  font-size:64px;font-weight:800;line-height:1.16;
+  background:linear-gradient(120deg,#F0417C,#9B7BF5);-webkit-background-clip:text;
+  background-clip:text;color:transparent}
+.fen{position:absolute;top:308px;left:64px;right:64px;text-align:center;
+  color:rgba(90,80,70,.62);font-weight:600;font-size:30px}
+.fbody{position:absolute;top:390px;left:0;right:0;bottom:540px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px}
+.fl{color:#2E3A28;font-weight:700;font-size:38px;opacity:0;will-change:opacity;
+  display:flex;align-items:center;gap:14px;text-shadow:0 0 18px rgba(255,255,255,.9)}
+.fl .fdot{width:16px;height:16px;border-radius:50%;flex:0 0 16px;
+  background:linear-gradient(135deg,#2FBF8F,#3D8BE8)}
+.fnote{color:#F0417C;font-weight:800;font-size:32px;opacity:0;will-change:opacity;
+  text-shadow:0 0 16px rgba(255,255,255,.9)}
+.fnotes{position:absolute;left:0;right:0;bottom:470px;display:flex;
+  flex-direction:column;align-items:center;gap:10px;z-index:2}
+/* diagram: lingkaran arc + blob organik (dibangun core) */
+.kcell{border-radius:50%;display:flex;align-items:center;justify-content:center;
+  font-family:'JetBrains Mono','DejaVu Sans Mono',monospace;font-weight:800;
+  background:#FFFFFF;color:#2E3A28;box-shadow:0 10px 26px rgba(90,80,60,.18);
+  will-change:transform,opacity}
+.kcell.hi{background:linear-gradient(135deg,#F0417C,#FFC94D);color:#FFFFFF;
+  box-shadow:0 14px 34px rgba(240,65,124,.4)}
+.klab{font-weight:800;color:rgba(90,80,70,.7)}
+.blobm{border-radius:48% 52% 55% 45%/52% 44% 56% 48%;will-change:transform,opacity;
+  display:flex;align-items:center;justify-content:center;
+  font-family:'JetBrains Mono','DejaVu Sans Mono',monospace;font-weight:800;color:#FFFFFF;
+  box-shadow:0 16px 40px rgba(90,80,60,.22)}
+/* kuis: pertanyaan mengambang + angka dalam LINGKARAN (nol kartu) */
+#quiz{position:absolute;inset:0;z-index:50;opacity:0;will-change:opacity,transform;
+  background:radial-gradient(ellipse at 50% 40%,rgba(255,255,255,.94) 0%,
+  rgba(255,246,232,.86) 54%,rgba(255,246,232,0) 100%)}
+.qhd{margin:170px 64px 0;text-align:center;font-size:48px;font-weight:800;
+  background:linear-gradient(120deg,#F0417C,#2FBF8F);-webkit-background-clip:text;
+  background-clip:text;color:transparent}
+.qkick{text-align:center;font-size:30px;font-weight:800;letter-spacing:.3em;
+  text-indent:.3em;color:#2FBF8F;margin-top:120px}
+.qrow{margin:22px 90px 0;color:#2E3A28;font-weight:700;font-size:38px;opacity:0;
+  will-change:opacity;text-align:center;text-shadow:0 0 18px rgba(255,255,255,.9)}
+.qgrid{position:absolute;top:660px;left:0;right:0;display:flex;flex-wrap:wrap;
+  justify-content:center;gap:22px;will-change:opacity}
+.qopt{width:132px;height:132px;border-radius:50%;display:flex;align-items:center;
+  justify-content:center;background:#FFFFFF;color:#2E3A28;
+  font-family:'JetBrains Mono','DejaVu Sans Mono',monospace;font-weight:800;font-size:46px;
+  box-shadow:0 0 0 5px rgba(255,201,77,.55),0 14px 32px rgba(90,80,60,.18);
+  opacity:0;will-change:transform,opacity}
+.qnote{position:absolute;left:80px;right:80px;bottom:440px;text-align:center;
+  color:rgba(90,80,70,.8);font-weight:600;font-size:30px;opacity:0;will-change:opacity}
+.qcta{position:absolute;left:0;right:0;bottom:545px;text-align:center;font-size:40px;
+  font-weight:800;letter-spacing:.04em;opacity:0;will-change:opacity,transform;
+  background:linear-gradient(120deg,#F0417C,#FF9E5E);-webkit-background-clip:text;
+  background-clip:text;color:transparent}
+/* transisi bab: waktu besar + blob daun (bukan kartu) */
+#trans{position:absolute;inset:0;z-index:40;pointer-events:none}
+.tr{position:absolute;inset:0;opacity:0;will-change:opacity,transform}
+.tr svg{position:absolute;inset:0;width:100%;height:100%}
+.ttime{position:absolute;left:0;right:0;top:42%;text-align:center;font-size:110px;
+  font-weight:800;letter-spacing:.04em;
+  background:linear-gradient(120deg,#2FBF8F,#3D8BE8);-webkit-background-clip:text;
+  background-clip:text;color:transparent;filter:drop-shadow(0 8px 24px rgba(47,191,143,.25));
+  will-change:opacity,transform}
+.tlab{position:absolute;left:0;right:0;top:calc(42% + 130px);text-align:center;
+  font-size:34px;font-weight:800;letter-spacing:.2em;text-indent:.2em;
+  color:rgba(46,58,40,.72);will-change:opacity}
+/* subtitle EN: teks mengambang glow (tanpa pil) */
+#sub{position:absolute;left:80px;right:80px;bottom:440px;text-align:center;z-index:55;
+  font-size:40px;font-weight:600;line-height:1.3;color:#2E3A28;opacity:0;
+  text-shadow:0 2px 0 #FFFFFF,0 0 24px rgba(255,255,255,.95),0 0 52px rgba(255,255,255,.7);
+  will-change:opacity}
+/* konfeti bulat */
+#burst{position:absolute;inset:0;z-index:60;pointer-events:none}
+.bp{position:absolute;border-radius:50%;opacity:0;will-change:transform,opacity}
+/* angka naik */
+.rise{position:absolute;font-family:'JetBrains Mono','DejaVu Sans Mono',monospace;
+  font-weight:800;color:rgba(240,65,124,.35);opacity:0;will-change:transform,opacity}
+/* endcard: lingkaran mark + url (tanpa plate) */
+#endc{position:absolute;inset:0;z-index:70;opacity:0;will-change:opacity,transform;
+  background:radial-gradient(ellipse at 50% 42%,rgba(255,255,255,.96) 0%,
+  rgba(255,246,232,.9) 55%,rgba(255,246,232,.85) 100%)}
+.emark{position:absolute;left:50%;top:38%;width:220px;height:220px;margin:-110px 0 0 -110px}
+#eurl{position:absolute;left:0;right:0;top:52%;text-align:center;font-size:56px;
+  font-weight:800;letter-spacing:.14em;text-indent:.14em;
+  background:linear-gradient(120deg,#F0417C,#FF9E5E,#2FBF8F);-webkit-background-clip:text;
+  background-clip:text;color:transparent;will-change:opacity,transform}
+#etag{position:absolute;left:80px;right:80px;top:calc(52% + 90px);text-align:center;
+  font-size:32px;font-weight:700;color:rgba(90,80,70,.72);will-change:opacity}
+#fade{position:absolute;inset:0;background:#FFF6E8;opacity:0;pointer-events:none;z-index:90}
+/*__FONTS__*/
+</style></head>
+<body>
+<div id="sky"><div id="dots"></div></div>
+<div id="prog"></div>
+<div id="wm">KUASAI MATEMATIKA DI AKIOMIDA.COM</div>
+<div id="lines"></div>
+<div id="scenes"></div>
+<div id="posters"></div>
+<div id="trans"></div>
+<div id="flash">
+  <div class="fkick" id="fkick"><span class="fdot"></span><span id="fkick_t">ANGKA KAMPUNG</span></div>
+  <div class="ftitle" id="ftitle"></div>
+  <div class="fen" id="fen"></div>
+  <div class="fbody" id="fbody"></div>
+  <div class="fnotes" id="fnotes"></div>
+</div>
+<div id="quiz">
+  <div class="qkick">MISI DARI KAMPUNG PUSAT</div>
+  <div class="qhd" id="qhd"></div>
+  <div id="qrows"></div>
+  <div class="qgrid" id="qgrid"></div>
+  <div class="qnote" id="qnote"></div>
+  <div class="qcta" id="qcta">TULIS JAWABANMU DI KOMENTAR YA!</div>
+</div>
+<div id="burst"></div>
+<div id="sub"><span id="sub_en"></span></div>
+<div id="endc">
+  <svg class="emark" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="100" cy="100" r="92" fill="none" stroke="#F0417C" stroke-width="7"/>
+    <circle cx="100" cy="100" r="64" fill="none" stroke="#FFC94D" stroke-width="3" opacity=".7"/>
+    <path d="M100 52 q34 18 22 62 q-8 30 -30 34 q-16 -34 8 -96 Z" fill="#2FBF8F" opacity=".9"/>
+  </svg>
+  <div id="eurl">AKIOMIDA.COM</div>
+  <div id="etag">KUASAI MATEMATIKA JADI LEBIH MUDAH..</div>
+</div>
+<div id="fade"></div>
+<script>
