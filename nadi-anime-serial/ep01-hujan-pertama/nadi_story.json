@@ -1,0 +1,159 @@
+{
+  "series": {
+    "title": "NADI",
+    "tagline": "Kota ini punya detak. Dia satu-satunya yang mendengarnya.",
+    "episode": 1,
+    "episode_title": "Hujan Pertama",
+    "next_episode_title": "Lima Sore",
+    "language": "id",
+    "format": "9:16 portrait, 1080x1920, 30 fps"
+  },
+  "style_block": "modern anime key visual, cinematic 2D anime film style, clean line art, cel shading, detailed background art, moody cinematic lighting, teal and amber color palette, light rain, wet reflective surfaces, high detail, masterpiece quality, vertical portrait composition, no text, no watermark, no speech bubbles",
+  "characters": {
+    "ayu": {
+      "name": "Ayu Larasati",
+      "identity_block": "Ayu, a 17-year-old Indonesian high school girl with soft shoulder-length straight black hair half-tied with a bright red ribbon, large amber-brown eyes, warm tan skin, wearing a white short-sleeve school shirt with a dark blue vest and a grey pleated skirt, black sneakers",
+      "persona": "Pendiam, teliti, pengamat; sedikit tsundere saat panik (gagap, membantah, lalu jujur). Penyimpan ingatan kota.",
+      "voice": "tongtong",
+      "speed": 1.0,
+      "pitch": 1.0
+    },
+    "bima": {
+      "name": "Bima Sadewa",
+      "identity_block": "Bima, an 18-year-old boy with messy silver-white hair, sharp grey eyes with a faint amber glow, pale skin, wearing a black long jacket with subtle gold embroidery over a dark shirt, holding an old brass film camera",
+      "persona": "Tenang, misterius, berbicara singkat seperti orang yang sudah menghitung semuanya; pembawa peringatan dari waktu yang terjepit.",
+      "voice": "tongtong",
+      "speed": 0.95,
+      "pitch": 0.78
+    },
+    "narator": {
+      "name": "Narator (VO Ayu)",
+      "voice": "xiaochen",
+      "speed": 1.05,
+      "pitch": 1.0
+    }
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "framing": "wide aerial establishing",
+      "mood": "misterius, megah",
+      "effect": "zoom_in",
+      "min_dur": 6.0,
+      "image_prompt": "dramatic aerial establishing shot of a vast coastal Indonesian metropolis at dusk under heavy rain, glowing neon signs and warm streetlight haze, tall skyscrapers and an old red steel truss bridge in the far distance, rain streaks and low clouds hugging the buildings",
+      "audio": [
+        {"speaker": "narator", "text": "Mereka bilang, kota ini punya detak jantung. Dan setiap kali hujan turun, aku bisa mendengarnya.", "tts_hint": ""}
+      ],
+      "overlay": {"type": "title", "main": "N A D I", "sub": "EPISODE 1 — HUJAN PERTAMA"}
+    },
+    {
+      "id": 2,
+      "framing": "medium shot",
+      "mood": "tenang, melankolis",
+      "effect": "pan_left",
+      "min_dur": 5.0,
+      "image_prompt": "medium shot of Ayu sitting by a large classroom window at dusk, chin resting on her hand, gazing quietly at the rain outside, empty classroom with wooden desks, chalk dust in warm fading light, her red umbrella leaning against the desk",
+      "audio": [
+        {"speaker": "narator", "text": "Namaku Ayu Larasati, tujuh belas tahun. Aku bukan peramal. Aku hanya mendengar apa yang tidak didengar orang lain.", "tts_hint": ""}
+      ],
+      "overlay": null
+    },
+    {
+      "id": 3,
+      "framing": "extreme close-up",
+      "mood": "intim, magis",
+      "effect": "zoom_out",
+      "min_dur": 5.0,
+      "image_prompt": "extreme close-up profile of Ayu's face and ear beside a rain-covered window, wearing wired earphones, translucent glowing cyan ribbons of sound flowing from raindrops outside into her ear, soft bokeh of city lights behind the glass",
+      "audio": [
+        {"speaker": "narator", "text": "Bagiku, hujan membangunkan ingatan kota. Bisikan lampu jalan. Keluhan jembatan tua. Dan nyanyian lorong lorong lama.", "tts_hint": ""}
+      ],
+      "overlay": null
+    },
+    {
+      "id": 4,
+      "framing": "wide low angle",
+      "mood": "ajaib, mengalir",
+      "effect": "pan_right",
+      "min_dur": 5.0,
+      "image_prompt": "wide low-angle shot of Ayu standing on a dark school rooftop holding exactly one open red umbrella above her head, a swirling river of glowing cyan light ribbons and small luminous koi fish made of light flowing through the night air around her, rain sparkling in the light",
+      "audio": [
+        {"speaker": "narator", "text": "Selama tujuh belas tahun, semua suara itu hanyalah hujan biasa. Sampai sore ini.", "tts_hint": ""}
+      ],
+      "overlay": null
+    },
+    {
+      "id": 5,
+      "framing": "close-up",
+      "mood": "terkejut, tegang",
+      "effect": "zoom_in_fast",
+      "min_dur": 4.0,
+      "image_prompt": "close-up of Ayu startled with one hand raised near her ear, eyes wide, a single menacing crimson-red glitch ribbon cutting violently through the calm cyan sound ribbons around her, red digital glitch fragments and scanlines in the air, dramatic red and cyan contrast",
+      "audio": [
+        {"speaker": "ayu", "text": "Su... suara merah? Ini bukan ingatan! Ini... peringatan!", "tts_hint": ""}
+      ],
+      "overlay": null
+    },
+    {
+      "id": 6,
+      "framing": "vision wide",
+      "mood": "mimpi buruk, apokaliptik",
+      "effect": "zoom_out",
+      "min_dur": 4.5,
+      "image_prompt": "catastrophic vision shot of an old red steel truss bridge over a flooded canal cracking apart, glowing red fractures spreading through the metal, blurred silhouettes of crowds running on both sides, dark storm sky, apocalyptic red lighting, cinematic disaster framing",
+      "audio": [
+        {"speaker": "bima", "text": "Besok, pukul lima sore. Jangan lewati Jembatan Merah.", "tts_hint": ""}
+      ],
+      "overlay": null
+    },
+    {
+      "id": 7,
+      "framing": "dynamic side shot",
+      "mood": "gesit, panik tenang",
+      "effect": "pan_left",
+      "min_dur": 4.5,
+      "image_prompt": "dynamic side shot of Ayu running through a flooded narrow alley at night clutching her closed red umbrella, colorful neon signs reflecting on ankle-deep water, water splashing around her black sneakers, streaks of cyan light ribbons flowing past her in the same direction",
+      "audio": [
+        {"speaker": "narator", "text": "Suara itu datang dari hari yang belum terjadi. Aku lari mengikuti detaknya, sebelum kota ini terlambat.", "tts_hint": ""}
+      ],
+      "overlay": null
+    },
+    {
+      "id": 8,
+      "framing": "medium two-shot",
+      "mood": "mencekam, pertemuan takdir",
+      "effect": "zoom_in",
+      "min_dur": 4.5,
+      "image_prompt": "medium two-shot under a dim concrete underpass at night, Ayu facing Bima standing a few meters apart, a curtain of glowing rain behind them, Bima holding an old brass film camera at his chest, both locked in a tense first meeting",
+      "audio": [
+        {"speaker": "ayu", "text": "Kamu... yang barusan bicara? Dari mana kamu tahu soal jembatan itu?", "tts_hint": ""},
+        {"speaker": "bima", "text": "Akhirnya. Setelah tujuh tahun, ada yang bisa mendengarku.", "tts_hint": ""}
+      ],
+      "overlay": null
+    },
+    {
+      "id": 9,
+      "framing": "close-up over the shoulder",
+      "mood": "intim, misterius",
+      "effect": "pan_right",
+      "min_dur": 4.0,
+      "image_prompt": "close-up over-the-shoulder shot from behind Ayu, focus on Bima's calm mysterious face with faintly glowing amber eyes and silver-white hair, rain droplets on his black jacket with gold embroidery, dramatic rim lighting, Ayu's blurred shoulder in the foreground",
+      "audio": [
+        {"speaker": "bima", "text": "Namaku Bima. Dan waktu yang tersisa untukku, hanya tinggal satu malam.", "tts_hint": ""}
+      ],
+      "overlay": null
+    },
+    {
+      "id": 10,
+      "framing": "dramatic close-up",
+      "mood": "klimaks, cliffhanger",
+      "effect": "zoom_in_slow",
+      "min_dur": 5.0,
+      "image_prompt": "extreme macro shot of one single eye only, the amber-brown iris fills the entire frame edge to edge, reflections of a crumbling red steel bridge and a clock face at five o'clock visible inside the iris, black eyelashes and rain droplets at the edges of the frame, no face, no nose, no mouth, no full face visible, dark cinematic lighting, glowing red particles",
+      "audio": [
+        {"speaker": "narator", "text": "Pukul lima sore, detak jantung kota akan berhenti. Dan hanya Ayu yang bisa mencegahnya.", "tts_hint": ""}
+      ],
+      "overlay": {"type": "endcard", "main": "BERSAMBUNG", "sub": "EPISODE 2 — LIMA SORE"}
+    }
+  ]
+}
