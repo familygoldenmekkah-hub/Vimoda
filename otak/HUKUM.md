@@ -66,3 +66,11 @@ leher. Banyak AKSI: siklus jalan, angkut di atas kepala, squat set-down,
 menunjuk, buang, celetuk, lompat sorak; film dipecah SHOT wide/medium/
 close dengan cut kamera ala serial film (min. 3 shot per film). Rujukan:
 otak/DESAIN-ANIM.md L7.
+
+## L8 - ANIME PENUH, NOL CHAT (perintah pemilik 2026-11-29)
+
+Lapisan baris melayang gaya obrolan dihapus total. Setiap momen suara
+menjadi scene film penuh gaya anime: latar flat ber-outline, pemeran blok
+beraksi (L7), properti bergerak, shot kamera, dan dialog sebagai subtitel
+anime dengan nama pembicara berwarna. Hukum gestur dialog: pembicara
+beraksi selama suaranya berbunyi. Rujukan: otak/DESAIN-ANIM.md L8.

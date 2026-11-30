@@ -1,5 +1,5 @@
 /* ---------- SEMUA HARUS TERHITUNG (VIDEO 23): data & elemen - SISTEM DESAIN
-   CAIR v4 (otak/DESAIN-CAIR.md). NON-KOTAK: nol wadah obrolan/kartu/panel.
+   CAIR v4 (otak/DESAIN-CAIR.md). NON-KOTAK: nol wadah kartu/panel.
    NON-ZOOM: nol raster - semua ilustrasi digambar SVG NATIVE 1080x1920.
    Dunia BARU: lapangan kampung menjelang acara makan bersama, chara OC
    (BEM, NAD, PAK RAH, DANI, KAMU, akun resmi AKUN KAMPUNG PUSAT). HUKUM
@@ -224,34 +224,9 @@ const MSGS=[
   {t0:TM.m[23], who:'PUSAT', stamp:'07.58', text:'besok: papan harga di lapak masuk angka besaran ratusan. terhitung itu pesta juga! sampai jumpa'}
 ];
 
-/* ---------- bangun line cerita (format caption): label + teks
-   melayang + sapuan garis bawah gradien; nol wadah persegi ---------- */
-const LINEE=MSGS.map(m=>{
-  const c=CAST[m.who];
-  const el=document.createElement('div');
-  el.className='ln';
-  let inner='<span class="lnav"><svg viewBox="0 0 48 48" width="62" height="62" xmlns="http://www.w3.org/2000/svg">'
-    +'<circle cx="24" cy="24" r="23" fill="#FFFFFF"/><circle cx="24" cy="24" r="23" fill="none" stroke="'+c.col+'" stroke-width="3"/>'
-    +(AVI[m.who]||'')+'</svg></span>';
-  inner+='<span class="llab" style="color:'+c.col+'">'+c.name+'</span>';
-  const kind=m.kind==='photo'?'gold':(m.who==='KAMU'?'you':(m.who==='PUSAT'?'gold':''));
-  if(m.kind==='photo'){
-    inner+='<div class="ltx '+kind+'">'+m.cap+'</div>';
-  }else if(m.kind==='sticker'){
-    inner+='<div class="ltx '+kind+'" style="font-size:60px;letter-spacing:.04em">'+m.stk+'</div>'
-      +'<div class="ltx" style="font-size:38px;font-weight:700;margin-top:10px">'+m.stks+'</div>';
-  }else{
-    const safe=m.text.replace(/&/g,'&amp;').replace(/</g,'&lt;');
-    inner+='<div class="ltx '+kind+'">'+safe+'</div>';
-  }
-  if(m.who==='KAMU'||m.who==='PUSAT'){
-    inner+='<div class="lul" style="background:linear-gradient(90deg,transparent,'+c.col+',transparent)"></div>';
-  }
-  el.innerHTML=inner;
-  el.style.top=Math.round(H*0.28)+'px';
-  document.getElementById('lines').appendChild(el);
-  return {el,m,ul:el.querySelector('.lul')};
-});
+/* ---------- L8 ANIME PENUH NOL CHAT: lapisan baris melayang gaya pesan
+   DIHAPUS. Dialog dari MSGS hadir sebagai CAPANIME di dalam scene
+   (frag_render.js: nama pembicara berwarna cast + teks ber-outline). ---------- */
 
 /* ---------- tiga DIAGRAM MENYALA CAIR (full-bleed cahaya, nol kartu):
    arc (kursi 1-10, terakhir menyala), vote (dua blob massal), duo

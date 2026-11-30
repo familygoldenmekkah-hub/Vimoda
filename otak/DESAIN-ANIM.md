@@ -58,3 +58,22 @@
    (hard cut antar shot), kamera mengikuti aksi. Minimum 3 shot per film.
 5. Dialog tetap suara + line cerita; film memperlihatkan aksi yang
    MENJAWAB kalimat yang sedang bersuara.
+
+## L8 - ANIME PENUH, NOL CHAT (perintah pemilik 2026-11-29, rev28:
+   "rombak total, full gaya animasi Doraemon, tidak gaya chat lagi")
+
+1. LAPISAN CHAT DIHAPUS TOTAL: nol baris melayang gaya caption-obrolan,
+   nol avatar bulat berbicara, nol sapuan garis bawah. Semua dialog hadir
+   sebagai SUBTITEL ANIME di dalam scene (nama pembicara berwarna cast +
+   teks tebal ber-outline putih).
+2. SETIAP momen suara = SCENE FILM: latar penuh gaya anime flat (kampung,
+   toko, balai, bukit sore, malam bulan, lapak), pemeran blok beraksi
+   (L7), properti cerita bergerak, dan SHOT kamera (min 2 cut per scene).
+3. HUKUM GESTUR DIALOG: selama suara pembicara berbunyi, pembicara
+   BERAKSI (wave/point/nod/up/carry), lawan bicara bereaksi (nod, jalan
+   mendekat, kaget). Nol scene dengan pemeran diam total.
+4. Ragam aksi wajib melintasi episode: wave, point, nod, carry, toss,
+   up/sorak, jalan masuk/keluar, lompat kaget. Anak kecil (skala mini)
+   boleh muncul untuk momen kebagian.
+5. Zona aman rev25 tetap: semua teks di atas zona UI bawah; subtitle EN
+   tetap mundur saat scene aktif (satu teks per zona).

@@ -67,6 +67,8 @@ banned = ("Jangan", "FOLLOW", "SUBSCRIBE", "IKUTI", "Kaisar", "\u2014", "\u2013"
           "GRUP BAHAS FYP", "batangkertas", "FYP", "klaim", "lipat dobel",
           "TANGGA DOBEL", "LIPATAN KE-42", "2^42", "BULAN 384", "TEMBUS",
           "RAYA", "BIMO", "DILA", "berpangkat", "pangkat",
+          # rev28 L8: lapisan gaya chat dihapus total - penandanya terlarang
+          "obrolan", "LINEE", "llab", "lnav", "ltx", "lul", "balon",
           # rev14: moral bahasa - kata kasar/slang kasar terlarang
           "anjir", "ANJIR", "WOY", "ngetawain",
           # rev19 (keluhan pemilik): kata sapaan robotik "bestie" (semua
@@ -247,7 +249,7 @@ requires = ("SEMUA HARUS TERHITUNG", "BILANGAN DI ACARA SEKAMPUNG",
             "DATA TERCATAT: 180 WARGA",
             "KURSI 1 SAMPAI 10 · TERAKHIR MENYALA",
             "SEMUA HARUS TERHITUNG", "ANGKA JUJUR, SEMUA KEBAGIAN",
-            "const POSTERS=TM.posters", "const LINEE=", "const PD=[]",
+            "const POSTERS=TM.posters", "window.SCENEBUILD=[]", "const PD=[]",
             "qopt", "blobm", "kcell", "scap", "emark",
             "MISI DARI KAMPUNG PUSAT", "TULIS JAWABANMU DI KOMENTAR YA",
             "BANTUAN DARI KAMPUNG PUSAT",
@@ -263,12 +265,13 @@ requires = ("SEMUA HARUS TERHITUNG", "BILANGAN DI ACARA SEKAMPUNG",
             # rev25: TEXT-LAYOUT ENGINE + FADE SEQUENCER (inspeksi pemilik)
             "TEXT-LAYOUT ENGINE", "FADE SEQUENCER", "ARBITER ZONA BAWAH",
             "bottom:440px", "bottom:470px", "bottom:545px",
-            "ZONA AMAN TikTok", "tanpa crossfade", "tidak pernah tampil bersamaan",
+            "ZONA AMAN TikTok", "tanpa crossfade", "FADE SEQUENCER", "NOL CHAT",
             "caption sinematik",
             # rev26 ANIM v5 smooth film + L5 makhluk kepala mengambang
-            "ANIM v6", "KEPALA MENGAMBANG", "NOL FITUR RUPA MAKHLUK",
+            "ANIM v7", "ANIME PENUH", "NOL CHAT", "KEPALA MENGAMBANG", "NOL FITUR RUPA MAKHLUK",
             "BLOCKY", "SERIAL FILM", "FILMBUILD", "backOut", "springK",
             "mkBlocky", "tickBlocky", "shotCam", "walkPhase",
+            "mkScene", "SCENEBUILD", "tickScene", "BGANIME", "CAPANIME",
             "buildFilm1", "buildFilm2", "buildFilm3",
             "LAYAK PAKAI: 96", "BESOK: PAPAN HARGA LAPAK")
 for r in requires:
@@ -306,11 +309,11 @@ if n_flash != 3:
 n_svg = eng.count('preserveAspectRatio="xMidYMid slice"')
 if n_svg < 3:
     fail(f"jumlah komposisi SVG native {n_svg} < 3")
-n_line54 = eng.count("font-size:54px;font-weight:800;line-height:1.26")
+n_line54 = eng.count(".scap{position:absolute")
 if n_line54 != 1:
-    fail(f"teks line CAIR 54px tidak ada ({n_line54})")
+    fail(f"subtitel anime CAPANIME tidak ada ({n_line54})")
 else:
-    print("teks line CAIR 54px glow melayang ok")
+    print("subtitel anime CAPANIME ok")
 if len(TMj["div"]) != 5 or eng.count("const DIVS=TM.div") != 1:
     fail("jumlah divider bab != 5")
 # tempo baca: jeda antar bubble >= 2.8 s (keluhan pemilik rev7); dari TM

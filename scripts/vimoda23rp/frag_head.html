@@ -5,7 +5,7 @@
    (otak/DESAIN-CAIR.md, rombak total KEDUA per penolakan pemilik:
    "masih kotak-kotak + gambar di-zoom jadi jelek").
    DUA HUKUM POKOK:
-   1. NON-KOTAK - nol wadah obrolan, nol kartu, nol panel, nol kotak.
+   1. NON-KOTAK - nol wadah pesan, nol kartu, nol panel, nol kotak.
       Line cerita = label pembicara + teks besar MELAYANG dengan glow
       putih lembut; penanda pakai LINGKARAN, titik, dan lengkung organik.
    3. TEXT-LAYOUT ENGINE + FADE SEQUENCER (rev25 per inspeksi pemilik:
@@ -54,29 +54,18 @@ body{background:#FFF6E8}
 #wm{position:absolute;top:70px;left:0;right:0;text-align:center;z-index:30;
   color:rgba(46,58,40,.5);font-weight:800;letter-spacing:.34em;text-indent:.34em;
   font-size:26px}
-/* line cerita: LABEL + TEKS MELAYANG (nol wadah) */
-#lines{position:absolute;inset:0;z-index:10}
-.ln{position:absolute;left:64px;right:64px;text-align:center;opacity:0;
-  will-change:transform,opacity}
-.lnav{width:62px;height:62px;border-radius:50%;display:inline-block;
-  vertical-align:middle;margin-bottom:10px}
-.llab{display:block;font-size:30px;font-weight:800;letter-spacing:.16em;
-  text-indent:.16em;margin-top:4px}
-.ltx{margin-top:14px;font-size:54px;font-weight:800;line-height:1.26;color:#2E3A28;
-  text-shadow:0 2px 0 #FFFFFF,0 0 22px rgba(255,255,255,.9),0 0 46px rgba(255,255,255,.65),
-  0 12px 34px rgba(90,80,60,.14)}
-.ltx.you{color:#F0417C}
-.ltx.gold{color:#B87503}
-.lul{height:6px;width:0;margin:16px auto 0;border-radius:3px;will-change:width}
-.act{font-style:italic;font-weight:700;color:rgba(90,80,70,.62)}
+/* L8 ANIME PENUH NOL CHAT: lapisan baris melayang gaya pesan dihapus;
+   dialog hadir sebagai CAPANIME (subtitel anime di dalam scene) */
 /* momen dunia: SVG vektor NATIVE full-bleed (nol raster, nol bingkai) */
 #scenes{position:absolute;inset:0;z-index:20}
 .scn{position:absolute;inset:0;opacity:0;will-change:opacity,transform}
 .scn svg{position:absolute;inset:0;width:100%;height:100%}
-.scap{position:absolute;left:64px;right:64px;bottom:470px;text-align:center;
-  font-size:46px;font-weight:800;line-height:1.3;color:#2E3A28;
-  text-shadow:0 2px 0 #FFFFFF,0 0 24px rgba(255,255,255,.95),0 0 50px rgba(255,255,255,.7);
+.scap{position:absolute;left:70px;right:70px;bottom:452px;text-align:center;
+  font-size:44px;font-weight:800;line-height:1.3;color:#FFFFFF;
+  text-shadow:0 3px 0 rgba(46,58,40,.92),0 -3px 0 rgba(46,58,40,.92),3px 0 0 rgba(46,58,40,.92),
+  -3px 0 0 rgba(46,58,40,.92),0 0 30px rgba(46,58,40,.35);
   will-change:opacity,transform}
+.scap .spk{letter-spacing:.14em;text-indent:.14em}
 /* poster sinematik: gradien + tipografi raksasa + lengkung organik */
 #posters{position:absolute;inset:0;z-index:25}
 .pst{position:absolute;inset:0;opacity:0;will-change:opacity,transform}
@@ -194,7 +183,6 @@ body{background:#FFF6E8}
 <div id="sky"><div id="dots"></div></div>
 <div id="prog"></div>
 <div id="wm">KUASAI MATEMATIKA DI AKIOMIDA.COM</div>
-<div id="lines"></div>
 <div id="scenes"></div>
 <div id="posters"></div>
 <div id="trans"></div>

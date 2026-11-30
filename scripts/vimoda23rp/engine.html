@@ -5,7 +5,7 @@
    (otak/DESAIN-CAIR.md, rombak total KEDUA per penolakan pemilik:
    "masih kotak-kotak + gambar di-zoom jadi jelek").
    DUA HUKUM POKOK:
-   1. NON-KOTAK - nol wadah obrolan, nol kartu, nol panel, nol kotak.
+   1. NON-KOTAK - nol wadah pesan, nol kartu, nol panel, nol kotak.
       Line cerita = label pembicara + teks besar MELAYANG dengan glow
       putih lembut; penanda pakai LINGKARAN, titik, dan lengkung organik.
    3. TEXT-LAYOUT ENGINE + FADE SEQUENCER (rev25 per inspeksi pemilik:
@@ -54,29 +54,18 @@ body{background:#FFF6E8}
 #wm{position:absolute;top:70px;left:0;right:0;text-align:center;z-index:30;
   color:rgba(46,58,40,.5);font-weight:800;letter-spacing:.34em;text-indent:.34em;
   font-size:26px}
-/* line cerita: LABEL + TEKS MELAYANG (nol wadah) */
-#lines{position:absolute;inset:0;z-index:10}
-.ln{position:absolute;left:64px;right:64px;text-align:center;opacity:0;
-  will-change:transform,opacity}
-.lnav{width:62px;height:62px;border-radius:50%;display:inline-block;
-  vertical-align:middle;margin-bottom:10px}
-.llab{display:block;font-size:30px;font-weight:800;letter-spacing:.16em;
-  text-indent:.16em;margin-top:4px}
-.ltx{margin-top:14px;font-size:54px;font-weight:800;line-height:1.26;color:#2E3A28;
-  text-shadow:0 2px 0 #FFFFFF,0 0 22px rgba(255,255,255,.9),0 0 46px rgba(255,255,255,.65),
-  0 12px 34px rgba(90,80,60,.14)}
-.ltx.you{color:#F0417C}
-.ltx.gold{color:#B87503}
-.lul{height:6px;width:0;margin:16px auto 0;border-radius:3px;will-change:width}
-.act{font-style:italic;font-weight:700;color:rgba(90,80,70,.62)}
+/* L8 ANIME PENUH NOL CHAT: lapisan baris melayang gaya pesan dihapus;
+   dialog hadir sebagai CAPANIME (subtitel anime di dalam scene) */
 /* momen dunia: SVG vektor NATIVE full-bleed (nol raster, nol bingkai) */
 #scenes{position:absolute;inset:0;z-index:20}
 .scn{position:absolute;inset:0;opacity:0;will-change:opacity,transform}
 .scn svg{position:absolute;inset:0;width:100%;height:100%}
-.scap{position:absolute;left:64px;right:64px;bottom:470px;text-align:center;
-  font-size:46px;font-weight:800;line-height:1.3;color:#2E3A28;
-  text-shadow:0 2px 0 #FFFFFF,0 0 24px rgba(255,255,255,.95),0 0 50px rgba(255,255,255,.7);
+.scap{position:absolute;left:70px;right:70px;bottom:452px;text-align:center;
+  font-size:44px;font-weight:800;line-height:1.3;color:#FFFFFF;
+  text-shadow:0 3px 0 rgba(46,58,40,.92),0 -3px 0 rgba(46,58,40,.92),3px 0 0 rgba(46,58,40,.92),
+  -3px 0 0 rgba(46,58,40,.92),0 0 30px rgba(46,58,40,.35);
   will-change:opacity,transform}
+.scap .spk{letter-spacing:.14em;text-indent:.14em}
 /* poster sinematik: gradien + tipografi raksasa + lengkung organik */
 #posters{position:absolute;inset:0;z-index:25}
 .pst{position:absolute;inset:0;opacity:0;will-change:opacity,transform}
@@ -194,7 +183,6 @@ body{background:#FFF6E8}
 <div id="sky"><div id="dots"></div></div>
 <div id="prog"></div>
 <div id="wm">KUASAI MATEMATIKA DI AKIOMIDA.COM</div>
-<div id="lines"></div>
 <div id="scenes"></div>
 <div id="posters"></div>
 <div id="trans"></div>
@@ -229,7 +217,7 @@ body{background:#FFF6E8}
 /* ---------- TIMING rev25 (single source of truth): dihitung dari durasi voice 24 klip oleh timeline23rp.py ---------- */
 const TM={"dur":370.82,"wins":[3.8,2.4,2.4,2.4,2.4],"m":[10.2,30.96,41.4,60.12,67.44,80.07,94.56,113.3,127.2,139.71,159.03,169.83,180.63,190.46,205.27,215.35,225.96,236.93,256.59,282.17,295.61,307.64,328.46,351.28],"div":[[7.8,"07.12","ACARA SIAP DIGELAR"],[92.16,"07.20","TOKO SEMBAKO"],[110.9,"07.24","HITUNG BALAI"],[188.06,"07.34","ANGKA ITU TEMAN"],[279.77,"07.44","VERIFIKASI RUMOR"]],"flash":[[151.23,154.63],[274.62,278.02],[320.46,324.06]],"posters":[[155.13,157.73,"SEMUA HARUS TERHITUNG"],[324.56,327.16,"ANGKA JUJUR, SEMUA KEBAGIAN"]],"subs":[[10.2,"Event open: 180 neighbors ready, lapak is on!"],[19.57,"Lapak open: 180 ready!"],[30.96,"180, 300... vibes matter more, right?"],[41.4,"Guessing is the enemy of the village!"],[60.12,"I'll note it down, the list is our anchor!"],[67.44,"Chairs 150, guests 180: short by 30!"],[80.07,"Hmph! Extra chairs will show up somehow!"],[85.1,"Not my fault, vibes are enough!"],[94.56,"No shop sells about 5 kilograms!"],[113.3,"90 plus 20 = 110, good ones: 96!"],[127.2,"Found them! 90 plus 20 hidden: 110!"],[139.71,"We sort broken chairs: 96 written down!"],[159.03,"The used number must match the record!"],[169.83,"Tent to table: 3 meters. 200 bottles!"],[180.63,"Even 3 meters gets counted? Hehe!"],[190.46,"A clear debt is easier to pay off!"],[205.27,"Sticker: counted, noted, tested!"],[215.35,"One by one, so everyone gets a share!"],[225.96,"Okay... I fear numbers, so I guess!"],[236.93,"How many chairs fail? And rumor gap?"],[256.59,"14 chairs fail. Rumor gap: 120!"],[282.17,"Checked the feed: data stays 180!"],[286.85,"Checked: rumor 300, data 180!"],[295.61,"Village vote: 55% guess, 45% fear notes!"],[307.64,"Now all noted: 180 plates, 96 chairs!"],[328.46,"Guessing wins. Writing numbers wins more!"],[351.28,"Tomorrow: price board, hundreds await!"]],"bursts":[[226.06,228.26],[295.81,298.81]],"quiz":[343.08,350.58],"end":[365.82,366.02,368.32,369.32],"ma":[235.93,236.93],"voff":0.42,"d":[19.512,9.192,17.472,6.072,11.376,10.488,12.288,12.648,11.256,10.224,9.552,9.552,5.832,13.56,8.832,9.36,9.72,18.408,16.728,9.744,10.776,11.52,13.224,12.936],"intro":[[0.15,4.2],[4.5,7.6]],"photos":[0,7,20]};
 /* ---------- SEMUA HARUS TERHITUNG (VIDEO 23): data & elemen - SISTEM DESAIN
-   CAIR v4 (otak/DESAIN-CAIR.md). NON-KOTAK: nol wadah obrolan/kartu/panel.
+   CAIR v4 (otak/DESAIN-CAIR.md). NON-KOTAK: nol wadah kartu/panel.
    NON-ZOOM: nol raster - semua ilustrasi digambar SVG NATIVE 1080x1920.
    Dunia BARU: lapangan kampung menjelang acara makan bersama, chara OC
    (BEM, NAD, PAK RAH, DANI, KAMU, akun resmi AKUN KAMPUNG PUSAT). HUKUM
@@ -454,34 +442,9 @@ const MSGS=[
   {t0:TM.m[23], who:'PUSAT', stamp:'07.58', text:'besok: papan harga di lapak masuk angka besaran ratusan. terhitung itu pesta juga! sampai jumpa'}
 ];
 
-/* ---------- bangun line cerita (format caption): label + teks
-   melayang + sapuan garis bawah gradien; nol wadah persegi ---------- */
-const LINEE=MSGS.map(m=>{
-  const c=CAST[m.who];
-  const el=document.createElement('div');
-  el.className='ln';
-  let inner='<span class="lnav"><svg viewBox="0 0 48 48" width="62" height="62" xmlns="http://www.w3.org/2000/svg">'
-    +'<circle cx="24" cy="24" r="23" fill="#FFFFFF"/><circle cx="24" cy="24" r="23" fill="none" stroke="'+c.col+'" stroke-width="3"/>'
-    +(AVI[m.who]||'')+'</svg></span>';
-  inner+='<span class="llab" style="color:'+c.col+'">'+c.name+'</span>';
-  const kind=m.kind==='photo'?'gold':(m.who==='KAMU'?'you':(m.who==='PUSAT'?'gold':''));
-  if(m.kind==='photo'){
-    inner+='<div class="ltx '+kind+'">'+m.cap+'</div>';
-  }else if(m.kind==='sticker'){
-    inner+='<div class="ltx '+kind+'" style="font-size:60px;letter-spacing:.04em">'+m.stk+'</div>'
-      +'<div class="ltx" style="font-size:38px;font-weight:700;margin-top:10px">'+m.stks+'</div>';
-  }else{
-    const safe=m.text.replace(/&/g,'&amp;').replace(/</g,'&lt;');
-    inner+='<div class="ltx '+kind+'">'+safe+'</div>';
-  }
-  if(m.who==='KAMU'||m.who==='PUSAT'){
-    inner+='<div class="lul" style="background:linear-gradient(90deg,transparent,'+c.col+',transparent)"></div>';
-  }
-  el.innerHTML=inner;
-  el.style.top=Math.round(H*0.28)+'px';
-  document.getElementById('lines').appendChild(el);
-  return {el,m,ul:el.querySelector('.lul')};
-});
+/* ---------- L8 ANIME PENUH NOL CHAT: lapisan baris melayang gaya pesan
+   DIHAPUS. Dialog dari MSGS hadir sebagai CAPANIME di dalam scene
+   (frag_render.js: nama pembicara berwarna cast + teks ber-outline). ---------- */
 
 /* ---------- tiga DIAGRAM MENYALA CAIR (full-bleed cahaya, nol kartu):
    arc (kursi 1-10, terakhir menyala), vote (dua blob massal), duo
@@ -644,9 +607,9 @@ const TREES=TM.div.map(d=>{
   document.getElementById('trans').appendChild(el);
   return {el,time:el.querySelector('.ttime'),lab:el.querySelector('.tlab')};
 });
-/* ---------- ANIM v6 BLOCKY SERIAL FILM (rev27, otak/DESAIN-ANIM.md L7,
-   perintah pemilik 2026-11-29: "kaya gaya roblox, banyak aksinya keliatan
-   karakter, terasa seperti serial film"). L5 TETAP: NOL FITUR RUPA MAKHLUK
+/* ---------- ANIM v7 ANIME PENUH SERIAL FILM (rev28, otak/DESAIN-ANIM.md L7+L8,
+   perintah pemilik 2026-11-29: "rombak total, full gaya animasi
+   Doraemon, tidak gaya pesan lagi - semua momen jadi scene film"). L5 TETAP: NOL FITUR RUPA MAKHLUK
    dan KEPALA MENGAMBANG - kepala blok membulat melayang ber-gap di atas
    torso (nol sambungan tengkuk). L6 TETAP: gerak kontinu per frame. L7 BARU: badan blok
    ber-outline ala Roblox (torso, dua lengan, dua kaki) + AKSI KAYA:
@@ -667,6 +630,7 @@ const HEADACC6={
   NAD:'<g transform="rotate(10 46 8)"><rect x="31" y="-3" width="23" height="15" rx="5" fill="#EAFBF3" stroke="#2FBF8F" stroke-width="3"/><line x1="35" y1="3" x2="49" y2="3" stroke="#57D6A5" stroke-width="2.5"/><line x1="35" y1="8" x2="45" y2="8" stroke="#57D6A5" stroke-width="2.5"/></g>',
   DANI:'<line x1="46" y1="6" x2="46" y2="-8" stroke="#9B7BF5" stroke-width="4" stroke-linecap="round"/><circle cx="46" cy="-11" r="7.5" fill="#EDE9FE" stroke="#9B7BF5" stroke-width="3.5"/>',
   KAMU:'<path d="M13 11 L32 -9 L51 11 Z" fill="#FFC94D" stroke="#FFFFFF" stroke-width="3"/><circle cx="43" cy="-2" r="3.5" fill="#F58A3D"/>',
+  PAKRAH:'<line x1="30" y1="8" x2="30" y2="-7" stroke="#3D8BE8" stroke-width="4" stroke-linecap="round"/><line x1="13" y1="-7" x2="47" y2="-7" stroke="#3D8BE8" stroke-width="4" stroke-linecap="round"/><path d="M9 -7 l5 10 h-10 Z" fill="#6FAEF5" stroke="#FFFFFF" stroke-width="2"/><path d="M51 -7 l5 10 h-10 Z" fill="#6FAEF5" stroke="#FFFFFF" stroke-width="2"/><circle cx="30" cy="-10" r="4" fill="#3D8BE8"/>',
   PUSAT:'<line x1="32" y1="6" x2="32" y2="-12" stroke="#8A5A28" stroke-width="4.5" stroke-linecap="round"/><path d="M32 -12 h18 l-6 7 6 7 h-18 Z" fill="#FFC94D" stroke="#4A3728" stroke-width="1.5"/>'
 };
 /* rig blocky: s = tinggi total px; parts: bayangan, kakiL, kakiR, torso,
@@ -715,18 +679,21 @@ function tickBlocky(o,t,st){
   o.sh.style.opacity=(vis*(0.18-0.0015*hop)).toFixed(3);
   o.lgL.style.transform='translate('+(x-legW/2-4*k).toFixed(1)+'px,'+hipY.toFixed(1)+'px) rotate('+lL.toFixed(2)+'deg)';
   o.lgR.style.transform='translate('+(x+legW/2-4*k).toFixed(1)+'px,'+hipY.toFixed(1)+'px) rotate('+lR.toFixed(2)+'deg)';
-  o.tr.style.transform='translate('+(x-torsoW/2).toFixed(1)+'px,'+(hipY-torsoH).toFixed(1)+'px) scale('+br.toFixed(4)+')';
+  o.tr.style.transform='translate('+(x-torsoW/2).toFixed(1)+'px,'+(hipY-torsoH+8*k).toFixed(1)+'px) scale('+br.toFixed(4)+')';
   let aL,aR;
   if(st.mode==='carry'){const sw=3*Math.sin(t*2.1);aL=aR=-150+sw;}
   else if(st.mode==='up'){aL=aR=-165+8*Math.sin(t*7+x*0.02);}
   else if(st.mode==='point'){aR=st.pointDir>0?-95:95;aL=4*Math.sin(t*1.4);}
   else if(st.mode==='toss'){aR=-60-(st.tossK||0)*115;aL=0;}
+  else if(st.mode==='wave'){aR=-152+18*Math.sin(t*8+x*0.02);aL=-16;}
+  else if(st.mode==='nod'){aL=aR=5*Math.sin(t*2+x*0.01);}
   else if(st.walking){aL=-24*Math.sin(walkPhase);aR=24*Math.sin(walkPhase);}
   else{aL=aR=2.5*Math.sin(t*1.3+x*0.013);}
   o.arL.style.transform='translate('+(x-torsoW/2-3*k).toFixed(1)+'px,'+shoulderY.toFixed(1)+'px) rotate('+aL.toFixed(2)+'deg)';
   o.arR.style.transform='translate('+(x+torsoW/2-armW+3*k).toFixed(1)+'px,'+shoulderY.toFixed(1)+'px) rotate('+aR.toFixed(2)+'deg)';
   const bob=(st.walking?6:5)*Math.sin(t*1.7+x*0.013);
-  o.hd.style.transform='translate('+(x-30*k+dir*2).toFixed(1)+'px,'+(shoulderY-gap-74*k+bob-hop*0.35).toFixed(1)+'px) rotate('+(dir*2).toFixed(2)+'deg)';
+  const nodK=st.mode==='nod'?Math.sin(t*9+x*0.02):0;
+  o.hd.style.transform='translate('+(x-30*k+dir*2).toFixed(1)+'px,'+(shoulderY-gap-74*k+bob-hop*0.35+7*nodK).toFixed(1)+'px) rotate('+(dir*2+6*nodK).toFixed(2)+'deg)';
   const sw2=74*k,sh2=16*k;
   o.sh.style.transform='translate('+(x-sw2/2).toFixed(1)+'px,'+(gY-sh2/2).toFixed(1)+'px) scale('+clamp(1-0.008*hop,0.6,1).toFixed(3)+',1)';
 }
@@ -1100,6 +1067,423 @@ function buildFilm3(){
 
 /* ekspor: frag_render memanggil window.FILMBUILD[k](m) per momen dunia */
 window.FILMBUILD=[buildFilm1,buildFilm2,buildFilm3];
+/* ---------- ANIM v7 ANIME PENUH (rev28, otak/DESAIN-ANIM.md L8):
+   "rombak total - full gaya animasi Doraemon, tidak gaya pesan lagi".
+   MESIN SCENE: SETIAP momen suara = scene film penuh. Latar BGANIME flat
+   ber-outline ala anime (kampung pagi, toko sembako, balai dalam, bukit
+   sore, malam bulan, lapak siang), pemeran blok mkBlocky beraksi (L7),
+   properti cerita bergerak (pop/arc/slide/rise/drop + ikut diangkut),
+   shot kamera (shotCam), CAPANIME di luar mesin (frag_render).
+   Hukum gestur dialog: pembicara beraksi selama suaranya berbunyi. ---------- */
+
+/* ---- BGANIME: enam latar anime full-bleed 1080x1920 (SVG, nol raster) ---- */
+function bgCloud(x,y,s){
+  return '<g transform="translate('+x+','+y+') scale('+s+')">'
+   +'<ellipse cx="0" cy="0" rx="95" ry="40" fill="#FFFFFF" stroke="#E8E2D2" stroke-width="4"/>'
+   +'<circle cx="-45" cy="-16" r="30" fill="#FFFFFF" stroke="#E8E2D2" stroke-width="4"/>'
+   +'<circle cx="30" cy="-20" r="38" fill="#FFFFFF" stroke="#E8E2D2" stroke-width="4"/>'
+   +'<rect x="-95" y="-4" width="190" height="42" rx="21" fill="#FFFFFF"/></g>';
+}
+function bgSun(x,y,r){
+  let s='<g transform="translate('+x+','+y+')"><circle r="'+r+'" fill="#FFD43B" stroke="#FFFFFF" stroke-width="6"/>';
+  for(let i=0;i<8;i++){const a=i/8*Math.PI*2;
+    s+='<line x1="'+(Math.cos(a)*(r+14)).toFixed(0)+'" y1="'+(Math.sin(a)*(r+14)).toFixed(0)+'" x2="'+(Math.cos(a)*(r+34)).toFixed(0)+'" y2="'+(Math.sin(a)*(r+34)).toFixed(0)+'" stroke="#FFD43B" stroke-width="7" stroke-linecap="round"/>';}
+  return s+'</g>';
+}
+function bgHouse(x,y,s,wall,roof,lit){
+  return '<g transform="translate('+x+','+y+') scale('+s+')">'
+   +'<rect x="-78" y="-60" width="156" height="118" rx="10" fill="'+wall+'" stroke="#FFFFFF" stroke-width="5"/>'
+   +'<path d="M-96 -60 L0 -158 L96 -60 Z" fill="'+roof+'" stroke="#FFFFFF" stroke-width="5"/>'
+   +'<rect x="-22" y="-10" width="44" height="68" rx="8" fill="'+(lit?'#FFD43B':'#C9A36B')+'"/>'
+   +'<rect x="-62" y="-34" width="30" height="30" rx="6" fill="'+(lit?'#FFD43B':'#CFEFFF')+'" stroke="#FFFFFF" stroke-width="3"/></g>';
+}
+const BGANIME={
+  /* kampung pagi: langit cerah, mentari berjari, awan, bukit, rumah, jalan */
+  kampung(){let s='<svg viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">';
+    s+='<rect width="1080" height="1100" fill="#DFF2FF"/>';
+    s+=bgSun(170,240,78)+bgCloud(760,220,1.1)+bgCloud(420,380,0.8)+bgCloud(930,430,0.7);
+    s+='<path d="M0 1010 q220 -150 480 -40 q260 -180 600 -20 L1080 1100 L0 1100 Z" fill="#A8E6A0"/>';
+    s+='<path d="M0 1090 q300 -110 620 -10 q240 -90 460 10 L1080 1160 L0 1160 Z" fill="#8FD98F"/>';
+    s+=bgHouse(240,1020,1.05,'#FFF6E8','#F58A3D',false)+bgHouse(560,1000,0.9,'#FFF1DC','#F0417C',false)+bgHouse(880,1030,1.0,'#FDF3E3','#2FBF8F',false);
+    s+='<rect y="1140" width="1080" height="780" fill="#F2E6C9"/>';
+    s+='<rect y="1140" width="1080" height="26" fill="#E3D2A8"/>';
+    s+='<ellipse cx="540" cy="1500" rx="300" ry="60" fill="#EADCB9" opacity=".7"/>';
+    return s+'</svg>';},
+  /* toko sembako: dinding, jendela, dua rak berisi toples-kotak, konter */
+  toko(){let s='<svg viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">';
+    s+='<rect width="1080" height="1920" fill="#F7E8D0"/>';
+    s+='<rect x="70" y="240" width="380" height="300" rx="18" fill="#CFEFFF" stroke="#FFFFFF" stroke-width="8"/>';
+    s+='<line x1="260" y1="240" x2="260" y2="540" stroke="#FFFFFF" stroke-width="8"/><line x1="70" y1="390" x2="450" y2="390" stroke="#FFFFFF" stroke-width="8"/>';
+    s+='<rect x="640" y="220" width="360" height="96" rx="48" fill="#2FBF8F" stroke="#FFFFFF" stroke-width="6"/>';
+    s+='<text x="820" y="284" text-anchor="middle" font-size="44" font-weight="800" fill="#FFFFFF">TOKO PAK RAH</text>';
+    const jar=['#F58A3D','#FFC94D','#2FBF8F','#3D8BE8','#9B7BF5','#F0417C'];
+    for(let r2=0;r2<2;r2++){
+      const ry=520+r2*330;
+      s+='<rect x="540" y="'+ry+'" width="480" height="26" rx="13" fill="#C98A4B" stroke="#FFFFFF" stroke-width="4"/>';
+      for(let i2=0;i2<4;i2++){
+        const jx=580+i2*118, jh=110+(i2%2)*40;
+        s+='<rect x="'+jx+'" y="'+(ry-jh)+'" width="86" height="'+jh+'" rx="14" fill="'+jar[(i2+r2*3)%6]+'" stroke="#FFFFFF" stroke-width="5"/>';
+        s+='<rect x="'+(jx+10)+'" y="'+(ry-jh-16)+'" width="66" height="20" rx="9" fill="#FFFFFF" stroke="#C98A4B" stroke-width="3"/>';
+      }
+    }
+    s+='<rect y="1180" width="1080" height="740" fill="#E9D6B8"/>';
+    s+='<rect y="1180" width="1080" height="24" fill="#D6BF97"/>';
+    s+='<rect x="80" y="1260" width="920" height="180" rx="20" fill="#C98A4B" stroke="#FFFFFF" stroke-width="6"/>';
+    return s+'</svg>';},
+  /* balai dalam: dinding, bendera segitiga, jendela, lantai, kursi besar */
+  balai(){let s='<svg viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">';
+    s+='<rect width="1080" height="1920" fill="#EFE7D8"/>';
+    for(let i=0;i<9;i++){const px=90+i*105;
+      s+='<path d="M'+px+' 170 l44 0 -22 66 Z" fill="'+PAL[i%5]+'"/>';}
+    s+='<rect x="600" y="330" width="380" height="290" rx="18" fill="#CFEFFF" stroke="#FFFFFF" stroke-width="8"/>';
+    s+='<line x1="790" y1="330" x2="790" y2="620" stroke="#FFFFFF" stroke-width="8"/><line x1="600" y1="475" x2="980" y2="475" stroke="#FFFFFF" stroke-width="8"/>';
+    s+='<rect x="300" y="760" width="480" height="260" rx="86" fill="#3D8BE8" opacity=".28"/>';
+    s+='<rect y="1160" width="1080" height="760" fill="#E3D5BC"/>';
+    s+='<rect y="1160" width="1080" height="22" fill="#D2C1A2"/>';
+    return s+'</svg>';},
+  /* bukit sore: langit hangat, mentari rendah, bukit berlapis, pohon */
+  bukit(){let s='<svg viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">';
+    s+='<rect width="1080" height="1150" fill="#FFE3C2"/>';
+    s+='<circle cx="760" cy="900" r="150" fill="#FFC94D" stroke="#FFFFFF" stroke-width="8"/>';
+    s+=bgCloud(240,320,1.0)+bgCloud(880,480,0.8);
+    s+='<path d="M0 980 q300 -170 620 -30 q260 -120 460 10 L1080 1120 L0 1120 Z" fill="#E8B26B"/>';
+    s+='<path d="M0 1090 q340 -120 700 -10 q200 -80 380 20 L1080 1180 L0 1180 Z" fill="#D19A54"/>';
+    s+='<line x1="220" y1="1010" x2="220" y2="800" stroke="#7A5230" stroke-width="26" stroke-linecap="round"/>';
+    s+='<circle cx="220" cy="760" r="105" fill="#2E6B4F"/><circle cx="150" cy="820" r="70" fill="#3D8563"/><circle cx="295" cy="825" r="72" fill="#3D8563"/>';
+    s+='<rect y="1170" width="1080" height="750" fill="#C98A4B"/>';
+    s+='<rect y="1170" width="1080" height="22" fill="#B3793E"/>';
+    return s+'</svg>';},
+  /* malam bulan: langit biru tua, bulan + pendar, bintang, rumah berlampu */
+  malam(){let s='<svg viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">';
+    s+='<rect width="1080" height="1920" fill="#2C3E6B"/>';
+    s+='<circle cx="800" cy="330" r="190" fill="#FFF3C9" opacity=".18"/><circle cx="800" cy="330" r="120" fill="#FFF3C9"/>';
+    for(let i=0;i<26;i++){const sx=(i*137)%1020+30, sy=(i*211)%760+60;
+      s+='<circle cx="'+sx+'" cy="'+sy+'" r="'+(3+(i%3)*2)+'" fill="#FFF3C9" opacity=".8"/>';}
+    s+=bgHouse(220,1080,1.1,'#4A5578','#39415E',true)+bgHouse(620,1060,0.95,'#525D80','#39415E',true)+bgHouse(920,1090,0.9,'#4A5578','#39415E',false);
+    s+='<rect y="1160" width="1080" height="760" fill="#3A4468"/>';
+    s+='<rect y="1160" width="1080" height="20" fill="#2F3856"/>';
+    for(let i=0;i<7;i++){s+='<circle cx="'+(120+i*140)+'" cy="'+(1260+(i%3)*160)+'" r="8" fill="#FFD43B" opacity=".6"/>';}
+    return s+'</svg>';},
+  /* lapak siang: tenda blob + bendera + barisan tanah (dunia m0) */
+  lapak(){let s='<svg viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">';
+    s+='<rect width="1080" height="1150" fill="#DFF2FF"/>';
+    s+=bgSun(890,240,70)+bgCloud(300,260,0.9)+bgCloud(820,470,0.7);
+    s+='<rect y="1100" width="1080" height="820" fill="#BEE8B4"/>';
+    s+='<rect y="1100" width="1080" height="24" fill="#A8D89C"/>';
+    s+='<path d="M330 1080 q170 -420 290 -360 q160 -70 290 360 q-290 95 -580 0 Z" fill="#2FBF8F"/>';
+    s+='<path d="M430 1085 q-50 -320 190 -380 q-120 80 -100 380 Z" fill="#57D6A5" opacity=".5"/>';
+    s+='<ellipse cx="480" cy="930" rx="48" ry="58" fill="#FFFFFF" opacity=".5"/><ellipse cx="640" cy="945" rx="42" ry="52" fill="#FFFFFF" opacity=".4"/>';
+    s+='<line x1="620" y1="620" x2="620" y2="970" stroke="#1F7A5C" stroke-width="8" stroke-linecap="round"/>';
+    s+='<path d="M620 620 h52 l-16 20 16 20 h-52 Z" fill="#FFC94D" stroke="#4A3728" stroke-width="2"/>';
+    return s+'</svg>';}
+};
+
+/* ---- pembuat properti (SVG kecil; posisi dikendalikan tickScene) ---- */
+function pNum(txt,col,r,fs){
+  fs=fs||60;
+  return '<div class="fe" style="width:'+(r*2)+'px;height:'+(r*2)+'px;"><svg viewBox="0 0 '+r*2+' '+r*2+'" width="100%" height="100%" style="overflow:visible" xmlns="http://www.w3.org/2000/svg">'
+   +'<circle cx="'+r+'" cy="'+r+'" r="'+(r-6)+'" fill="#FFFFFF" stroke="'+col+'" stroke-width="8"/>'
+   +'<text x="'+r+'" y="'+(r+fs*0.36)+'" text-anchor="middle" font-size="'+fs+'" font-weight="800" fill="#2E3A28">'+txt+'</text></svg></div>';
+}
+function pSolid(txt,col,r,fs){
+  fs=fs||62;
+  return '<div class="fe" style="width:'+(r*2)+'px;height:'+(r*2)+'px;"><svg viewBox="0 0 '+r*2+' '+r*2+'" width="100%" height="100%" style="overflow:visible" xmlns="http://www.w3.org/2000/svg">'
+   +'<circle cx="'+r+'" cy="'+r+'" r="'+(r-6)+'" fill="'+col+'" stroke="#FFFFFF" stroke-width="7"/>'
+   +'<text x="'+r+'" y="'+(r+fs*0.36)+'" text-anchor="middle" font-size="'+fs+'" font-weight="800" fill="#FFFFFF">'+txt+'</text></svg></div>';
+}
+function pBoard(txt,w,col,fs){
+  fs=fs||40;
+  const h2=fs+56;
+  return '<div class="fe" style="width:'+w+'px;height:'+h2+'px;"><svg viewBox="0 0 '+w+' '+h2+'" width="100%" height="100%" style="overflow:visible" xmlns="http://www.w3.org/2000/svg">'
+   +'<rect x="5" y="5" width="'+(w-10)+'" height="'+(h2-10)+'" rx="26" fill="#FFFFFF" stroke="'+col+'" stroke-width="7"/>'
+   +'<text x="'+(w/2)+'" y="'+(h2/2+fs*0.36)+'" text-anchor="middle" font-size="'+fs+'" font-weight="800" fill="#2E3A28">'+txt+'</text></svg></div>';
+}
+function pStamp(txt,col,fs){
+  fs=fs||38;
+  const w=Math.max(420,txt.length*fs*0.62+120), h2=fs+50;
+  return '<div class="fe" style="width:'+w+'px;height:'+h2+'px;"><svg viewBox="0 0 '+w+' '+h2+'" width="100%" height="100%" style="overflow:visible" xmlns="http://www.w3.org/2000/svg">'
+   +'<rect x="5" y="5" width="'+(w-10)+'" height="'+(h2-10)+'" rx="'+(h2/2-5)+'" fill="'+col+'"/>'
+   +'<text x="'+(w/2)+'" y="'+(h2/2+fs*0.36)+'" text-anchor="middle" font-size="'+fs+'" font-weight="800" fill="#FFFFFF">'+txt+'</text></svg></div>';
+}
+function pBox(lab){
+  return '<div class="fe" style="width:150px;height:130px;"><svg viewBox="0 0 150 130" width="100%" height="100%" style="overflow:visible" xmlns="http://www.w3.org/2000/svg">'
+   +'<rect x="8" y="14" width="134" height="106" rx="14" fill="#E8B26B" stroke="#FFFFFF" stroke-width="6"/>'
+   +'<line x1="8" y1="52" x2="142" y2="52" stroke="#FFFFFF" stroke-width="5"/>'
+   +'<text x="75" y="96" text-anchor="middle" font-size="34" font-weight="800" fill="#FFFFFF">'+lab+'</text></svg></div>';
+}
+function pPlate(){
+  return '<div class="fe" style="width:130px;height:74px;"><svg viewBox="0 0 130 74" width="100%" height="100%" style="overflow:visible" xmlns="http://www.w3.org/2000/svg">'
+   +'<ellipse cx="65" cy="56" rx="60" ry="15" fill="#FFFFFF" stroke="#D8CBA8" stroke-width="4"/>'
+   +'<path d="M28 52 q37 -44 74 0 Z" fill="#FFC94D" stroke="#FFFFFF" stroke-width="4"/></svg></div>';
+}
+function pQ(){
+  return '<div class="fe" style="width:110px;height:140px;"><svg viewBox="0 0 110 140" width="100%" height="100%" style="overflow:visible" xmlns="http://www.w3.org/2000/svg">'
+   +'<text x="55" y="108" text-anchor="middle" font-size="120" font-weight="800" fill="#F0417C" stroke="#FFFFFF" stroke-width="3">?</text></svg></div>';
+}
+function pFeed(top,bot,col){
+  return '<div class="fe" style="width:560px;height:300px;"><svg viewBox="0 0 560 300" width="100%" height="100%" style="overflow:visible" xmlns="http://www.w3.org/2000/svg">'
+   +'<rect x="6" y="6" width="548" height="288" rx="30" fill="#FFFFFF" stroke="'+col+'" stroke-width="8"/>'
+   +'<circle cx="72" cy="86" r="38" fill="'+col+'"/>'
+   +'<rect x="130" y="56" width="330" height="26" rx="13" fill="#E3D5BC"/><rect x="130" y="96" width="240" height="22" rx="11" fill="#EDE2CC"/>'
+   +'<text x="280" y="196" text-anchor="middle" font-size="72" font-weight="800" fill="'+col+'">'+top+'</text>'
+   +'<text x="280" y="252" text-anchor="middle" font-size="34" font-weight="700" fill="rgba(46,58,40,.65)">'+bot+'</text></svg></div>';
+}
+function pTape(lab){
+  return '<div class="fe" style="width:760px;height:120px;"><svg viewBox="0 0 760 120" width="100%" height="100%" style="overflow:visible" xmlns="http://www.w3.org/2000/svg">'
+   +'<line x1="20" y1="70" x2="740" y2="70" stroke="#F0417C" stroke-width="10" stroke-dasharray="26 16" stroke-linecap="round"/>'
+   +'<circle cx="20" cy="70" r="18" fill="#F0417C"/><circle cx="740" cy="70" r="18" fill="#F0417C"/>'
+   +'<rect x="290" y="16" width="180" height="66" rx="33" fill="#FFFFFF" stroke="#F0417C" stroke-width="6"/>'
+   +'<text x="380" y="60" text-anchor="middle" font-size="40" font-weight="800" fill="#F0417C">'+lab+'</text></svg></div>';
+}
+function pMoonStick(txt,col){
+  return '<div class="fe" style="width:150px;height:190px;"><svg viewBox="0 0 150 190" width="100%" height="100%" style="overflow:visible" xmlns="http://www.w3.org/2000/svg">'
+   +'<circle cx="75" cy="64" r="56" fill="'+col+'" stroke="#FFFFFF" stroke-width="6"/>'
+   +'<text x="75" y="80" text-anchor="middle" font-size="42" font-weight="800" fill="#FFFFFF">'+txt+'</text>'
+   +'<line x1="75" y1="120" x2="75" y2="182" stroke="'+col+'" stroke-width="9" stroke-linecap="round"/></svg></div>';
+}
+
+/* ---- pabrik scene: html + mount -> tickScene per frame ---- */
+function mkSceneFactory(cfg){
+  return function(m){
+    const GY=cfg.gY||1160;
+    let back='', front='';
+    const props=(cfg.props||[]).map(p=>Object.assign({fn:'pop',out:9999,wob:0},p));
+    props.forEach(p=>{
+      const seg2=(p.front?front:back);
+      if(seg2===back) back+=p.html; else front+=p.html;
+    });
+    const cast=(cfg.cast||[]).map(c=>Object.assign({s:400,dir:1,acts:[]},c));
+    let h='<div class="cam">'+ (BGANIME[cfg.bg]||BGANIME.kampung)() + back;
+    cast.forEach(c=>{ h+=mkBlocky(c.who,c.s); });
+    h+=front+'</div>';
+    return {
+      html:h,
+      mount(root){
+        const E=root.querySelectorAll('.cam > .fe');
+        const G=root.querySelectorAll('.cam > .hsh');
+        const cam=root.querySelector('.cam');
+        const nb=back? props.filter(p=>!p.front).length : 0;
+        const backEls=[]; for(let i=0;i<nb;i++) backEls.push(E[i]);
+        const castParts=[]; cast.forEach((c,j)=>castParts.push(grabBlocky(E,G,j,nb,c.s)));
+        const frontEls=[]; const nF=props.length-nb;
+        for(let i=0;i<nF;i++) frontEls.push(E[nb+cast.length*6+i]);
+        return function tick(lt){
+          const T=lt+TM.m[cfg.mi];
+          shotCam(cam,lt,cfg.shots||[[0,1.05,-10,-10]]);
+          /* pemeran: jalan ke posisi, lalu aksi per jadwal (L8: pembicara
+             beraksi, lawan bereaksi) */
+          const stArr=[];
+          cast.forEach((c,j)=>{
+            const parts=castParts[j];
+            let st={x:c.x0,gY:GY,dir:c.dir,phase:(lt-c.t0)*9,walking:false,
+              mode:'idle',hop:0,crouch:0,vis:(lt>=c.t0)?1:0,tossK:0,pointDir:1};
+            if(lt>=c.t0&&lt<c.t1){
+              st.x=lerpK(c.x0,c.x1,seq(lt,c.t0,c.t1)); st.walking=(c.x0!==c.x1);
+            }else if(lt>=c.t1){ st.x=c.x1; }
+            c.acts.forEach(a=>{
+              if(lt>=a[0]&&lt<a[1]){
+                st.mode=a[2];
+                if(a[2]==='point'){st.pointDir=a[3]||1;}
+                if(a[2]==='toss'){st.tossK=eio(seq(lt,a[0],a[0]+0.35));}
+                if(a[2]==='up'||a[2]==='wave'){
+                  st.hop=(a[3]||0)*Math.abs(Math.sin(Math.PI*((lt-a[0])/(a[1]-a[0])*2%1)));
+                }
+              }
+            });
+            stArr.push(st);
+            tickBlocky(parts,T,st);
+          });
+          /* properti: masuk sesuai fn, keluar memudar, ikut diangkut bila
+             ada follow (mengikuti kepala pemeran - hukum angkut L7) */
+          let bi=0, fi=0;
+          props.forEach(p=>{
+            const el=p.front? frontEls[fi++] : backEls[bi++];
+            const k=eio(seq(lt,p.t0,p.t1));
+            const ko=clamp(1-seg(lt,p.out,p.out+0.4),0,1);
+            if(!el) return;
+            let x=p.x, y=p.y, sc=1, rot=0;
+            if(p.fn==='arc'){ x=lerpK(p.x0,p.x,k); y=lerpK(p.y0,p.y,k)-(p.lift||150)*Math.sin(Math.PI*k); sc=0.5+0.5*k; }
+            else if(p.fn==='slide'){ x=lerpK(p.x0,p.x,k); y=p.y; }
+            else if(p.fn==='rise'){ y=p.y+(1-k)*120; sc=0.6+0.4*k; }
+            else if(p.fn==='drop'){ y=p.y-(1-k)*150; sc=0.6+0.4*k; }
+            else { sc=0.3+0.7*backOut(k); }
+            if(k>=1&&p.wob) sc*=1+p.wob*Math.sin(T*2.3+p.x);
+            if(p.follow!=null){
+              const c=cast[p.follow], st=stArr[p.follow];
+              const ht=GY-(82+68+18+48)*(c.s/210);
+              x=st.x+(p.ox||0); y=ht+(p.oy||-70); rot=4*Math.sin(T*2.1);
+            }
+            el.style.opacity=(k<=0?0:ko).toFixed(3);
+            el.style.transform='translate('+x.toFixed(1)+'px,'+y.toFixed(1)+'px) scale('+sc.toFixed(3)+')'+(rot?(' rotate('+rot.toFixed(2)+'deg)'):'');
+          });
+        };
+      }
+    };
+  };
+}
+/* rakit 24 scene: film penuh m0/m7/m20 (frag_film) + scene anime baru */
+window.SCENEBUILD=[];
+SCENEBUILD[0]=window.FILMBUILD[0];
+SCENEBUILD[7]=window.FILMBUILD[1];
+SCENEBUILD[20]=window.FILMBUILD[2];
+/* ---------- ANIM v7: 21 SCENE ANIME BARU (rev28, L8) - konfigurasi
+   koreografi tiap momen suara m1-m23 (m0/m7/m20 = film penuh). Setiap
+   scene: latar BGANIME + pemeran blok beraksi + properti bergerak +
+   shot kamera. Hukum gestur dialog: pembicara (m.who) beraksi selama
+   suaranya berbunyi; lawan bicara bereaksi. Semua waktu relatif lt. ---------- */
+const CFGS=[
+/* m1 BEM: "yang penting ramai" - BEM melambai yakin, DANI menunjuk
+   protes, angka kira-kira melayang ragu */
+{mi:1,bg:'kampung',gY:1260,shots:[[0,1.05,-10,-6],[4.6,1.16,-70,-24]],
+ cast:[{who:'BEM',x0:-220,x1:430,t0:0.4,t1:2.4,acts:[[2.4,9.1,'wave']]},
+       {who:'DANI',x0:1300,x1:800,t0:1.1,t1:3.1,dir:-1,acts:[[3.1,8.9,'point',-1]]}],
+ props:[{html:pNum('180?','#3D8BE8',95,54),x:200,y:600,t0:2.6,t1:3.2,out:8.8,fn:'drop',wob:0.025},
+        {html:pNum('300?','#F0417C',95,54),x:660,y:540,t0:3.1,t1:3.7,out:8.8,fn:'drop',wob:0.025},
+        {html:pQ(),x:905,y:640,t0:3.9,t1:4.4,out:8.8,fn:'drop'}]},
+/* m2 NAD: daftar wajib - NAD menunjuk papan kebutuhan muncul bergiliran,
+   BEM masuk dari kanan lalu tertunduk (nod) */
+{mi:2,bg:'balai',gY:1270,shots:[[0,1.04,-15,-8],[6.2,1.14,-90,-30],[12.0,1.10,-40,-16]],
+ cast:[{who:'NAD',x0:-220,x1:170,t0:0.4,t1:2.4,acts:[[3.4,6.2,'point',1],[6.6,9.6,'point',1],[10.0,16.9,'point',1]]},
+       {who:'BEM',x0:1300,x1:880,t0:2.0,t1:4.0,dir:-1,acts:[[11.0,17.2,'nod']]}],
+ props:[{html:pBoard('BERAS: 30 KG',470,'#2FBF8F'),x:300,y:620,t0:3.0,t1:3.5,wob:0.02},
+        {html:pBoard('AYAM: 20 KG',470,'#F0417C'),x:300,y:800,t0:6.6,t1:7.1,wob:0.02},
+        {html:pBoard('AIR MINUM: 200 BOTOL',600,'#3D8BE8'),x:240,y:980,t0:10.0,t1:10.5,wob:0.02}]},
+/* m3 KAMU: papan pegangan tim diangkut, NAD menyetujui */
+{mi:3,bg:'balai',gY:1270,shots:[[0,1.06,-12,-8]],
+ cast:[{who:'KAMU',x0:-220,x1:420,t0:0.3,t1:2.2,acts:[[2.2,5.9,'point',1]]},
+       {who:'NAD',x0:1300,x1:790,t0:1.0,t1:2.8,dir:-1,acts:[[2.8,5.9,'nod']]}],
+ props:[{html:pBoard('ANGKA TERTULIS = PEGANGAN TIM',640,'#F58A3D'),x:220,y:660,t0:2.4,t1:2.9,front:1,follow:0,oy:-96,wob:0.02}]},
+/* m4 DANI: tes lapangan 150 vs 180, kurang 30 */
+{mi:4,bg:'lapak',gY:1240,shots:[[0,1.05,-12,-8],[5.4,1.14,-60,-24]],
+ cast:[{who:'DANI',x0:-220,x1:400,t0:0.4,t1:2.3,acts:[[3.4,5.3,'point',1],[6.6,10.9,'up',20]]},
+       {who:'NAD',x0:1300,x1:840,t0:1.2,t1:3.1,dir:-1,acts:[[3.1,10.9,'nod']]}],
+ props:[{html:pNum('150','#2FBF8F',95,56),x:150,y:580,t0:3.0,t1:3.6,out:6.4,fn:'drop'},
+        {html:pNum('180','#3D8BE8',95,56),x:560,y:560,t0:4.4,t1:5.0,out:6.4,fn:'drop'},
+        {html:pStamp('KURANG 30 KURSI','#F0417C',44),x:250,y:660,t0:6.6,t1:7.2,wob:0.03}]},
+/* m5 BEM: "pasti ada kursi tersembunyi" - BEM melambai percaya diri,
+   NAD menunjuk tidak setuju */
+{mi:5,bg:'balai',gY:1270,shots:[[0,1.06,-14,-8],[4.8,1.15,-75,-26]],
+ cast:[{who:'BEM',x0:-220,x1:430,t0:0.4,t1:2.3,acts:[[2.3,10.2,'wave']]},
+       {who:'NAD',x0:1300,x1:810,t0:1.3,t1:3.2,dir:-1,acts:[[3.2,10.2,'point',-1]]}],
+ props:[{html:pBoard('KURSI TERSEMBUNYI?',520,'#9B7BF5'),x:280,y:620,t0:3.4,t1:4.0,out:10.0,fn:'drop',wob:0.03},
+        {html:pQ(),x:850,y:600,t0:5.2,t1:5.7,out:10.0,fn:'drop'}]},
+/* m6 PAK RAH: neraca bikin orang percaya */
+{mi:6,bg:'toko',gY:1420,shots:[[0,1.05,-10,-10],[5.6,1.14,-70,-40]],
+ cast:[{who:'PAKRAH',x0:-220,x1:330,t0:0.4,t1:2.5,acts:[[4.0,6.0,'point',1],[7.4,12.0,'point',1]]},
+       {who:'DANI',x0:1300,x1:860,t0:1.4,t1:3.4,dir:-1,acts:[[3.4,12.0,'nod']]}],
+ props:[{html:pBox('5 KG'),x:430,y:980,t0:3.6,t1:4.2,wob:0.02},
+        {html:pBoard('NERACA = ALAT JUJUR',580,'#2FBF8F'),x:250,y:660,t0:7.0,t1:7.6,wob:0.02}]},
+/* m8 NAD: kursi ketemu - kotak diangkut lalu diturunkan, 90+20=110 */
+{mi:8,bg:'toko',gY:1420,shots:[[0,1.05,-10,-10],[4.8,1.15,-90,-40]],
+ cast:[{who:'NAD',x0:-220,x1:430,t0:0.4,t1:2.4,acts:[[6.6,8.6,'point',1],[8.8,11.0,'up',18]]},
+       {who:'DANI',x0:1300,x1:850,t0:1.3,t1:3.3,dir:-1,acts:[[8.8,11.0,'up',18]]}],
+ props:[{html:pBox('90'),x:0,y:0,t0:0.6,t1:99,front:1,follow:0,oy:-118},
+        {html:pNum('20','#2FBF8F',90,52),x:250,y:700,t0:5.0,t1:5.6,out:6.6,fn:'drop'},
+        {html:pSolid('110','#FFC94D',110,66),x:230,y:640,t0:6.8,t1:7.4,wob:0.03}]},
+/* m9 KAMU: sortasi kursi retak, layak 96 */
+{mi:9,bg:'balai',gY:1270,shots:[[0,1.05,-12,-8],[3.6,1.15,-150,-30]],
+ cast:[{who:'KAMU',x0:-220,x1:520,t0:0.4,t1:2.4,acts:[[2.6,3.1,'toss'],[3.4,9.2,'up',16]]},
+       {who:'NAD',x0:1300,x1:830,t0:1.2,t1:3.1,dir:-1,acts:[[3.1,9.2,'nod']]}],
+ props:[{html:pBox('RETAK'),x:520,y:1000,t0:2.0,t1:2.5,out:3.3,fn:'pop'},
+        {html:pStamp('LAYAK PAKAI: 96','#2FBF8F',42),x:240,y:700,t0:4.6,t1:5.2,wob:0.03}]},
+/* m10 PAK RAH: dipakai harus sama dengan tercatat */
+{mi:10,bg:'toko',gY:1420,shots:[[0,1.06,-12,-10],[4.2,1.16,-80,-40]],
+ cast:[{who:'PAKRAH',x0:-220,x1:380,t0:0.4,t1:2.4,acts:[[3.6,9.2,'point',1]]},
+       {who:'NAD',x0:1300,x1:840,t0:1.5,t1:3.4,dir:-1,acts:[[3.4,9.2,'nod']]}],
+ props:[{html:pBoard('DIPAKAI = TERCATAT',560,'#3D8BE8'),x:260,y:660,t0:3.2,t1:3.8,wob:0.02},
+        {html:pStamp('PEGANGAN: ANGKA','#F0417C',40),x:300,y:960,t0:6.4,t1:7.0,wob:0.02}]},
+/* m11 DANI: ukur jarak 3 meter + 200 botol */
+{mi:11,bg:'kampung',gY:1260,shots:[[0,1.05,-12,-6],[4.4,1.14,-80,-22]],
+ cast:[{who:'DANI',x0:-220,x1:400,t0:0.4,t1:2.3,acts:[[3.0,9.3,'point',1]]},
+       {who:'BEM',x0:1300,x1:850,t0:1.4,t1:3.3,dir:-1,acts:[[3.3,9.3,'nod']]}],
+ props:[{html:pTape('3 METER'),x:160,y:880,t0:2.6,t1:3.4,fn:'slide',x0:-700,wob:0.02},
+        {html:pStamp('AIR MINUM: 200 BOTOL','#3D8BE8',38),x:250,y:640,t0:6.2,t1:6.8,wob:0.02}]},
+/* m12 BEM: utang 9 juta takut dihitung */
+{mi:12,bg:'kampung',gY:1260,shots:[[0,1.08,-14,-10]],
+ cast:[{who:'BEM',x0:-220,x1:430,t0:0.3,t1:2.2,acts:[[2.2,5.6,'nod']]},
+       {who:'DANI',x0:1300,x1:800,t0:1.0,t1:2.9,dir:-1,acts:[[2.9,5.6,'wave']]}],
+ props:[{html:pNum('9 JUTA','#F0417C',100,44),x:620,y:600,t0:2.6,t1:3.2,out:5.5,fn:'drop',wob:0.03},
+        {html:pQ(),x:210,y:620,t0:3.6,t1:4.1,out:5.5,fn:'drop'}]},
+/* m13 NAD: utang yang jelas gampang dilunasi - trio berjalan bersama */
+{mi:13,bg:'bukit',gY:1280,shots:[[0,1.04,-10,-8],[6.4,1.15,-85,-30]],
+ cast:[{who:'NAD',x0:-240,x1:400,t0:0.4,t1:2.6,acts:[[4.4,13.2,'point',1]]},
+       {who:'BEM',x0:-340,x1:790,t0:0.8,t1:3.0,acts:[[5.2,13.2,'nod']]},
+       {who:'DANI',x0:1300,x1:930,t0:1.2,t1:3.2,dir:-1,acts:[[3.2,13.2,'nod']]}],
+ props:[{html:pBoard('UTANG JELAS = GAMPANG DILUNASI',660,'#2FBF8F'),x:210,y:620,t0:4.0,t1:4.6,wob:0.02},
+        {html:pNum('ANGKA = TEMAN','#9B7BF5',96,36),x:700,y:580,t0:8.6,t1:9.2,wob:0.02}]},
+/* m14 PUSAT: stiker jurus tulis angkanya - semua bersorak */
+{mi:14,bg:'lapak',gY:1240,shots:[[0,1.06,-14,-10],[3.4,1.16,-40,-30]],
+ cast:[{who:'PUSAT',x0:-220,x1:450,t0:0.3,t1:2.2,acts:[[3.2,8.5,'wave']]},
+       {who:'BEM',x0:-340,x1:180,t0:0.6,t1:2.5,acts:[[3.8,8.5,'up',20]]},
+       {who:'NAD',x0:-440,x1:720,t0:0.9,t1:2.8,acts:[[4.0,8.5,'up',20]]},
+       {who:'KAMU',x0:1300,x1:950,t0:1.2,t1:3.1,dir:-1,acts:[[4.4,8.5,'up',20]]}],
+ props:[{html:pStamp('JURUS TULIS ANGKANYA','#F0417C',52),x:270,y:600,t0:3.0,t1:3.7,wob:0.03},
+        {html:pBoard('terhitung · tercatat · teruji',640,'#FFC94D',36),x:220,y:760,t0:3.9,t1:4.4,wob:0.02}]},
+/* m15 KAMU: anak kecil kebagian nasi - anak blok mini berjalan, piring
+   masuk satu per satu */
+{mi:15,bg:'kampung',gY:1260,shots:[[0,1.05,-12,-8],[4.6,1.16,-70,-26]],
+ cast:[{who:'KAMU',x0:-220,x1:420,t0:0.4,t1:2.3,acts:[[2.9,9.1,'wave']]},
+       {who:'DANI',x0:1300,x1:860,t0:1.3,t1:3.2,dir:-1,acts:[[3.2,6.4,'nod'],[6.6,9.1,'up',16]]},
+       {who:'BEM',s:150,x0:-320,x1:640,t0:3.4,t1:4.6,acts:[[4.8,9.1,'nod']]}],
+ props:[{html:pPlate(),x:200,y:880,t0:5.0,t1:5.5,wob:0.02},
+        {html:pPlate(),x:400,y:860,t0:5.7,t1:6.2,wob:0.02},
+        {html:pPlate(),x:600,y:840,t0:6.4,t1:6.9,wob:0.02}]},
+/* m16 BEM ngaku: takut angka - NAD dan KAMU mendekat menghibur */
+{mi:16,bg:'bukit',gY:1280,shots:[[0,1.07,-14,-10],[4.4,1.16,-80,-30]],
+ cast:[{who:'BEM',x0:-220,x1:430,t0:0.3,t1:2.2,acts:[[2.2,9.4,'nod']]},
+       {who:'NAD',x0:-320,x1:170,t0:3.6,t1:5.4,acts:[[5.6,9.4,'up',14]]},
+       {who:'KAMU',x0:1300,x1:860,t0:3.9,t1:5.7,dir:-1,acts:[[5.9,9.4,'up',14]]}],
+ props:[{html:pBoard('TAKUT ANGKA',420,'#9B7BF5'),x:330,y:620,t0:2.4,t1:2.9,out:5.0,fn:'drop'},
+        {html:pBoard('DITULIS = BISA DIBENERIN',640,'#2FBF8F'),x:220,y:620,t0:5.4,t1:6.0,wob:0.02}]},
+/* m17 PUSAT: pertanyaan kampung - dua papan soal */
+{mi:17,bg:'balai',gY:1270,shots:[[0,1.05,-12,-8],[7.0,1.15,-90,-30],[13.2,1.12,-40,-18]],
+ cast:[{who:'PUSAT',x0:-220,x1:430,t0:0.4,t1:2.4,acts:[[3.0,17.6,'wave']]},
+       {who:'NAD',x0:1300,x1:850,t0:2.0,t1:4.0,dir:-1,acts:[[8.0,12.6,'point',-1],[13.6,17.6,'point',-1]]}],
+ props:[{html:pBoard('KURSI: 110 - 96 = ?',540,'#3D8BE8'),x:270,y:640,t0:6.4,t1:7.0,wob:0.02},
+        {html:pBoard('RUMOR: 300 - 180 = ?',540,'#F0417C'),x:270,y:840,t0:13.0,t1:13.6,wob:0.02},
+        {html:pQ(),x:880,y:600,t0:3.4,t1:4.0,out:6.2,fn:'drop'}]},
+/* m18 NAD jawab: 14 dan 120 */
+{mi:18,bg:'balai',gY:1270,shots:[[0,1.05,-12,-8],[7.4,1.16,-85,-30]],
+ cast:[{who:'NAD',x0:-220,x1:400,t0:0.4,t1:2.3,acts:[[3.6,7.0,'point',1],[8.0,16.4,'up',16]]},
+       {who:'KAMU',x0:1300,x1:840,t0:1.3,t1:3.2,dir:-1,acts:[[7.4,16.4,'up',18]]}],
+ props:[{html:pBoard('110 - 96 = 14',480,'#F0417C'),x:300,y:620,t0:3.2,t1:3.8,wob:0.02},
+        {html:pBoard('300 - 180 = 120',480,'#3D8BE8'),x:300,y:820,t0:7.0,t1:7.6,wob:0.02},
+        {html:pSolid('14','#F0417C',96,60),x:830,y:640,t0:3.9,t1:4.5,wob:0.03},
+        {html:pSolid('120','#3D8BE8',96,54),x:830,y:900,t0:7.7,t1:8.3,wob:0.03}]},
+/* m19 DANI cek feed: rumor 300 vs data 180 (malam hari) */
+{mi:19,bg:'malam',gY:1270,shots:[[0,1.06,-12,-10],[4.4,1.15,-80,-34]],
+ cast:[{who:'DANI',x0:-220,x1:400,t0:0.4,t1:2.3,acts:[[3.4,9.4,'point',1]]},
+       {who:'KAMU',x0:1300,x1:850,t0:1.4,t1:3.3,dir:-1,acts:[[3.3,9.4,'nod']]}],
+ props:[{html:pFeed('300','RUMOR DI FEED','#F0417C'),x:260,y:600,t0:2.8,t1:3.4,out:5.6,fn:'rise'},
+        {html:pFeed('180','DATA TERHITUNG','#2FBF8F'),x:260,y:600,t0:5.8,t1:6.4,fn:'rise',wob:0.02},
+        {html:pStamp('CEK SUMBER DULU','#FFC94D',36),x:300,y:960,t0:7.0,t1:7.6,wob:0.02}]},
+/* m21 KAMU: semua tercatat, semua kebagian - piring + badge 180/96 */
+{mi:21,bg:'lapak',gY:1240,shots:[[0,1.05,-12,-8],[4.8,1.14,-70,-26]],
+ cast:[{who:'BEM',x0:-240,x1:250,t0:0.4,t1:2.3,acts:[[3.6,11.2,'up',18]]},
+       {who:'NAD',x0:-340,x1:620,t0:0.7,t1:2.6,acts:[[4.0,11.2,'up',18]]},
+       {who:'KAMU',x0:1300,x1:900,t0:1.0,t1:2.9,dir:-1,acts:[[4.4,11.2,'wave']]}],
+ props:[{html:pSolid('180','#2FBF8F',100,58),x:150,y:580,t0:3.4,t1:4.0,wob:0.03},
+        {html:pSolid('96','#F0417C',100,58),x:690,y:580,t0:4.2,t1:4.8,wob:0.03},
+        {html:pBoard('SEMUA KEBAGIAN',470,'#FFC94D',40),x:300,y:800,t0:6.4,t1:7.0,wob:0.02}]},
+/* m22 PUSAT penutup: tulis angkanya - pemeran berkumpul */
+{mi:22,bg:'bukit',gY:1280,shots:[[0,1.05,-12,-8],[5.6,1.15,-80,-28]],
+ cast:[{who:'PUSAT',x0:-220,x1:430,t0:0.4,t1:2.4,acts:[[2.8,13.0,'wave']]},
+       {who:'BEM',x0:1300,x1:860,t0:1.2,t1:3.1,dir:-1,acts:[[3.1,13.0,'nod']]},
+       {who:'KAMU',x0:-320,x1:170,t0:1.6,t1:3.5,acts:[[3.7,13.0,'up',14]]}],
+ props:[{html:pBoard('MULAI SEKARANG: TULIS ANGKANYA',700,'#F0417C'),x:190,y:600,t0:4.4,t1:5.0,wob:0.02},
+        {html:pStamp('55% vs 45%: TERTULIS MENANG','#3D8BE8',36),x:230,y:790,t0:8.4,t1:9.0,wob:0.02}]},
+/* m23 teaser: besok papan harga - ratusan menanti, semua melambai */
+{mi:23,bg:'kampung',gY:1260,shots:[[0,1.06,-14,-8],[5.0,1.15,-75,-26]],
+ cast:[{who:'PUSAT',x0:-220,x1:420,t0:0.3,t1:2.2,acts:[[4.6,12.6,'wave']]},
+       {who:'BEM',x0:-340,x1:180,t0:0.5,t1:2.4,acts:[[4.8,12.6,'wave']]},
+       {who:'NAD',x0:-440,x1:660,t0:0.8,t1:2.7,acts:[[5.0,12.6,'wave']]},
+       {who:'DANI',x0:1300,x1:850,t0:1.1,t1:3.0,dir:-1,acts:[[5.0,12.6,'wave']]},
+       {who:'KAMU',x0:1400,x1:1030,t0:1.4,t1:3.3,dir:-1,acts:[[5.0,12.6,'wave',18]]}],
+ props:[{html:pStamp('BESOK: PAPAN HARGA LAPAK','#F0417C',44),x:250,y:600,t0:4.4,t1:5.0,wob:0.03},
+        {html:pSolid('RATUSAN','#FFC94D',104,44),x:690,y:590,t0:8.0,t1:8.6,wob:0.03}]}
+];
+/* pasang pabrik: setiap cfg jadi SCENEBUILD[i] (slot film sudah terisi) */
+CFGS.forEach(cfg=>{ SCENEBUILD[cfg.mi]=mkSceneFactory(cfg); });
 /* ---------- SEMUA HARUS TERHITUNG rev25: render per frame - SISTEM DESAIN
    CAIR v4 (otak/DESAIN-CAIR.md), produksi 9:16 SAJA. Caption sinematik
    ala motion-poster: SATU line fokus besar melayang di tengah (pesan
@@ -1131,17 +1515,45 @@ function renderSub(t, zoneBusy){
 }
 /* ---------- bangun momen dunia (3 scene foto vektor) + 2 poster +
    intro film (judul + produksi) ---------- */
-const PHOTOS=TM.photos;
-const SCENEW=PHOTOS.map(i=>[TM.m[i]-0.15,TM.m[i]+TM.d[i]+2.3]);
-/* ANIM v5: momen dunia = FILM PENUH (kepala mengambang hukum L5,
-   gerak kontinu per frame - otak/DESAIN-ANIM.md L5/L6) */
-const SCENES=PHOTOS.map((i,k)=>{
-  const m=MSGS[i];
+/* ANIM v7 ANIME PENUH (L8): SETIAP momen suara = scene film penuh -
+   latar anime, pemeran blok beraksi, properti, shot kamera, CAPANIME.
+   Jendela ketat: mulai 0.15s sebelum suara, selesai 0.35s setelahnya
+   (jeda antar scene = jeda napas ala film). */
+const EVST=[];
+TM.m.forEach(mi=>EVST.push(mi-0.15));
+TM.div.forEach(d=>EVST.push(d[0]));
+TM.flash.forEach(f=>EVST.push(f[0]-0.2));
+TM.posters.forEach(p=>EVST.push(p[0]-0.2));
+EVST.push(TM.intro[0][0], TM.intro[1][0], TM.quiz[0]-0.1, TM.end[0]-0.1, TM.dur);
+function evNext(t0){ let nx=TM.dur; for(const e of EVST){ if(e>t0+0.01&&e<nx) nx=e; } return nx; }
+/* L8 SERIAL FILM: semua lapisan scene HARD-CUT masuk (nol fade masuk),
+   fade keluar 0.18s yang bertumpuk tepat dengan lapisan berikutnya -
+   tidak ada jahitan layar kosong di tengah episode */
+function evWin(a){ return [a, evNext(a+0.1)-0.05]; }
+function hardO(t,a,b){
+  if(t<a||t>b+0.05) return 0;
+  return clamp(1-seg(t,b-0.13,0.18),0,1);
+}
+const SCENEW=TM.m.map(mi=>evWin(mi-0.15));
+function capAnime(m){
+  const c=CAST[m.who];
+  if(m.kind==='sticker'){
+    return '<div style="font-size:56px;letter-spacing:.04em;color:'+c.col+'">'+m.stk+'</div>'
+      +'<div style="font-size:34px;font-weight:700;margin-top:12px">'+m.stks+'</div>';
+  }
+  if(m.kind==='photo'){
+    return '<span style="color:'+c.col+'">'+c.name+'</span> · '+m.cap;
+  }
+  const safe=m.text.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+  return '<span class="spk" style="color:'+c.col+'">'+c.name+'</span><br>'+safe;
+}
+const SCENES=TM.m.map((mi,k)=>{
+  const m=MSGS[k];
   const el=document.createElement('div');
   el.className='scn';
-  const F=window.FILMBUILD[k](m);
+  const F=window.SCENEBUILD[k](m);
   el.innerHTML=F.html
-    +'<div class="scap">'+m.cap+'</div>';
+    +'<div class="scap">'+capAnime(m)+'</div>';
   document.getElementById('scenes').appendChild(el);
   return {el,scap:el.querySelector('.scap'),win:SCENEW[k],tick:F.mount(el)};
 });
@@ -1154,7 +1566,7 @@ const POSTERS=TM.posters.map(p=>{
    +confettiC([[130,600,14,0],[960,700,14,1],[120,1400,13,2],[980,1500,14,3]])+'</svg>'
    +'<div class="ptx">'+p[2]+'</div>';
   document.getElementById('posters').appendChild(el);
-  return {el,tx:el.querySelector('.ptx'),win:[p[0],p[1]]};
+  return {el,tx:el.querySelector('.ptx'),win:evWin(p[0])};
 });
 /* intro film: kartu judul tipografi -> kartu produksi */
 const intro1El=document.createElement('div');
@@ -1219,44 +1631,13 @@ function renderFrame(t){
     d.el.style.opacity=(0.5+0.35*Math.sin(t*0.7+d.ph)).toFixed(3);
     d.el.style.transform=`translate(${(Math.sin(t*0.3+d.ph)*20).toFixed(1)}px,${(Math.cos(t*0.26+d.ph)*16).toFixed(1)}px)`;
   }
-  /* line cerita: satu fokus besar, pesan lama memudar ke atas */
-  let cur=-1;
-  for(let i=0;i<MSGS.length;i++){ if(t>=TM.m[i]-0.001) cur=i; }
+  /* L8 ANIME PENUH NOL CHAT: lapisan baris melayang dihapus - semua
+     momen suara kini SCENE FILM penuh (lihat SCENES di bawah). */
   const sceneOn=SCENEW.some(w=>t>=w[0]&&t<=w[1]);
-  /* saat window penuh (scene/poster/flash/transisi) line dimudarkan */
-  const covered=sceneOn
-    ||TM.posters.some(w=>t>=w[0]-0.2&&t<=w[1]+0.2)
-    ||(t>=I1[0]&&t<=I2[1])
-    ||TM.flash.some(w=>t>=w[0]-0.2&&t<=w[1]+0.2)
-    ||TM.div.some(d=>t>=d[0]-0.1&&t<=d[0]+2.4)
-    ||(t>=TM.quiz[0]&&t<=TM.quiz[1]);
-  for(let i=0;i<LINEE.length;i++){
-    const L=LINEE[i];
-    if(covered){
-      L.el.style.opacity='0';
-      if(L.ul) L.ul.style.width='0px';
-    }else if(i===cur&&cur>=0){
-      /* FADE SEQUENCER: line baru mulai muncul 0.3s SETELAH line lama
-         selesai hilang (0.24s) - dua teks tidak pernah tampil bersamaan */
-      const k=eio(seg(t,TM.m[i]+0.3,0.35));
-      const drift=Math.sin(t*0.5+i)*3;
-      L.el.style.opacity=k.toFixed(3);
-      L.el.style.transform=`translateY(${((1-k)*36+drift).toFixed(1)}px) scale(1)`;
-      if(L.ul) L.ul.style.width=(k*Math.min(W*0.46,420)).toFixed(0)+'px';
-      if(L.av) L.av.style.transform=`rotate(${(Math.sin(t*2.1+i)*4).toFixed(2)}deg) translateY(${(Math.sin(t*1.6+i*1.3)*3).toFixed(1)}px)`;
-    }else if(!covered&&i===cur-1){
-      const kOut=seg(t,TM.m[i+1],0.24);
-      L.el.style.opacity=(1-kOut).toFixed(3);
-      L.el.style.transform=`translateY(${(-26*kOut).toFixed(1)}px) scale(${(1-0.06*kOut).toFixed(3)})`;
-      if(L.ul) L.ul.style.width='0px';
-    }else{
-      L.el.style.opacity='0';
-    }
-  }
   /* momen dunia: scene vektor full-bleed (nol raster) */
   for(const sc of SCENES){
     const win=sc.win;
-    const o=clamp(Math.min(seg(t,win[0],0.45),1-seg(t,win[1]-0.4,0.4)),0,1);
+    const o=hardO(t,win[0],win[1]);
     sc.el.style.opacity=o.toFixed(3);
     sc.el.style.display=o>0.004?'block':'none';
     const kb=seg(t,win[0],win[1]-win[0]);
@@ -1270,12 +1651,12 @@ function renderFrame(t){
   }
   /* poster sinematik + intro film */
   const POSTALL=POSTERS.concat([
-    {el:intro1El,tx:introTitleEl,tag:introTagEl,win:I1,fast:true},
-    {el:intro2El,tx:introProdEl,tag:introProdTagEl,win:I2}
+    {el:intro1El,tx:introTitleEl,tag:introTagEl,win:evWin(I1[0]),fast:true},
+    {el:intro2El,tx:introProdEl,tag:introProdTagEl,win:evWin(I2[0])}
   ]);
   for(const p of POSTALL){
     const win=p.win, df=p.fast?0.08:0.15, dd=p.fast?0.45:0.45;
-    const o=clamp(Math.min(seg(t,win[0],p.fast?0.3:0.5),1-seg(t,win[1]-0.45,0.45)),0,1);
+    const o=hardO(t,win[0],win[1]);
     p.el.style.opacity=o.toFixed(3);
     p.el.style.display=o>0.004?'block':'none';
     const kb=seg(t,win[0],win[1]-win[0]);
@@ -1292,7 +1673,8 @@ function renderFrame(t){
   /* transisi bab: waktu besar + blob daun */
   TREES.forEach((tr,k)=>{
     const d0=TM.div[k][0];
-    const o=clamp(Math.min(seg(t,d0,0.5),1-seg(t,d0+2.0,0.5)),0,1);
+    const w2=evWin(d0);
+    const o=hardO(t,w2[0],w2[1]);
     tr.el.style.opacity=o.toFixed(3);
     tr.el.style.display=o>0.004?'block':'none';
     const k1=eio(seg(t,d0+0.15,0.6));
@@ -1306,7 +1688,8 @@ function renderFrame(t){
     let activeF=-1, oF=0;
     for(let fi=0;fi<FLASHBODY.length;fi++){
       const f=FLASHBODY[fi].f;
-      const o=clamp(Math.min(seg(t,f.t0-0.2,0.4),1-seg(t,f.t1-0.3,0.35)),0,1);
+      const w3=evWin(f.t0-0.2);
+      const o=hardO(t,w3[0],w3[1]);
       if(o>oF){oF=o;activeF=fi;}
     }
     if(activeF>=0&&oF>0.004){
@@ -1350,8 +1733,9 @@ function renderFrame(t){
   }
   /* kuis lingkaran */
   {
-    const q0=TM.quiz[0], q1=TM.quiz[1];
-    const o=clamp(Math.min(seg(t,q0,0.45),1-seg(t,q1-0.35,0.35)),0,1);
+    const qw=evWin(TM.quiz[0]);
+    const q0=qw[0], q1=qw[1];
+    const o=hardO(t,q0,q1);
     quizEl.style.opacity=o.toFixed(3);
     quizEl.style.display=o>0.004?'block':'none';
     const k1=eio(seg(t,q0+0.25,0.6));

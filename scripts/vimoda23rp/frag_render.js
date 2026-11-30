@@ -29,17 +29,45 @@ function renderSub(t, zoneBusy){
 }
 /* ---------- bangun momen dunia (3 scene foto vektor) + 2 poster +
    intro film (judul + produksi) ---------- */
-const PHOTOS=TM.photos;
-const SCENEW=PHOTOS.map(i=>[TM.m[i]-0.15,TM.m[i]+TM.d[i]+2.3]);
-/* ANIM v5: momen dunia = FILM PENUH (kepala mengambang hukum L5,
-   gerak kontinu per frame - otak/DESAIN-ANIM.md L5/L6) */
-const SCENES=PHOTOS.map((i,k)=>{
-  const m=MSGS[i];
+/* ANIM v7 ANIME PENUH (L8): SETIAP momen suara = scene film penuh -
+   latar anime, pemeran blok beraksi, properti, shot kamera, CAPANIME.
+   Jendela ketat: mulai 0.15s sebelum suara, selesai 0.35s setelahnya
+   (jeda antar scene = jeda napas ala film). */
+const EVST=[];
+TM.m.forEach(mi=>EVST.push(mi-0.15));
+TM.div.forEach(d=>EVST.push(d[0]));
+TM.flash.forEach(f=>EVST.push(f[0]-0.2));
+TM.posters.forEach(p=>EVST.push(p[0]-0.2));
+EVST.push(TM.intro[0][0], TM.intro[1][0], TM.quiz[0]-0.1, TM.end[0]-0.1, TM.dur);
+function evNext(t0){ let nx=TM.dur; for(const e of EVST){ if(e>t0+0.01&&e<nx) nx=e; } return nx; }
+/* L8 SERIAL FILM: semua lapisan scene HARD-CUT masuk (nol fade masuk),
+   fade keluar 0.18s yang bertumpuk tepat dengan lapisan berikutnya -
+   tidak ada jahitan layar kosong di tengah episode */
+function evWin(a){ return [a, evNext(a+0.1)-0.05]; }
+function hardO(t,a,b){
+  if(t<a||t>b+0.05) return 0;
+  return clamp(1-seg(t,b-0.13,0.18),0,1);
+}
+const SCENEW=TM.m.map(mi=>evWin(mi-0.15));
+function capAnime(m){
+  const c=CAST[m.who];
+  if(m.kind==='sticker'){
+    return '<div style="font-size:56px;letter-spacing:.04em;color:'+c.col+'">'+m.stk+'</div>'
+      +'<div style="font-size:34px;font-weight:700;margin-top:12px">'+m.stks+'</div>';
+  }
+  if(m.kind==='photo'){
+    return '<span style="color:'+c.col+'">'+c.name+'</span> · '+m.cap;
+  }
+  const safe=m.text.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+  return '<span class="spk" style="color:'+c.col+'">'+c.name+'</span><br>'+safe;
+}
+const SCENES=TM.m.map((mi,k)=>{
+  const m=MSGS[k];
   const el=document.createElement('div');
   el.className='scn';
-  const F=window.FILMBUILD[k](m);
+  const F=window.SCENEBUILD[k](m);
   el.innerHTML=F.html
-    +'<div class="scap">'+m.cap+'</div>';
+    +'<div class="scap">'+capAnime(m)+'</div>';
   document.getElementById('scenes').appendChild(el);
   return {el,scap:el.querySelector('.scap'),win:SCENEW[k],tick:F.mount(el)};
 });
@@ -52,7 +80,7 @@ const POSTERS=TM.posters.map(p=>{
    +confettiC([[130,600,14,0],[960,700,14,1],[120,1400,13,2],[980,1500,14,3]])+'</svg>'
    +'<div class="ptx">'+p[2]+'</div>';
   document.getElementById('posters').appendChild(el);
-  return {el,tx:el.querySelector('.ptx'),win:[p[0],p[1]]};
+  return {el,tx:el.querySelector('.ptx'),win:evWin(p[0])};
 });
 /* intro film: kartu judul tipografi -> kartu produksi */
 const intro1El=document.createElement('div');
@@ -117,44 +145,13 @@ function renderFrame(t){
     d.el.style.opacity=(0.5+0.35*Math.sin(t*0.7+d.ph)).toFixed(3);
     d.el.style.transform=`translate(${(Math.sin(t*0.3+d.ph)*20).toFixed(1)}px,${(Math.cos(t*0.26+d.ph)*16).toFixed(1)}px)`;
   }
-  /* line cerita: satu fokus besar, pesan lama memudar ke atas */
-  let cur=-1;
-  for(let i=0;i<MSGS.length;i++){ if(t>=TM.m[i]-0.001) cur=i; }
+  /* L8 ANIME PENUH NOL CHAT: lapisan baris melayang dihapus - semua
+     momen suara kini SCENE FILM penuh (lihat SCENES di bawah). */
   const sceneOn=SCENEW.some(w=>t>=w[0]&&t<=w[1]);
-  /* saat window penuh (scene/poster/flash/transisi) line dimudarkan */
-  const covered=sceneOn
-    ||TM.posters.some(w=>t>=w[0]-0.2&&t<=w[1]+0.2)
-    ||(t>=I1[0]&&t<=I2[1])
-    ||TM.flash.some(w=>t>=w[0]-0.2&&t<=w[1]+0.2)
-    ||TM.div.some(d=>t>=d[0]-0.1&&t<=d[0]+2.4)
-    ||(t>=TM.quiz[0]&&t<=TM.quiz[1]);
-  for(let i=0;i<LINEE.length;i++){
-    const L=LINEE[i];
-    if(covered){
-      L.el.style.opacity='0';
-      if(L.ul) L.ul.style.width='0px';
-    }else if(i===cur&&cur>=0){
-      /* FADE SEQUENCER: line baru mulai muncul 0.3s SETELAH line lama
-         selesai hilang (0.24s) - dua teks tidak pernah tampil bersamaan */
-      const k=eio(seg(t,TM.m[i]+0.3,0.35));
-      const drift=Math.sin(t*0.5+i)*3;
-      L.el.style.opacity=k.toFixed(3);
-      L.el.style.transform=`translateY(${((1-k)*36+drift).toFixed(1)}px) scale(1)`;
-      if(L.ul) L.ul.style.width=(k*Math.min(W*0.46,420)).toFixed(0)+'px';
-      if(L.av) L.av.style.transform=`rotate(${(Math.sin(t*2.1+i)*4).toFixed(2)}deg) translateY(${(Math.sin(t*1.6+i*1.3)*3).toFixed(1)}px)`;
-    }else if(!covered&&i===cur-1){
-      const kOut=seg(t,TM.m[i+1],0.24);
-      L.el.style.opacity=(1-kOut).toFixed(3);
-      L.el.style.transform=`translateY(${(-26*kOut).toFixed(1)}px) scale(${(1-0.06*kOut).toFixed(3)})`;
-      if(L.ul) L.ul.style.width='0px';
-    }else{
-      L.el.style.opacity='0';
-    }
-  }
   /* momen dunia: scene vektor full-bleed (nol raster) */
   for(const sc of SCENES){
     const win=sc.win;
-    const o=clamp(Math.min(seg(t,win[0],0.45),1-seg(t,win[1]-0.4,0.4)),0,1);
+    const o=hardO(t,win[0],win[1]);
     sc.el.style.opacity=o.toFixed(3);
     sc.el.style.display=o>0.004?'block':'none';
     const kb=seg(t,win[0],win[1]-win[0]);
@@ -168,12 +165,12 @@ function renderFrame(t){
   }
   /* poster sinematik + intro film */
   const POSTALL=POSTERS.concat([
-    {el:intro1El,tx:introTitleEl,tag:introTagEl,win:I1,fast:true},
-    {el:intro2El,tx:introProdEl,tag:introProdTagEl,win:I2}
+    {el:intro1El,tx:introTitleEl,tag:introTagEl,win:evWin(I1[0]),fast:true},
+    {el:intro2El,tx:introProdEl,tag:introProdTagEl,win:evWin(I2[0])}
   ]);
   for(const p of POSTALL){
     const win=p.win, df=p.fast?0.08:0.15, dd=p.fast?0.45:0.45;
-    const o=clamp(Math.min(seg(t,win[0],p.fast?0.3:0.5),1-seg(t,win[1]-0.45,0.45)),0,1);
+    const o=hardO(t,win[0],win[1]);
     p.el.style.opacity=o.toFixed(3);
     p.el.style.display=o>0.004?'block':'none';
     const kb=seg(t,win[0],win[1]-win[0]);
@@ -190,7 +187,8 @@ function renderFrame(t){
   /* transisi bab: waktu besar + blob daun */
   TREES.forEach((tr,k)=>{
     const d0=TM.div[k][0];
-    const o=clamp(Math.min(seg(t,d0,0.5),1-seg(t,d0+2.0,0.5)),0,1);
+    const w2=evWin(d0);
+    const o=hardO(t,w2[0],w2[1]);
     tr.el.style.opacity=o.toFixed(3);
     tr.el.style.display=o>0.004?'block':'none';
     const k1=eio(seg(t,d0+0.15,0.6));
@@ -204,7 +202,8 @@ function renderFrame(t){
     let activeF=-1, oF=0;
     for(let fi=0;fi<FLASHBODY.length;fi++){
       const f=FLASHBODY[fi].f;
-      const o=clamp(Math.min(seg(t,f.t0-0.2,0.4),1-seg(t,f.t1-0.3,0.35)),0,1);
+      const w3=evWin(f.t0-0.2);
+      const o=hardO(t,w3[0],w3[1]);
       if(o>oF){oF=o;activeF=fi;}
     }
     if(activeF>=0&&oF>0.004){
@@ -248,8 +247,9 @@ function renderFrame(t){
   }
   /* kuis lingkaran */
   {
-    const q0=TM.quiz[0], q1=TM.quiz[1];
-    const o=clamp(Math.min(seg(t,q0,0.45),1-seg(t,q1-0.35,0.35)),0,1);
+    const qw=evWin(TM.quiz[0]);
+    const q0=qw[0], q1=qw[1];
+    const o=hardO(t,q0,q1);
     quizEl.style.opacity=o.toFixed(3);
     quizEl.style.display=o>0.004?'block':'none';
     const k1=eio(seg(t,q0+0.25,0.6));

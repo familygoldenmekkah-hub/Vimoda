@@ -1,6 +1,6 @@
-/* ---------- ANIM v6 BLOCKY SERIAL FILM (rev27, otak/DESAIN-ANIM.md L7,
-   perintah pemilik 2026-11-29: "kaya gaya roblox, banyak aksinya keliatan
-   karakter, terasa seperti serial film"). L5 TETAP: NOL FITUR RUPA MAKHLUK
+/* ---------- ANIM v7 ANIME PENUH SERIAL FILM (rev28, otak/DESAIN-ANIM.md L7+L8,
+   perintah pemilik 2026-11-29: "rombak total, full gaya animasi
+   Doraemon, tidak gaya pesan lagi - semua momen jadi scene film"). L5 TETAP: NOL FITUR RUPA MAKHLUK
    dan KEPALA MENGAMBANG - kepala blok membulat melayang ber-gap di atas
    torso (nol sambungan tengkuk). L6 TETAP: gerak kontinu per frame. L7 BARU: badan blok
    ber-outline ala Roblox (torso, dua lengan, dua kaki) + AKSI KAYA:
@@ -21,6 +21,7 @@ const HEADACC6={
   NAD:'<g transform="rotate(10 46 8)"><rect x="31" y="-3" width="23" height="15" rx="5" fill="#EAFBF3" stroke="#2FBF8F" stroke-width="3"/><line x1="35" y1="3" x2="49" y2="3" stroke="#57D6A5" stroke-width="2.5"/><line x1="35" y1="8" x2="45" y2="8" stroke="#57D6A5" stroke-width="2.5"/></g>',
   DANI:'<line x1="46" y1="6" x2="46" y2="-8" stroke="#9B7BF5" stroke-width="4" stroke-linecap="round"/><circle cx="46" cy="-11" r="7.5" fill="#EDE9FE" stroke="#9B7BF5" stroke-width="3.5"/>',
   KAMU:'<path d="M13 11 L32 -9 L51 11 Z" fill="#FFC94D" stroke="#FFFFFF" stroke-width="3"/><circle cx="43" cy="-2" r="3.5" fill="#F58A3D"/>',
+  PAKRAH:'<line x1="30" y1="8" x2="30" y2="-7" stroke="#3D8BE8" stroke-width="4" stroke-linecap="round"/><line x1="13" y1="-7" x2="47" y2="-7" stroke="#3D8BE8" stroke-width="4" stroke-linecap="round"/><path d="M9 -7 l5 10 h-10 Z" fill="#6FAEF5" stroke="#FFFFFF" stroke-width="2"/><path d="M51 -7 l5 10 h-10 Z" fill="#6FAEF5" stroke="#FFFFFF" stroke-width="2"/><circle cx="30" cy="-10" r="4" fill="#3D8BE8"/>',
   PUSAT:'<line x1="32" y1="6" x2="32" y2="-12" stroke="#8A5A28" stroke-width="4.5" stroke-linecap="round"/><path d="M32 -12 h18 l-6 7 6 7 h-18 Z" fill="#FFC94D" stroke="#4A3728" stroke-width="1.5"/>'
 };
 /* rig blocky: s = tinggi total px; parts: bayangan, kakiL, kakiR, torso,
@@ -69,18 +70,21 @@ function tickBlocky(o,t,st){
   o.sh.style.opacity=(vis*(0.18-0.0015*hop)).toFixed(3);
   o.lgL.style.transform='translate('+(x-legW/2-4*k).toFixed(1)+'px,'+hipY.toFixed(1)+'px) rotate('+lL.toFixed(2)+'deg)';
   o.lgR.style.transform='translate('+(x+legW/2-4*k).toFixed(1)+'px,'+hipY.toFixed(1)+'px) rotate('+lR.toFixed(2)+'deg)';
-  o.tr.style.transform='translate('+(x-torsoW/2).toFixed(1)+'px,'+(hipY-torsoH).toFixed(1)+'px) scale('+br.toFixed(4)+')';
+  o.tr.style.transform='translate('+(x-torsoW/2).toFixed(1)+'px,'+(hipY-torsoH+8*k).toFixed(1)+'px) scale('+br.toFixed(4)+')';
   let aL,aR;
   if(st.mode==='carry'){const sw=3*Math.sin(t*2.1);aL=aR=-150+sw;}
   else if(st.mode==='up'){aL=aR=-165+8*Math.sin(t*7+x*0.02);}
   else if(st.mode==='point'){aR=st.pointDir>0?-95:95;aL=4*Math.sin(t*1.4);}
   else if(st.mode==='toss'){aR=-60-(st.tossK||0)*115;aL=0;}
+  else if(st.mode==='wave'){aR=-152+18*Math.sin(t*8+x*0.02);aL=-16;}
+  else if(st.mode==='nod'){aL=aR=5*Math.sin(t*2+x*0.01);}
   else if(st.walking){aL=-24*Math.sin(walkPhase);aR=24*Math.sin(walkPhase);}
   else{aL=aR=2.5*Math.sin(t*1.3+x*0.013);}
   o.arL.style.transform='translate('+(x-torsoW/2-3*k).toFixed(1)+'px,'+shoulderY.toFixed(1)+'px) rotate('+aL.toFixed(2)+'deg)';
   o.arR.style.transform='translate('+(x+torsoW/2-armW+3*k).toFixed(1)+'px,'+shoulderY.toFixed(1)+'px) rotate('+aR.toFixed(2)+'deg)';
   const bob=(st.walking?6:5)*Math.sin(t*1.7+x*0.013);
-  o.hd.style.transform='translate('+(x-30*k+dir*2).toFixed(1)+'px,'+(shoulderY-gap-74*k+bob-hop*0.35).toFixed(1)+'px) rotate('+(dir*2).toFixed(2)+'deg)';
+  const nodK=st.mode==='nod'?Math.sin(t*9+x*0.02):0;
+  o.hd.style.transform='translate('+(x-30*k+dir*2).toFixed(1)+'px,'+(shoulderY-gap-74*k+bob-hop*0.35+7*nodK).toFixed(1)+'px) rotate('+(dir*2+6*nodK).toFixed(2)+'deg)';
   const sw2=74*k,sh2=16*k;
   o.sh.style.transform='translate('+(x-sw2/2).toFixed(1)+'px,'+(gY-sh2/2).toFixed(1)+'px) scale('+clamp(1-0.008*hop,0.6,1).toFixed(3)+',1)';
 }

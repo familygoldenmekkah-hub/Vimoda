@@ -34,6 +34,30 @@
 
 ## Riwayat ringkas
 
+- 2026-11-29 — REV28 ANIM v7 "ANIME PENUH, NOL CHAT" (perintah pemilik:
+  "rombak total, full gaya animasi Doraemon, tidak gaya chat lagi").
+  Hukum L8 baru (otak/DESAIN-ANIM.md): lapisan baris melayang gaya pesan
+  DIHAPUS TOTAL (LINEE + avatar + sapuan garis + CSS .ln dihapus; kata
+  penandanya masuk daftar terlarang QA). SETIAP momen suara (24 momen)
+  kini SCENE FILM penuh: latar anime flat ber-outline BGANIME (kampung
+  pagi, toko sembako, balai dalam, bukit sore, malam bulan, lapak),
+  pemeran blok beraksi (L7), properti bergerak (pop/arc/slide/rise/drop/
+  diangkut mengikuti kepala), shot kamera, dan dialog sebagai CAPANIME -
+  subtitel anime putih ber-outline gelap dengan nama pembicara berwarna
+  cast. Hukum gestur dialog: pembicara beraksi selama suaranya berbunyi
+  (wave/point/nod/up/carry/toss); lawan bicara bereaksi. 21 scene baru
+  dikoreografikan (m1-m6, m8-m19, m21-m23); m0/m7/m20 tetap film penuh;
+  kuis tetap. Mode rig baru: wave + nod (anggukan kepala). Anak kecil
+  blok mini (s=150) muncul di m15 (momen kebagian). PAKRAH kini punya
+  aksesor neraca di atas kepala. Perbaikan saat smoke: penempatan cfg
+  per mi (bukan indeks array), sceneOn hilang setelah bedah, teks
+  "undefined" 16px dari aksesor PAKRAH yang belum ada, ground toko
+  1530 menembus zona UI (turun ke 1420), torso menutup pangkal kaki.
+  Rombakan kedua: semua lapisan scene (scene, poster, transisi bab,
+  diagram, kuis) kini HARD-CUT masuk ala serial film dengan fade keluar
+  0.18s yang selalu bertumpuk dengan lapisan berikutnya - jahitan layar
+  kosong antar lapisan dihapus (frame sampel tak pernah jatuh di kegelapan;
+  diperiksa menyapu tiap 0.1s dari 10s sampai 365s). QA + fontcheck OK.
 - 2026-11-29 — REV27 ANIM v6 "BLOCKY SERIAL FILM" (perintah pemilik:
   "kaya gaya roblox, banyak aksinya keliatan karakter, terasa seperti
   serial film"). Hukum L7 baru (otak/DESAIN-ANIM.md): makhluk berbadan
