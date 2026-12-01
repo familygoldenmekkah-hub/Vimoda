@@ -119,3 +119,10 @@ Serial anime vertical 9:16 untuk media sosial. Episode 1 **"Hujan Pertama"** (±
 sudah rilis di [`nadi-anime-serial/ep01-hujan-pertama/`](nadi-anime-serial/ep01-hujan-pertama/) —
 video final, naskah, 10 panel art, dan 11 segmen suara. Formula produksi lengkap:
 [`nadi-anime-serial/PIPELINE.md`](nadi-anime-serial/PIPELINE.md).
+
+---
+
+## Serial Anime DETEKTIF ANGKA (baru — diproduksi agent VIMODA)
+Anime misteri-petualangan edukatif bergaya detektif klasik, **seluruh cast laki-laki**.
+Episode 1 **"Pengenalan Bilangan"** sudah rilis di [`detektif-angka/ep01-pengenalan-bilangan/`](detektif-angka/ep01-pengenalan-bilangan/) —
+video final, naskah, 10 panel art, dan segmen suara. Tema tetap setiap episode: teka-teki & deduksi ala detektif legendaris.

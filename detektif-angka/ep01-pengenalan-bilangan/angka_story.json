@@ -1,0 +1,169 @@
+{
+  "series": {
+    "title": "DETEKTIF ANGKA",
+    "tagline": "Setiap angka menyimpan petunjuk.",
+    "episode": 1,
+    "episode_title": "Pengenalan Bilangan",
+    "next_episode_title": "Sandi Faktor 36",
+    "language": "id",
+    "format": "9:16 portrait, 1080x1920, 30 fps"
+  },
+  "style_block": "premium 2D hand-drawn Japanese anime film still, classic TV detective anime style, flat cel shading with sharp clean line art, dramatic chiaroscuro lighting, volumetric spotlight beams through dusty air, detailed painterly background art, deep blue and golden amber palette, high contrast, high detail, masterpiece quality, professional film composition, vertical portrait composition, NOT 3D, NOT CGI, NOT Pixar, NOT Disney, NOT photorealistic, cast consists only of boys, no female characters, absolutely no text, no letters, no numbers except story props, no watermark, no speech bubbles",
+  "characters": {
+    "raka": {
+      "name": "Raka",
+      "identity_block": "Raka, a 12-year-old Indonesian boy detective with neat short dark navy-blue hair, large perfectly ROUND circular wire-frame glasses (two perfect circles) that flash a sharp white glint, wearing a navy blue detective jacket over a white shirt, a red neckerchief scarf tied in a soft knot around his neck, dark shorts and white sneakers, holding a brass magnifying glass, smart calm confident expression",
+      "persona": "Detektif cilik tenang dan cerdas; gaya deduksi dramatis ala detektif legendaris; kacamata berkilau setiap menemukan jawaban.",
+      "voice": "tongtong",
+      "speed": 1.0,
+      "pitch": 0.78
+    },
+    "bima": {
+      "name": "Bima",
+      "identity_block": "Bima, a 12-year-old Indonesian boy with messy chestnut-brown hair, bright hazel eyes, wearing an orange-yellow hoodie jacket over a white t-shirt, cargo pants and sneakers, carrying a flashlight and a small backpack, energetic loyal best friend",
+      "persona": "Energik, setia, suka bertanya; asisten deduksi yang mencatat semua petunjuk.",
+      "voice": "tongtong",
+      "speed": 1.0,
+      "pitch": 0.72
+    },
+    "penjaga": {
+      "name": "Pak Dane (Penjaga Museum)",
+      "identity_block": "Pak Dane, an elderly Indonesian museum night guard with grey hair and a kind knowing smile, wearing a dark green security uniform and a peaked cap, holding a thermos",
+      "persona": "Misterius namun hangat; pembuat teka-teki brankas; mentor tersembunyi detektif muda.",
+      "voice": "tongtong",
+      "speed": 0.92,
+      "pitch": 0.62
+    },
+    "narator": {
+      "name": "Narator (VO)",
+      "voice": "xiaochen",
+      "speed": 1.05,
+      "pitch": 1.0
+    }
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "framing": "wide cinematic establishing",
+      "mood": "misterius, megah",
+      "effect": "zoom_in",
+      "min_dur": 6.0,
+      "image_prompt": "wide cinematic establishing shot inside a grand science museum at midnight, a massive ancient steel archive vault with a glowing golden number keypad, a cryptic glowing message on the vault screen, dramatic spotlight beams cutting through dusty air, tall display cases with geometric artifacts, deep blue darkness with amber highlights",
+      "audio": [
+        {"speaker": "narator", "text": "Tengah malam. Brankas museum terkunci — pelakunya menantang: hanya yang paham angka boleh masuk.", "tts_hint": ""}
+      ],
+      "overlay": {"type": "title", "main": "PENGENALAN BILANGAN", "sub": "DETEKTIF ANGKA — EPISODE 1"}
+    },
+    {
+      "id": 2,
+      "framing": "medium dynamic shot",
+      "mood": "memasuki lokasi, penuh semangat",
+      "effect": "pan_left",
+      "min_dur": 5.0,
+      "image_prompt": "medium dynamic shot of two boy detectives entering the grand museum hall at night, Raka in front raising his brass magnifying glass, Bima behind sweeping a bright flashlight beam across the marble floor, dust particles glowing in the light beams, long dramatic shadows, mysterious atmosphere",
+      "audio": [
+        {"speaker": "raka", "text": "Detektif Raka tiba di lokasi! Bima, senter siap!", "tts_hint": ""},
+        {"speaker": "bima", "text": "Siap, kapten! Jejak kaki bercahaya, satu sampai tujuh!", "tts_hint": ""}
+      ],
+      "overlay": null
+    },
+    {
+      "id": 3,
+      "framing": "top-down close shot",
+      "mood": "petunjuk pertama, penasaran",
+      "effect": "zoom_out",
+      "min_dur": 5.0,
+      "image_prompt": "top-down close shot of a trail of glowing golden footprints on the dark marble museum floor, each footprint marked with a luminous number in sequence one two three four five six seven, a flashlight beam illuminating the trail, two boy detective shoes visible at the lower edge",
+      "audio": [
+        {"speaker": "raka", "text": "Bilangan asli: angka untuk menghitung — satu, dua, tiga. Selalu mulai dari satu.", "tts_hint": ""}
+      ],
+      "overlay": null
+    },
+    {
+      "id": 4,
+      "framing": "medium shot",
+      "mood": "teka-teki pintu",
+      "effect": "pan_right",
+      "min_dur": 5.5,
+      "image_prompt": "medium shot of Bima pointing at an ancient stone door carved with a large glowing zero symbol and a golden number keypad, Raka beside him thinking with hand on chin, his large perfectly ROUND circular glasses and red neckerchief scarf clearly visible, two flashlight beams crossing, mysterious blue and amber lighting, dust in the air, 2D anime cel shading",
+      "audio": [
+        {"speaker": "bima", "text": "Kapten, pintu ini minta angka nol!", "tts_hint": ""},
+        {"speaker": "raka", "text": "Kalau nol ikut menghitung, namanya bilangan cacah: nol, satu, dua, tiga...", "tts_hint": ""}
+      ],
+      "overlay": null
+    },
+    {
+      "id": 5,
+      "framing": "wide shot",
+      "mood": "jegang, turun ke bawah tanah",
+      "effect": "zoom_in_fast",
+      "min_dur": 6.0,
+      "image_prompt": "wide shot inside an old museum elevator, two ORIGINAL boy detective characters standing side by side, Raka on the left wearing his navy jacket with a red neckerchief scarf tied in a visible knot at the collar (a scarf knot, absolutely no bow tie), his large perfectly ROUND circular glasses catching the light, Bima on the right in his orange hoodie holding a flashlight, above the elevator door a glowing red floor indicator display showing a downward arrow and the red number -2, dramatic metallic interior with volumetric ceiling light beams, 2D hand-drawn anime cel shading, original character design, not copying any existing anime character",
+      "audio": [
+        {"speaker": "bima", "text": "Wah, liftnya turun ke lantai minus dua!", "tts_hint": ""},
+        {"speaker": "raka", "text": "Di bawah nol ada negatif: minus dua, minus satu, nol, satu, dua. Itu bilangan bulat.", "tts_hint": ""}
+      ],
+      "overlay": null
+    },
+    {
+      "id": 6,
+      "framing": "close-up",
+      "mood": "petunjuk pamungkas, misteri menguat",
+      "effect": "zoom_in_slow",
+      "min_dur": 5.0,
+      "image_prompt": "close-up of the vault screen showing a cryptic glowing golden sequence of the prime numbers two three five seven eleven, the numbers reflected in Raka's large round glasses in the foreground, darkness around, intense mysterious mood",
+      "audio": [
+        {"speaker": "raka", "text": "Pesan terakhir: dua, tiga, lima, tujuh, sebelas. Deret aneh... tapi familiar.", "tts_hint": ""}
+      ],
+      "overlay": null
+    },
+    {
+      "id": 7,
+      "framing": "dramatic close-up",
+      "mood": "deduksi klimaks, berkilau",
+      "effect": "zoom_in",
+      "min_dur": 5.5,
+      "image_prompt": "extreme close-up of Raka's face filling most of the frame, his large perfectly ROUND circular wire-frame glasses flashing a sharp white diagonal glint across both lenses, confident half-smile, collar of his navy blue detective jacket and the knot of his red neckerchief scarf visible at the bottom edge, dramatic rim lighting and lens flare, dark museum background with golden bokeh spotlights, classic 2D detective anime deduction moment, hand-drawn cel shading",
+      "audio": [
+        {"speaker": "raka", "text": "Semuanya hanya habis dibagi satu dan dirinya sendiri. Ah-ha! Ini bilangan prima — sekaligus kunci brankasnya!", "tts_hint": ""}
+      ],
+      "overlay": null
+    },
+    {
+      "id": 8,
+      "framing": "dynamic action shot",
+      "mood": "berdebar, brankas terbuka",
+      "effect": "zoom_out",
+      "min_dur": 5.0,
+      "image_prompt": "dynamic shot of a massive steel vault door swinging open with a burst of golden light and flying dust, the glowing golden keypad beside it with exactly five keys lit up showing the digits 2 3 5 7 11, Bima in his orange-yellow hoodie pressing the keypad, a golden medal and a blank parchment scroll inside the vault, high energy 2D anime cel shading, absolutely no text, no letters, no Chinese characters, no signage anywhere in the image",
+      "audio": [
+        {"speaker": "bima", "text": "Kode masuk: dua, tiga, lima, tujuh, sebelas!", "tts_hint": ""}
+      ],
+      "overlay": null
+    },
+    {
+      "id": 9,
+      "framing": "warm wide shot",
+      "mood": "fajar, kemenangan hangat",
+      "effect": "pan_left",
+      "min_dur": 6.0,
+      "image_prompt": "warm wide shot at dawn outside the grand museum entrance, the two boy detectives walking out victorious, the elderly night guard in dark green uniform waving from the doorway with a knowing smile, golden morning backlight, long dramatic volumetric shadows on wet pavement, moody 2D hand-drawn anime film style with strong chiaroscuro",
+      "audio": [
+        {"speaker": "penjaga", "text": "Luar biasa, Detektif Angka. Tapi ingat... ini baru pembuka.", "tts_hint": ""}
+      ],
+      "overlay": null
+    },
+    {
+      "id": 10,
+      "framing": "playful close-up",
+      "mood": "kuis, penutup energik",
+      "effect": "zoom_in_slow",
+      "min_dur": 5.5,
+      "image_prompt": "playful close-up bust shot of Raka winking and pointing his brass magnifying glass toward the viewer, his large perfectly ROUND circular wire-frame glasses glinting, red neckerchief scarf at his collar, confident cheerful expression, deep blue background with floating glowing golden question marks and numbers, dramatic side lighting with strong chiaroscuro, energetic quiz ending mood, 2D hand-drawn anime cel shading",
+      "audio": [
+        {"speaker": "narator", "text": "Kuis untukmu: apakah angka satu itu bilangan prima? Tulis jawabanmu di komentar!", "tts_hint": ""}
+      ],
+      "overlay": {"type": "endcard", "main": "BERSAMBUNG", "sub": "EPISODE 2 — SANDI FAKTOR 36"}
+    }
+  ]
+}
