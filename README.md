@@ -103,34 +103,6 @@ hidup berdampingan dengan katalog topik di atas.
 Aktivasi sinkron sudah dilakukan; setiap kegiatan produksi otomatis ter-push.
 35. MAKHLUK tanpa wajah: nol mata, hidung, mulut, dan leher; bentuk resmi kepala mengambang dengan bayangan tanah sendiri; identitas dari warna cast dan aksesor di atas kepala (otak/DESAIN-ANIM.md L5, QA memblokir kata wajah).
 36. ANIMASI SMOOTH FILM ala Doraemon dan Upin Ipin: gerak kontinu per frame, hop ber-arc dengan squash-stretch, anticipation, overshoot backOut, follow-through, kamera dolly, gerak sekunder; dilarang scene diam total lebih dari 0.5 detik (otak/DESAIN-ANIM.md L6).
-
----
-
-## Serial Anime NADI (baru — diproduksi agent VIMODA)
-Serial anime vertical 9:16 untuk media sosial. Episode 1 **"Hujan Pertama"** (±90 dtk)
-sudah rilis di [`nadi-anime-serial/ep01-hujan-pertama/`](nadi-anime-serial/ep01-hujan-pertama/) —
-video final, naskah, 10 panel art, dan 11 segmen suara. Formula produksi lengkap:
-[`nadi-anime-serial/PIPELINE.md`](nadi-anime-serial/PIPELINE.md).
-
----
-
-## Serial Anime NADI (baru — diproduksi agent VIMODA)
-Serial anime vertical 9:16 untuk media sosial. Episode 1 **"Hujan Pertama"** (±90 dtk)
-sudah rilis di [`nadi-anime-serial/ep01-hujan-pertama/`](nadi-anime-serial/ep01-hujan-pertama/) —
-video final, naskah, 10 panel art, dan 11 segmen suara. Formula produksi lengkap:
-[`nadi-anime-serial/PIPELINE.md`](nadi-anime-serial/PIPELINE.md).
-
----
-
-## Serial Anime DETEKTIF ANGKA (baru — diproduksi agent VIMODA)
-Anime misteri-petualangan edukatif bergaya detektif klasik, **seluruh cast laki-laki**.
-Episode 1 **"Pengenalan Bilangan"** sudah rilis di [`detektif-angka/ep01-pengenalan-bilangan/`](detektif-angka/ep01-pengenalan-bilangan/) —
-video final, naskah, 10 panel art, dan segmen suara. Tema tetap setiap episode: teka-teki & deduksi ala detektif legendaris.
-
----
-
-## DETEKTIF ANGKA — Episode 1 versi ANIMASI 8-BIT (baru — diproduksi agent VIMODA)
-Versi gerak penuh dari "Pengenalan Bilangan": angka-angka hidup sebagai sprite 8-bit
-(melompat, dansa, panjat gua), animasi image-to-video per scene, musik chiptune orisinal.
-Ada di [`detektif-angka/ep01-8bit-animasi/`](detektif-angka/ep01-8bit-animasi/) —
-video final, naskah, story JSON, 10 panel, dan 10 klip animasi per scene.
+37. MAKHLUK BLOCKY SERIAL FILM ala Roblox: badan blok ber-outline (torso, dua lengan, dua kaki), kepala blok mengambang ber-gap leher tanpa fitur rupa; aksi kaya (siklus jalan, angkut, squat, tunjuk, buang, celetuk, sorak) dan film dipecah shot wide/medium/close dengan cut kamera, minimum tiga shot per film (otak/DESAIN-ANIM.md L7).
+38. ANIME PENUH NOL CHAT (L8): lapisan baris melayang gaya obrolan dihapus; semua 24 momen suara berupa scene film (latar anime flat, pemeran blok beraksi, properti, shot kamera), dialog tampil sebagai subtitel anime dengan nama pembicara berwarna cast, dan pembicara selalu beraksi selama suaranya berbunyi (otak/DESAIN-ANIM.md L8).
+39. EDISI ANAK TK (video 24): materi PENGENALAN BILANGAN disajikan dengan kalimat pendek, berhitung berulang 1-10, lagu, dan kata seru; dunia TK Ceria baru per HUKUM SERI; semua hukum produksi (L5-L8, zona aman, nol raster) tetap berlaku; kuis memakai 10 kartu angka 1-10.

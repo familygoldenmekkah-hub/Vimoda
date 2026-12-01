@@ -1,0 +1,89 @@
+[portrait] 120/7998 frame, 11.8s, avg 98 ms/frame
+[portrait] 240/7998 frame, 21.4s, avg 89 ms/frame
+[portrait] 360/7998 frame, 28.7s, avg 80 ms/frame
+[portrait] 480/7998 frame, 35.3s, avg 74 ms/frame
+[portrait] 600/7998 frame, 42.6s, avg 71 ms/frame
+[portrait] 720/7998 frame, 50.4s, avg 70 ms/frame
+[portrait] 840/7998 frame, 57.4s, avg 68 ms/frame
+[portrait] 960/7998 frame, 63.6s, avg 66 ms/frame
+[portrait] 1080/7998 frame, 70.1s, avg 65 ms/frame
+[portrait] 1200/7998 frame, 76.6s, avg 64 ms/frame
+[portrait] 1320/7998 frame, 83.6s, avg 63 ms/frame
+[portrait] 1440/7998 frame, 90.6s, avg 63 ms/frame
+[portrait] 1560/7998 frame, 97.1s, avg 62 ms/frame
+[portrait] 1680/7998 frame, 103.4s, avg 62 ms/frame
+[portrait] 1800/7998 frame, 110.2s, avg 61 ms/frame
+[portrait] 1920/7998 frame, 116.6s, avg 61 ms/frame
+[portrait] 2040/7998 frame, 123.0s, avg 60 ms/frame
+[portrait] 2160/7998 frame, 129.8s, avg 60 ms/frame
+[portrait] 2280/7998 frame, 136.9s, avg 60 ms/frame
+[portrait] 2400/7998 frame, 143.6s, avg 60 ms/frame
+[portrait] 2520/7998 frame, 151.6s, avg 60 ms/frame
+[portrait] 2640/7998 frame, 159.4s, avg 60 ms/frame
+[portrait] 2760/7998 frame, 165.9s, avg 60 ms/frame
+[portrait] 2880/7998 frame, 172.3s, avg 60 ms/frame
+[portrait] 3000/7998 frame, 178.6s, avg 60 ms/frame
+[portrait] 3120/7998 frame, 185.2s, avg 59 ms/frame
+[portrait] 3240/7998 frame, 192.3s, avg 59 ms/frame
+[portrait] 3360/7998 frame, 199.2s, avg 59 ms/frame
+[portrait] 3480/7998 frame, 206.3s, avg 59 ms/frame
+[portrait] 3600/7998 frame, 212.6s, avg 59 ms/frame
+[portrait] 3720/7998 frame, 219.2s, avg 59 ms/frame
+[portrait] 3840/7998 frame, 225.4s, avg 59 ms/frame
+[portrait] 3960/7998 frame, 231.7s, avg 59 ms/frame
+[portrait] 4080/7998 frame, 238.0s, avg 58 ms/frame
+[portrait] 4200/7998 frame, 244.3s, avg 58 ms/frame
+[portrait] 4320/7998 frame, 250.6s, avg 58 ms/frame
+[portrait] 4440/7998 frame, 256.9s, avg 58 ms/frame
+[portrait] 4560/7998 frame, 263.3s, avg 58 ms/frame
+[portrait] 4680/7998 frame, 270.0s, avg 58 ms/frame
+[portrait] 4800/7998 frame, 276.9s, avg 58 ms/frame
+[portrait] 4920/7998 frame, 284.7s, avg 58 ms/frame
+[portrait] 5040/7998 frame, 293.5s, avg 58 ms/frame
+[portrait] 5160/7998 frame, 300.2s, avg 58 ms/frame
+[portrait] 5280/7998 frame, 306.8s, avg 58 ms/frame
+[portrait] 5400/7998 frame, 313.2s, avg 58 ms/frame
+[portrait] 5520/7998 frame, 320.4s, avg 58 ms/frame
+[portrait] 5640/7998 frame, 327.5s, avg 58 ms/frame
+[portrait] 5760/7998 frame, 333.9s, avg 58 ms/frame
+[portrait] 5880/7998 frame, 340.7s, avg 58 ms/frame
+[portrait] 6000/7998 frame, 347.5s, avg 58 ms/frame
+[portrait] 6120/7998 frame, 353.6s, avg 58 ms/frame
+[portrait] 6240/7998 frame, 360.6s, avg 58 ms/frame
+[portrait] 6360/7998 frame, 367.2s, avg 58 ms/frame
+[portrait] 6480/7998 frame, 373.6s, avg 58 ms/frame
+[portrait] 6600/7998 frame, 381.9s, avg 58 ms/frame
+[portrait] 6720/7998 frame, 390.1s, avg 58 ms/frame
+[portrait] 6840/7998 frame, 397.1s, avg 58 ms/frame
+[portrait] 6960/7998 frame, 403.4s, avg 58 ms/frame
+[portrait] 7080/7998 frame, 409.9s, avg 58 ms/frame
+[portrait] 7200/7998 frame, 416.3s, avg 58 ms/frame
+[portrait] 7320/7998 frame, 422.9s, avg 58 ms/frame
+[portrait] 7440/7998 frame, 430.0s, avg 58 ms/frame
+[portrait] 7560/7998 frame, 438.4s, avg 58 ms/frame
+[portrait] 7680/7998 frame, 447.2s, avg 58 ms/frame
+[portrait] 7800/7998 frame, 455.7s, avg 58 ms/frame
+[portrait] 7920/7998 frame, 463.5s, avg 59 ms/frame
+[portrait] SELESAI 7998 frame (0..7997) dalam 467.8s = 58 ms/frame
+SHOOT_EXIT=0
+FFMPEG_EXIT=0
+nol emoji: engine bersih (hanya Dibaca v-v yang boleh)
+HUKUM NON-ZOOM ok: nol raster, nol base64 gambar, nol kaca blur
+HUKUM NON-KOTAK ok: nol bubble/kartu/panel persegi
+6 latar anime BGANIME ok (pagi, kelas, taman, kolam, ruangmakan, sore)
+subtitel anime CAPANIME ok
+tempo baca ok: 18 bubble, jeda >= 2.8 s
+papan misi 2 soal utuh + 10 kartu angka ok
+stempel jam realistis 08.00 -> 08.45 pagi TK Ceria ok
+konsistensi waktu ok: semua stempel sesi pagi TK Ceria 08.xx nyambung babak
+subtitle: 21 beat, tempo proporsional >= max(1.7s, len/17), jeda >= 1.7s ok
+[portrait] semua teks >= 24px ok
+audio ok: 266.61 s (TM.dur 266.61)
+durasi portrait ok: 266.60 s
+portrait: 24 frame sampling tidak kosong
+thumbnail portrait ok (195 KB)
+caption24.txt: bersih (948 karakter)
+naskah24.md: bersih (5018 karakter)
+QA OK
+[portrait] semua teks >= 24px ok
+ALL_DONE

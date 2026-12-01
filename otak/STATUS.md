@@ -34,6 +34,21 @@
 
 ## Riwayat ringkas
 
+- 2026-11-29 — VIDEO 24 "AYO BERHITUNG: Angka Bertemu di TK Ceria" (edisi
+  anak TK, materi PENGENALAN BILANGAN). Dunia BARU: TK Ceria pagi hari -
+  gerbang, kelas, taman bermain, kolam bebek, ruang makan, sore taman;
+  cast baru BU GURU, KIKI, TATA, LOLO, BOBI, MOMO (jaket telinga anjing);
+  tamu istimewa BEBEK MAWAR enam bersaudara. 18 momen suara (DUR 266.6s),
+  3 film penuh (gerbang, bebek berbaris nomor 1-6, konser lagu 1-5),
+  15 scene anime, 2 diagram (GERBONG ANGKA + PASANGAN HITUNG), 2 poster,
+  4 kartu babak, kuis 2 soal + 10 kartu angka 1-10. Tone TK: kalimat
+  pendek, hitung berulang, lagu, kata seru, nol kata kasar. Stempel jam
+  08.00-08.45. Mesin: frag24 (BGANIME 6 latar baru, properti bebek/kue/
+  tapak tangan/bintang, hukum gestur dialog L8). Perbaikan smoke: header
+  frag_film terlanjur menelan helper (komentar tak tertutup), indeks
+  elemen film 3 meleset 5, papan properti kepanjangan, gerbang melayang,
+  kids di tepi kolam, anchor EVST poster/quiz selaras supaya nol jahitan
+  pudar (disapu tiap 0.05s). QA + fontcheck OK.
 - 2026-11-29 — REV28 ANIM v7 "ANIME PENUH, NOL CHAT" (perintah pemilik:
   "rombak total, full gaya animasi Doraemon, tidak gaya chat lagi").
   Hukum L8 baru (otak/DESAIN-ANIM.md): lapisan baris melayang gaya pesan

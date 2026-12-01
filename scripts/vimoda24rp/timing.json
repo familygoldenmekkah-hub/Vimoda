@@ -1,0 +1,219 @@
+{
+ "dur": 266.61,
+ "wins": [
+  3.8,
+  2.4,
+  2.4,
+  2.4
+ ],
+ "m": [
+  10.2,
+  25.95,
+  35.26,
+  50.55,
+  62.89,
+  86.49,
+  96.55,
+  115.1,
+  122.93,
+  131.48,
+  144.13,
+  168.13,
+  173.46,
+  187.53,
+  199.27,
+  213.89,
+  225.86,
+  245.71
+ ],
+ "div": [
+  [
+   7.8,
+   "08.00",
+   "PAGI DI TK CERIA"
+  ],
+  [
+   112.7,
+   "08.18",
+   "BEBEK BERANGKAT"
+  ],
+  [
+   165.73,
+   "08.29",
+   "KUE UNTUK SEMUA"
+  ],
+  [
+   223.46,
+   "08.42",
+   "KUIS BU GURU"
+  ]
+ ],
+ "flash": [
+  [
+   78.69,
+   82.09
+  ],
+  [
+   157.38,
+   160.98
+  ]
+ ],
+ "posters": [
+  [
+   82.59,
+   85.19,
+   "AYO BERHITUNG!"
+  ],
+  [
+   161.48,
+   164.08,
+   "NOL JUGA ANGKA"
+  ]
+ ],
+ "subs": [
+  [
+   10.2,
+   "TK Ceria gate opens: let's count together!"
+  ],
+  [
+   25.95,
+   "What are numbers? Like what do they look like?"
+  ],
+  [
+   35.26,
+   "Numbers name how many things there are!"
+  ],
+  [
+   42.0,
+   "Count slowly: one, two, three..."
+  ],
+  [
+   50.55,
+   "One, two, three, four, five: five fingers!"
+  ],
+  [
+   62.89,
+   "Two hands make ten! Count them all!"
+  ],
+  [
+   86.49,
+   "Up to ten! What about more? So fun!"
+  ],
+  [
+   96.55,
+   "Numbers are playmates, not monsters!"
+  ],
+  [
+   115.1,
+   "Mama Duck arrives: six ducks in a row!"
+  ],
+  [
+   122.93,
+   "One, two, four, seven? They jumped!"
+  ],
+  [
+   131.48,
+   "One number for one duck. Point and count!"
+  ],
+  [
+   144.13,
+   "Again together: six ducks at the yard!"
+  ],
+  [
+   149.87,
+   "One, two, three, four, five, six!"
+  ],
+  [
+   168.13,
+   "If all ducks go home... what number?"
+  ],
+  [
+   173.46,
+   "Zero! It is a number too, a kind hero!"
+  ],
+  [
+   187.53,
+   "Counting song: one, two, three, four, five!"
+  ],
+  [
+   199.27,
+   "One cake for one kid. Everyone gets a share!"
+  ],
+  [
+   205.69,
+   "One for Kiki, one for Lolo, one for Bobi!"
+  ],
+  [
+   213.89,
+   "I used to fear numbers. Now I love them!"
+  ],
+  [
+   225.86,
+   "Final mission: count Mama Duck's row!"
+  ],
+  [
+   245.71,
+   "Tomorrow: stars and flowers! See you!"
+  ]
+ ],
+ "bursts": [
+  [
+   187.63,
+   189.83
+  ],
+  [
+   214.09,
+   217.09
+  ]
+ ],
+ "quiz": [
+  237.51,
+  245.01
+ ],
+ "end": [
+  261.61,
+  261.81,
+  264.11,
+  265.11
+ ],
+ "ma": [
+  167.13,
+  168.13
+ ],
+ "voff": 0.42,
+ "d": [
+  14.496,
+  8.064,
+  14.04,
+  11.088,
+  14.496,
+  8.808,
+  12.096,
+  6.576,
+  7.296,
+  11.4,
+  11.952,
+  4.08,
+  10.368,
+  10.488,
+  13.368,
+  7.968,
+  10.248,
+  14.304
+ ],
+ "intro": [
+  [
+   0.15,
+   4.2
+  ],
+  [
+   4.5,
+   7.6
+  ]
+ ],
+ "photos": [
+  0,
+  7,
+  13
+ ]
+}
