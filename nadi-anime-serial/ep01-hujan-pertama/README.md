@@ -14,8 +14,14 @@ latar suara. Sampai sebuah **suara merah** yang bukan ingatan memperingatkannya:
 besok pukul lima sore, jangan lewati Jembatan Merah. Suara itu dibawa Bima —
 pemuda berambut perak yang sisa waktunya tinggal satu malam.
 
-**Durasi:** ±90 detik · **Bahasa:** Indonesia · **Pembicara:** Narator (VO),
+**Durasi:** ±115 detik · **Bahasa:** Indonesia · **Pembicara:** Narator (VO),
 Ayu, Bima · **Akhir:** cliffhanger → Episode 2 "Lima Sore".
+
+**Aturan desain karakter (wajib):** semua karakter wanita — termasuk latar —
+berhijab menutup seluruh rambut tanpa sehelai pun terlihat, bermasker menutup
+hidung & mulut, berpakaian longgar tidak membentuk lekukan, lengan panjang, dan
+celana panjang. Ayu tampil dengan hijab marun, masker putih, seragam longgar,
+dan payung merah sebagai penanda karakter.
 
 ## Struktur episode
 1. Hook aerial kota hujan + title NADI

@@ -111,3 +111,11 @@ Serial anime vertical 9:16 untuk media sosial. Episode 1 **"Hujan Pertama"** (±
 sudah rilis di [`nadi-anime-serial/ep01-hujan-pertama/`](nadi-anime-serial/ep01-hujan-pertama/) —
 video final, naskah, 10 panel art, dan 11 segmen suara. Formula produksi lengkap:
 [`nadi-anime-serial/PIPELINE.md`](nadi-anime-serial/PIPELINE.md).
+
+---
+
+## Serial Anime NADI (baru — diproduksi agent VIMODA)
+Serial anime vertical 9:16 untuk media sosial. Episode 1 **"Hujan Pertama"** (±90 dtk)
+sudah rilis di [`nadi-anime-serial/ep01-hujan-pertama/`](nadi-anime-serial/ep01-hujan-pertama/) —
+video final, naskah, 10 panel art, dan 11 segmen suara. Formula produksi lengkap:
+[`nadi-anime-serial/PIPELINE.md`](nadi-anime-serial/PIPELINE.md).

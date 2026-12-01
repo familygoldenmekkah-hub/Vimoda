@@ -8,11 +8,11 @@
     "language": "id",
     "format": "9:16 portrait, 1080x1920, 30 fps"
   },
-  "style_block": "modern anime key visual, cinematic 2D anime film style, clean line art, cel shading, detailed background art, moody cinematic lighting, teal and amber color palette, light rain, wet reflective surfaces, high detail, masterpiece quality, vertical portrait composition, no text, no watermark, no speech bubbles",
+  "style_block": "modern anime key visual, cinematic 2D anime film style, clean line art, cel shading, detailed background art, moody cinematic lighting, teal and amber color palette, light rain, wet reflective surfaces, high detail, masterpiece quality, vertical portrait composition, every female character modestly dressed: fully covering hijab with zero hair visible, loose non-form-fitting long-sleeve clothing, long pants, and a face mask covering nose and mouth, no text, no watermark, no speech bubbles",
   "characters": {
     "ayu": {
       "name": "Ayu Larasati",
-      "identity_block": "Ayu, a 17-year-old Indonesian high school girl with soft shoulder-length straight black hair half-tied with a bright red ribbon, large amber-brown eyes, warm tan skin, wearing a white short-sleeve school shirt with a dark blue vest and a grey pleated skirt, black sneakers",
+      "identity_block": "Ayu, a 17-year-old Indonesian Muslimah high school girl, her hair completely hidden under a deep maroon-red hijab that covers every single strand of her hair plus her ears, neck and chest, wearing a white medical face mask covering her nose and mouth, only her large amber-brown eyes visible, warm tan skin, dressed fully modest in a loose long-sleeve white school shirt, a loose dark blue vest, loose long grey trousers and black sneakers, nothing tight, nothing form-fitting",
       "persona": "Pendiam, teliti, pengamat; sedikit tsundere saat panik (gagap, membantah, lalu jujur). Penyimpan ingatan kota.",
       "voice": "tongtong",
       "speed": 1.0,
@@ -52,7 +52,7 @@
       "mood": "tenang, melankolis",
       "effect": "pan_left",
       "min_dur": 5.0,
-      "image_prompt": "medium shot of Ayu sitting by a large classroom window at dusk, chin resting on her hand, gazing quietly at the rain outside, empty classroom with wooden desks, chalk dust in warm fading light, her red umbrella leaning against the desk",
+      "image_prompt": "medium shot of Ayu sitting by a large classroom window at dusk, gazing quietly at the rain outside, her deep maroon-red hijab worn snug and perfectly smooth with her hairline completely covered, absolutely zero hair visible, no bangs, no stray strands, empty classroom with wooden desks, chalk dust in warm fading light, her red umbrella leaning against the desk",
       "audio": [
         {"speaker": "narator", "text": "Namaku Ayu Larasati, tujuh belas tahun. Aku bukan peramal. Aku hanya mendengar apa yang tidak didengar orang lain.", "tts_hint": ""}
       ],
@@ -64,7 +64,7 @@
       "mood": "intim, magis",
       "effect": "zoom_out",
       "min_dur": 5.0,
-      "image_prompt": "extreme close-up profile of Ayu's face and ear beside a rain-covered window, wearing wired earphones, translucent glowing cyan ribbons of sound flowing from raindrops outside into her ear, soft bokeh of city lights behind the glass",
+      "image_prompt": "close-up of Ayu's masked face beside a rain-covered window, her deep maroon-red hijab fully covering every strand of hair and her ears, a wired earphone cable descending from under the hijab edge, translucent glowing cyan ribbons of sound flowing from raindrops outside toward the side of her hijab, soft bokeh of city lights behind the glass",
       "audio": [
         {"speaker": "narator", "text": "Bagiku, hujan membangunkan ingatan kota. Bisikan lampu jalan. Keluhan jembatan tua. Dan nyanyian lorong lorong lama.", "tts_hint": ""}
       ],
@@ -88,7 +88,7 @@
       "mood": "terkejut, tegang",
       "effect": "zoom_in_fast",
       "min_dur": 4.0,
-      "image_prompt": "close-up of Ayu startled with one hand raised near her ear, eyes wide, a single menacing crimson-red glitch ribbon cutting violently through the calm cyan sound ribbons around her, red digital glitch fragments and scanlines in the air, dramatic red and cyan contrast",
+      "image_prompt": "close-up upper-body shot framed from the chest up of Ayu startled, one hand raised near the side of her deep maroon-red hijab, her amber-brown eyes wide above her white face mask covering nose and mouth, her hairline fully sealed under the snug smooth hijab with no hair strands visible at the forehead edge, modest loose clothing visible only at the shoulders, a single menacing crimson-red glitch ribbon cutting violently through the calm cyan sound ribbons around her, red digital glitch fragments and scanlines in the air, dramatic red and cyan contrast",
       "audio": [
         {"speaker": "ayu", "text": "Su... suara merah? Ini bukan ingatan! Ini... peringatan!", "tts_hint": ""}
       ],
@@ -100,7 +100,7 @@
       "mood": "mimpi buruk, apokaliptik",
       "effect": "zoom_out",
       "min_dur": 4.5,
-      "image_prompt": "catastrophic vision shot of an old red steel truss bridge over a flooded canal cracking apart, glowing red fractures spreading through the metal, blurred silhouettes of crowds running on both sides, dark storm sky, apocalyptic red lighting, cinematic disaster framing",
+      "image_prompt": "catastrophic vision shot of an old red steel truss bridge over a flooded canal cracking apart, glowing red fractures spreading through the metal, only two very distant human silhouettes running on the bridge deck rendered as pure dark backlit shapes against the red glow, every head shape fully covered, no hair shapes, no clothing details, no facial features, dark storm sky, apocalyptic red lighting, cinematic disaster framing",
       "audio": [
         {"speaker": "bima", "text": "Besok, pukul lima sore. Jangan lewati Jembatan Merah.", "tts_hint": ""}
       ],
@@ -137,7 +137,7 @@
       "mood": "intim, misterius",
       "effect": "pan_right",
       "min_dur": 4.0,
-      "image_prompt": "close-up over-the-shoulder shot from behind Ayu, focus on Bima's calm mysterious face with faintly glowing amber eyes and silver-white hair, rain droplets on his black jacket with gold embroidery, dramatic rim lighting, Ayu's blurred shoulder in the foreground",
+      "image_prompt": "2D anime cel-shaded illustration, close-up over-the-shoulder shot from directly behind Ayu: the foreground shows only the smooth back of her deep maroon-red hijab with zero hair visible and the edge of her white mask strap, in sharp focus beyond her stands Bima facing the camera with his calm mysterious face, faintly glowing amber eyes and silver-white hair, rain droplets on his black jacket with gold embroidery, dramatic rim lighting",
       "audio": [
         {"speaker": "bima", "text": "Namaku Bima. Dan waktu yang tersisa untukku, hanya tinggal satu malam.", "tts_hint": ""}
       ],
@@ -149,7 +149,7 @@
       "mood": "klimaks, cliffhanger",
       "effect": "zoom_in_slow",
       "min_dur": 5.0,
-      "image_prompt": "extreme macro shot of one single eye only, the amber-brown iris fills the entire frame edge to edge, reflections of a crumbling red steel bridge and a clock face at five o'clock visible inside the iris, black eyelashes and rain droplets at the edges of the frame, no face, no nose, no mouth, no full face visible, dark cinematic lighting, glowing red particles",
+      "image_prompt": "extreme macro shot of one single eye only, the amber-brown iris fills the entire frame edge to edge, reflections of a crumbling red steel bridge and a clock face at five o'clock visible inside the iris, black eyelashes and rain droplets at the edges of the frame, no face, no nose, no mouth, no hair, no eyebrows, no full face visible, dark cinematic lighting, glowing red particles",
       "audio": [
         {"speaker": "narator", "text": "Pukul lima sore, detak jantung kota akan berhenti. Dan hanya Ayu yang bisa mencegahnya.", "tts_hint": ""}
       ],

@@ -51,17 +51,18 @@
 ## 2. Formula 10 tahap (yang dijalankan agent)
 
 1. **Premis & judul seri** — satu logline + tagline. Nama karakter, kota, dan aturan dunia dikunci sejak awal (story bible).
-2. **Character bible (REF sheet)** — blok identitas permanen (wajah/rambut/mata/pakaian tetap) + persona + *signature*. Blok ini **disuntik verbatim ke setiap prompt panel** tempat karakter muncul.
+2. **Character bible (REF sheet)** — blok identitas permanen (wajah/hijab/mata/pakaian tetap) + persona + *signature*. Karakter wanita wajib: hijab penuh + masker + longgar (lihat Aturan wajib). Blok ini **disuntik verbatim ke setiap prompt panel** tempat karakter muncul.
 3. **Outline episode 4-beat** — setup → insiden pemicu → eskalasi → klimaks+hook (formula manhwa-forge/BBQ2077).
 4. **Naskah scene/panel (JSON)** — tiap scene wajib punya: `framing` (wide/medium/close-up/ECU/angle), `mood`, `image_prompt`, `audio[]` (speaker+teks), `effect` (zoompan), `min_dur`, `overlay` (title/endcard). Ini skema `[scenes]` flat ala webtoon-to-video.
 5. **Panel art 9:16** — generate 768×1344 per scene, prompt: subjek(REF verbatim) → detail → shot → scene → style blok tetap. Tanpa teks/balon/watermark. Retry 3×, validasi ukuran+non-blank.
-6. **QA panel (fix-in-order)** — VLM cek: konsistensi identitas, rasio, artefak. Perbaiki: Konteks → REF → Prompt → regenerate satu panel saja.
+6. **QA panel (fix-in-order)** — VLM cek: konsistensi identitas, rasio, artefak, **plus aturan wajib wanita: hijab penuh tanpa satu helai rambut terlihat, masker menutup hidung-mulut, pakaian longgar (lengan+celana panjang)**. Perbaiki: Konteks → REF → Prompt → regenerate satu panel saja.
 7. **Voice casting & TTS** — satu voice narator + satu per karakter (pitch-shift untuk variasi). QA: **ASR round-trip** (transkrip harus mengenali ≥80% kata).
 8. **Timeline** — `durasi_scene = max(min_dur, HEAD + durasi_speech + TAIL)`; antar scene overlap **xfade 0.6 dtk**; posisi audio/subtitle dihitung dari timeline yang sama (modul bersama).
 9. **Motion & tata visual** — siklus gerak deterministik (zoom_in → pan_left → zoom_out → pan_right → zoom_in_fast → …), zoom maks 1.10–1.24, easing smoothstep, **pre-scale `output × zoom_max × 1.05`** untuk membunuh jitter; grade ringan (kontras 1.05, saturasi 1.10, vignette π/6, grain halus); subtitle bawah `y = 1740 − text_h` (aman UI TikTok/Shorts), label pembicara berwarna amber untuk dialog.
 10. **Audio design & finalisasi** — bed hujan (noise terfilter) + motif musikal + SFX stinger pada beat dramatis + **ducking −55% saat dialog**; encode H.264 1080×1920@30, CRF 19, AAC 192k, `+faststart`.
 
 ## 3. Aturan wajib (QA gates)
+- **DESAIN KARAKTER WANITA (hard rule pemilik):** hijab menutup seluruh rambut tanpa sehelai pun terlihat (termasuk tepi hijab/tengkuk; hijab menutup telinga-leher-dada), masker selalu menutup hidung & mulut, pakaian longgar tidak membentuk lekukan, lengan panjang, celana panjang — berlaku untuk SEMUA karakter wanita termasuk latar/kerumunan. Ditulis di `identity_block`, `style_block`, dan dicek VLM per panel.
 - Video selalu **portrait 9:16** (1080×1920). Durasi episode 60–120 detik (episode cerita pendek; recap-style memakai 60–95).
 - **Hook visual pada 3 detik pertama** — scene 1 adalah panel paling dramatis + narasi pembuka.
 - Teks subtitle, judul, endcard **tidak pernah** di-generate di dalam gambar; selalu overlay ffmpeg (bisa diedit tanpa regenerate).
