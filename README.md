@@ -126,3 +126,11 @@ video final, naskah, 10 panel art, dan 11 segmen suara. Formula produksi lengkap
 Anime misteri-petualangan edukatif bergaya detektif klasik, **seluruh cast laki-laki**.
 Episode 1 **"Pengenalan Bilangan"** sudah rilis di [`detektif-angka/ep01-pengenalan-bilangan/`](detektif-angka/ep01-pengenalan-bilangan/) —
 video final, naskah, 10 panel art, dan segmen suara. Tema tetap setiap episode: teka-teki & deduksi ala detektif legendaris.
+
+---
+
+## DETEKTIF ANGKA — Episode 1 versi ANIMASI 8-BIT (baru — diproduksi agent VIMODA)
+Versi gerak penuh dari "Pengenalan Bilangan": angka-angka hidup sebagai sprite 8-bit
+(melompat, dansa, panjat gua), animasi image-to-video per scene, musik chiptune orisinal.
+Ada di [`detektif-angka/ep01-8bit-animasi/`](detektif-angka/ep01-8bit-animasi/) —
+video final, naskah, story JSON, 10 panel, dan 10 klip animasi per scene.

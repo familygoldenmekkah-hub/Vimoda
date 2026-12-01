@@ -1,0 +1,159 @@
+{
+  "series": {
+    "title": "DETEKTIF ANGKA",
+    "tagline": "Setiap angka menyimpan petunjuk.",
+    "episode": 1,
+    "episode_title": "Pengenalan Bilangan — Dunia Angka 8-Bit",
+    "next_episode_title": "Sandi Faktor 36",
+    "language": "id",
+    "format": "9:16 portrait, 1080x1920, 30 fps",
+    "concept": "8-bit pixel game world; numbers are living sprite characters; original concept inspired by the genre of 'how it works' pixel science animations, no copying"
+  },
+  "style_block": "retro 8-bit pixel art video game screenshot, chunky visible square pixels, limited retro palette with deep blue night sky and bright neon accents, NES arcade side-scrolling level design with platforms, living number sprites with cute faces and little legs, crisp pixel edges, dithering shading, no anti-aliasing, vertical portrait composition, absolutely no text, no letters, no words, no HUD, no watermark, digits as physical game props are allowed",
+  "characters": {
+    "raka": {
+      "name": "Raka",
+      "identity_block": "a pixel-art boy detective sprite with neat dark navy-blue pixel hair, large perfectly round pixel glasses, navy blue pixel jacket, red pixel neckerchief scarf, holding a brass pixel magnifying glass, original retro game character design",
+      "persona": "Pemandu dunia angka; detektif cilik yang menjelaskan ilmu bilangan dengan semangat game master.",
+      "voice": "tongtong",
+      "speed": 1.0,
+      "pitch": 0.78
+    },
+    "bima": {
+      "name": "Bima",
+      "identity_block": "a pixel-art boy sprite with messy chestnut-brown pixel hair, orange-yellow pixel hoodie, carrying a pixel flashlight, original retro game character design",
+      "persona": "Teman setia yang memasukkan kode dan menyemangati.",
+      "voice": "tongtong",
+      "speed": 1.0,
+      "pitch": 0.72
+    },
+    "narator": {
+      "name": "Narator (VO)",
+      "voice": "xiaochen",
+      "speed": 1.05,
+      "pitch": 1.0
+    }
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "framing": "wide game title screen",
+      "mood": "epik, pembuka game",
+      "effect": "zoom_in",
+      "min_dur": 6.0,
+      "image_prompt": "wide retro game title-screen style scene: a pixel-art museum gate world at night with floating platforms, big glowing pixel number sprites 1 2 3 0 with cute faces hopping around, a pixel-art boy detective standing on a platform pointing forward, starry deep blue pixel sky, dramatic level-start composition",
+      "audio": [
+        {"speaker": "narator", "text": "Selamat datang di Dunia Angka — dunia game yang hanya terbuka untuk yang paham bahasanya!", "tts_hint": ""}
+      ],
+      "overlay": {"type": "title", "main": "PENGENALAN BILANGAN", "sub": "DETEKTIF ANGKA — EPISODE 1"}
+    },
+    {
+      "id": 2,
+      "framing": "medium platform shot",
+      "mood": "ceria, angka melompat",
+      "effect": "pan_left",
+      "min_dur": 5.0,
+      "image_prompt": "medium shot of three living pixel number sprites shaped like the digits 1, 2 and 3, each with big cartoon eyes, a smiling mouth and little legs drawn in chunky pixels, hopping in a line on brick platforms, beside them the pixel boy detective in his navy blue jacket with round glasses watching happily, authentic NES-era pixel look, absolutely no written words, no name labels, no lettering",
+      "audio": [
+        {"speaker": "raka", "text": "Dunia ini dihuni bilangan asli: satu, dua, tiga — angka untuk menghitung, mulai dari satu!", "tts_hint": ""}
+      ],
+      "overlay": null
+    },
+    {
+      "id": 3,
+      "framing": "medium shot",
+      "mood": "hangat, nol bergabung",
+      "effect": "zoom_out",
+      "min_dur": 5.0,
+      "image_prompt": "medium shot of a cheerful round pixel number sprite 0 with cute face sliding down a green pipe to join the line of number sprites 1, 2, 3 standing on brick platforms, the pixel boy detective clapping, retro game level with pipes and clouds",
+      "audio": [
+        {"speaker": "raka", "text": "Lalu Nol datang! Kalau nol ikut, barisan menjadi bilangan cacah: nol, satu, dua, tiga...", "tts_hint": ""}
+      ],
+      "overlay": null
+    },
+    {
+      "id": 4,
+      "framing": "wide shot",
+      "mood": "gelap, berpendar",
+      "effect": "zoom_in_fast",
+      "min_dur": 5.5,
+      "image_prompt": "wide shot of an underground pixel cave below a brick platform: two living pixel sprite characters shaped like the digit 1 and the digit 2, each wearing a small glowing minus badge on their chest, climbing up from a glowing pit with ladders, above them the pixel boy detective and his friend with an orange hoodie looking down holding a flashlight, purple-blue pixel cave with crystals, absolutely no written words, no labels, no lettering",
+      "audio": [
+        {"speaker": "raka", "text": "Di bawah nol? Ada bilangan negatif! Minus satu, minus dua — bersama nol dan positif, mereka bilangan bulat.", "tts_hint": ""}
+      ],
+      "overlay": null
+    },
+    {
+      "id": 5,
+      "framing": "wide cinematic pan",
+      "mood": "megah, garis bilangan level",
+      "effect": "pan_right",
+      "min_dur": 6.0,
+      "image_prompt": "epic wide shot of a complete pixel number-line bridge stretching across the sky: platforms in sequence with living sprites minus two, minus one, zero, one, two, three standing in order from left to right, the two pixel boy characters walking across the bridge, sunset pixel sky with clouds and stars",
+      "audio": [
+        {"speaker": "narator", "text": "Lihat! Garis bilangan: minus dua, minus satu, nol, satu, dua, tiga — dan seterusnya, sampai tak terhingga!", "tts_hint": ""}
+      ],
+      "overlay": null
+    },
+    {
+      "id": 6,
+      "framing": "medium shot",
+      "mood": "teka-teki gerbang",
+      "effect": "zoom_in_slow",
+      "min_dur": 5.5,
+      "image_prompt": "medium shot of a giant locked pixel gate with five glowing keyholes shaped like the digits 2, 3, 5, 7 and 11 carved into its stone face, the pixel boy detective with round glasses examining it closely with his magnifying glass, his friend in an orange hoodie holding a flashlight, mysterious purple pixel temple, very chunky coarse pixel grid, authentic NES-era pixel look, absolutely no written words, no labels, no lettering",
+      "audio": [
+        {"speaker": "raka", "text": "Tapi gerbang ini terkunci! Petunjuknya: lima angka istimewa — dua, tiga, lima, tujuh, sebelas.", "tts_hint": ""}
+      ],
+      "overlay": null
+    },
+    {
+      "id": 7,
+      "framing": "dramatic wide shot",
+      "mood": "perayaan gemilang, bersinar",
+      "effect": "zoom_in",
+      "min_dur": 5.5,
+      "image_prompt": "dramatic wide shot of five heroic living pixel number sprites shaped like the digits 2, 3, 5, 7 and 11 standing on a golden podium, every sprite holding a tiny glowing pixel shield, shining with golden pixel light rays, the pixel boy detective with round glasses explaining with a raised finger, dark pixel background with spotlight beams, absolutely no written words, no labels, no lettering",
+      "audio": [
+        {"speaker": "raka", "text": "Mereka bilangan prima: hanya habis dibagi satu dan dirinya sendiri! Dan dua? Satu-satunya prima genap!", "tts_hint": ""}
+      ],
+      "overlay": null
+    },
+    {
+      "id": 8,
+      "framing": "dynamic action shot",
+      "mood": "level complete",
+      "effect": "zoom_out",
+      "min_dur": 5.0,
+      "image_prompt": "dynamic shot of the giant pixel gate bursting open with golden pixel light and flying pixel confetti, the pixel boy in orange hoodie inserting five glowing digit keys 2 3 5 7 11 into the keyholes, treasure chests and pixel stars bursting out, high energy retro game level-complete moment",
+      "audio": [
+        {"speaker": "bima", "text": "Kunci masuk: dua, tiga, lima, tujuh, sebelas — LEVEL COMPLETE!", "tts_hint": ""}
+      ],
+      "overlay": null
+    },
+    {
+      "id": 9,
+      "framing": "wide map shot",
+      "mood": "rekap peta kerajaan",
+      "effect": "pan_left",
+      "min_dur": 5.5,
+      "image_prompt": "wide shot of a pixel world map with four glowing regions: a counting fields region with sprites 1 2 3, a zero island with sprite 0, an underground crystal region with sprites minus one and minus two, and a golden fortress with shielded prime sprites 2 3 5 7 11, the two pixel boy characters standing on a viewpoint cliff, colorful retro game overworld map",
+      "audio": [
+        {"speaker": "raka", "text": "Asli untuk menghitung, cacah punya nol, bulat punya negatif — dan prima? Kunci istimewanya!", "tts_hint": ""}
+      ],
+      "overlay": null
+    },
+    {
+      "id": 10,
+      "framing": "playful close shot",
+      "mood": "kuis, score screen",
+      "effect": "zoom_in_slow",
+      "min_dur": 5.5,
+      "image_prompt": "playful shot of the pixel boy detective winking and pointing his pixel magnifying glass toward the viewer, floating glowing pixel question marks and golden digit sprites scattered around him, deep blue starry pixel background with floating platforms above and below, retro game score-screen mood, very chunky coarse pixel grid, tall vertical portrait composition filling the entire frame from top to bottom, absolutely no written words, no name labels, no lettering",
+      "audio": [
+        {"speaker": "narator", "text": "Kuis terakhir: angka satu — prima atau bukan? Tulis jawabanmu di komentar, dan sampai jumpa di petualangan berikutnya!", "tts_hint": ""}
+      ],
+      "overlay": {"type": "endcard", "main": "BERSAMBUNG", "sub": "EPISODE 2 — SANDI FAKTOR 36"}
+    }
+  ]
+}
