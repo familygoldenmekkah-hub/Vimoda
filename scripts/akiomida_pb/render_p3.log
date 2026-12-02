@@ -1,0 +1,27 @@
+[p3] 120/2900 frame, 8.3s, avg 69 ms/frame
+[p3] 240/2900 frame, 16.7s, avg 69 ms/frame
+[p3] 360/2900 frame, 23.0s, avg 64 ms/frame
+[p3] 480/2900 frame, 29.4s, avg 61 ms/frame
+[p3] 600/2900 frame, 36.1s, avg 60 ms/frame
+[p3] 720/2900 frame, 42.4s, avg 59 ms/frame
+[p3] 840/2900 frame, 48.7s, avg 58 ms/frame
+[p3] 960/2900 frame, 55.1s, avg 57 ms/frame
+[p3] 1080/2900 frame, 61.6s, avg 57 ms/frame
+[p3] 1200/2900 frame, 67.6s, avg 56 ms/frame
+[p3] 1320/2900 frame, 73.8s, avg 56 ms/frame
+[p3] 1440/2900 frame, 80.6s, avg 56 ms/frame
+[p3] 1560/2900 frame, 88.8s, avg 57 ms/frame
+[p3] 1680/2900 frame, 96.6s, avg 57 ms/frame
+[p3] 1800/2900 frame, 103.3s, avg 57 ms/frame
+[p3] 1920/2900 frame, 111.5s, avg 58 ms/frame
+[p3] 2040/2900 frame, 117.9s, avg 58 ms/frame
+[p3] 2160/2900 frame, 124.1s, avg 57 ms/frame
+[p3] 2280/2900 frame, 130.4s, avg 57 ms/frame
+[p3] 2400/2900 frame, 136.6s, avg 57 ms/frame
+[p3] 2520/2900 frame, 142.8s, avg 57 ms/frame
+[p3] 2640/2900 frame, 149.3s, avg 57 ms/frame
+[p3] 2760/2900 frame, 156.0s, avg 57 ms/frame
+[p3] 2880/2900 frame, 162.3s, avg 56 ms/frame
+[p3] SELESAI 2900 frame dalam 163.3s = 56 ms/frame
+SHOOT_EXIT=0
+AUDIO_NEXT

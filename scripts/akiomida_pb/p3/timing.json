@@ -1,0 +1,118 @@
+{
+ "dur": 96.68,
+ "wins": [
+  3.8,
+  2.4,
+  2.4,
+  2.4
+ ],
+ "m": [
+  10.2,
+  21.94,
+  36.56,
+  45.85,
+  64.56,
+  76.06
+ ],
+ "div": [
+  [
+   7.8,
+   "08.30",
+   "LAGU & KUE AKIOMIDA"
+  ],
+  [
+   63.41,
+   "08.43",
+   "KUIS BU GURU"
+  ]
+ ],
+ "flash": [
+  [
+   55.26,
+   58.66
+  ]
+ ],
+ "posters": [
+  [
+   59.16,
+   61.76,
+   "SEMUA BISA BERHITUNG!"
+  ]
+ ],
+ "subs": [
+  [
+   10.2,
+   "Counting song: one to five, jump along!"
+  ],
+  [
+   21.94,
+   "One cake for one kid. Everyone gets a share!"
+  ],
+  [
+   28.36,
+   "One for Kiki, one for Lolo, one for Bobi!"
+  ],
+  [
+   36.56,
+   "Three plates: everyone gets a share!"
+  ],
+  [
+   45.85,
+   "I used to fear numbers. Now I love them!"
+  ],
+  [
+   64.56,
+   "Final mission: count Mama Duck's row!"
+  ],
+  [
+   76.06,
+   "Tomorrow: stars at Akiomida Garden!"
+  ]
+ ],
+ "bursts": [
+  [
+   10.4,
+   13.1
+  ],
+  [
+   46.05,
+   48.75
+  ]
+ ],
+ "quiz": [
+  76.21,
+  84.71
+ ],
+ "end": [
+  91.68,
+  91.88,
+  94.18,
+  95.18
+ ],
+ "ma": [
+  -1.0,
+  -1.0
+ ],
+ "voff": 0.42,
+ "d": [
+  10.488,
+  13.368,
+  8.04,
+  8.112,
+  10.248,
+  14.016
+ ],
+ "intro": [
+  [
+   0.15,
+   4.2
+  ],
+  [
+   4.5,
+   7.6
+  ]
+ ],
+ "photos": [
+  0
+ ]
+}

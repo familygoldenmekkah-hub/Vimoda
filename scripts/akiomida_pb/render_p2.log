@@ -1,0 +1,31 @@
+[p2] 120/3377 frame, 8.2s, avg 68 ms/frame
+[p2] 240/3377 frame, 16.4s, avg 68 ms/frame
+[p2] 360/3377 frame, 22.5s, avg 63 ms/frame
+[p2] 480/3377 frame, 29.1s, avg 61 ms/frame
+[p2] 600/3377 frame, 35.4s, avg 59 ms/frame
+[p2] 720/3377 frame, 41.6s, avg 58 ms/frame
+[p2] 840/3377 frame, 47.7s, avg 57 ms/frame
+[p2] 960/3377 frame, 54.0s, avg 56 ms/frame
+[p2] 1080/3377 frame, 60.1s, avg 56 ms/frame
+[p2] 1200/3377 frame, 66.3s, avg 55 ms/frame
+[p2] 1320/3377 frame, 72.4s, avg 55 ms/frame
+[p2] 1440/3377 frame, 78.6s, avg 55 ms/frame
+[p2] 1560/3377 frame, 84.9s, avg 54 ms/frame
+[p2] 1680/3377 frame, 91.3s, avg 54 ms/frame
+[p2] 1800/3377 frame, 99.0s, avg 55 ms/frame
+[p2] 1920/3377 frame, 106.4s, avg 55 ms/frame
+[p2] 2040/3377 frame, 112.7s, avg 55 ms/frame
+[p2] 2160/3377 frame, 119.0s, avg 55 ms/frame
+[p2] 2280/3377 frame, 125.2s, avg 55 ms/frame
+[p2] 2400/3377 frame, 131.7s, avg 55 ms/frame
+[p2] 2520/3377 frame, 138.1s, avg 55 ms/frame
+[p2] 2640/3377 frame, 144.4s, avg 55 ms/frame
+[p2] 2760/3377 frame, 150.5s, avg 55 ms/frame
+[p2] 2880/3377 frame, 156.7s, avg 54 ms/frame
+[p2] 3000/3377 frame, 163.0s, avg 54 ms/frame
+[p2] 3120/3377 frame, 169.2s, avg 54 ms/frame
+[p2] 3240/3377 frame, 175.8s, avg 54 ms/frame
+[p2] 3360/3377 frame, 181.9s, avg 54 ms/frame
+[p2] SELESAI 3377 frame dalam 182.8s = 54 ms/frame
+SHOOT_EXIT=0
+AUDIO_NEXT

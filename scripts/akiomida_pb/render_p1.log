@@ -1,0 +1,42 @@
+[p1] 120/4440 frame, 13.6s, avg 114 ms/frame
+[p1] 240/4440 frame, 22.3s, avg 93 ms/frame
+[p1] 360/4440 frame, 28.8s, avg 80 ms/frame
+[p1] 480/4440 frame, 35.4s, avg 74 ms/frame
+[p1] 600/4440 frame, 41.6s, avg 69 ms/frame
+[p1] 720/4440 frame, 48.1s, avg 67 ms/frame
+[p1] 840/4440 frame, 54.4s, avg 65 ms/frame
+[p1] 960/4440 frame, 61.0s, avg 64 ms/frame
+[p1] 1080/4440 frame, 67.1s, avg 62 ms/frame
+[p1] 1200/4440 frame, 73.3s, avg 61 ms/frame
+[p1] 1320/4440 frame, 79.6s, avg 60 ms/frame
+[p1] 1440/4440 frame, 86.0s, avg 60 ms/frame
+[p1] 1560/4440 frame, 92.1s, avg 59 ms/frame
+[p1] 1680/4440 frame, 98.3s, avg 58 ms/frame
+[p1] 1800/4440 frame, 104.4s, avg 58 ms/frame
+[p1] 1920/4440 frame, 110.7s, avg 58 ms/frame
+[p1] 2040/4440 frame, 116.8s, avg 57 ms/frame
+[p1] 2160/4440 frame, 123.0s, avg 57 ms/frame
+[p1] 2280/4440 frame, 129.2s, avg 57 ms/frame
+[p1] 2400/4440 frame, 135.5s, avg 56 ms/frame
+[p1] 2520/4440 frame, 142.6s, avg 57 ms/frame
+[p1] 2640/4440 frame, 150.3s, avg 57 ms/frame
+[p1] 2760/4440 frame, 156.4s, avg 57 ms/frame
+[p1] 2880/4440 frame, 162.6s, avg 56 ms/frame
+[p1] 3000/4440 frame, 168.8s, avg 56 ms/frame
+[p1] 3120/4440 frame, 174.9s, avg 56 ms/frame
+[p1] 3240/4440 frame, 181.1s, avg 56 ms/frame
+[p1] 3360/4440 frame, 187.1s, avg 56 ms/frame
+[p1] 3480/4440 frame, 193.3s, avg 56 ms/frame
+[p1] 3600/4440 frame, 199.6s, avg 55 ms/frame
+[p1] 3720/4440 frame, 207.3s, avg 56 ms/frame
+[p1] 3840/4440 frame, 214.8s, avg 56 ms/frame
+[p1] 3960/4440 frame, 222.7s, avg 56 ms/frame
+[p1] 4080/4440 frame, 229.5s, avg 56 ms/frame
+[p1] 4200/4440 frame, 235.8s, avg 56 ms/frame
+[p1] 4320/4440 frame, 242.5s, avg 56 ms/frame
+[p1] 4440/4440 frame, 248.6s, avg 56 ms/frame
+[p1] SELESAI 4440 frame dalam 248.6s = 56 ms/frame
+SHOOT_EXIT=0
+FFMPEG_EXIT=0
+thumb frame 2487
+ALL_DONE

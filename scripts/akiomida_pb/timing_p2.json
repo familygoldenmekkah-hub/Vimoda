@@ -1,0 +1,124 @@
+{
+ "dur": 112.58,
+ "wins": [
+  3.8,
+  2.4,
+  2.4,
+  2.4
+ ],
+ "m": [
+  10.2,
+  18.79,
+  27.34,
+  39.99,
+  64.32,
+  69.65,
+  90.62
+ ],
+ "div": [
+  [
+   7.8,
+   "08.15",
+   "TAMU MENGEJUTKAN"
+  ],
+  [
+   61.92,
+   "08.29",
+   "PERTANYAAN JAGOAN"
+  ]
+ ],
+ "flash": [
+  [
+   53.77,
+   57.17
+  ]
+ ],
+ "posters": [
+  [
+   57.67,
+   60.27,
+   "NOL JUGA ANGKA!"
+  ]
+ ],
+ "subs": [
+  [
+   10.2,
+   "Mama Duck arrives: six ducks in a row!"
+  ],
+  [
+   18.79,
+   "One, two, four, seven? They jumped!"
+  ],
+  [
+   27.34,
+   "One number for one duck. Point and count!"
+  ],
+  [
+   39.99,
+   "Again together: six ducks at Akiomida!"
+  ],
+  [
+   45.98,
+   "One, two, three, four, five, six!"
+  ],
+  [
+   64.32,
+   "If all ducks go home... what number?"
+  ],
+  [
+   69.65,
+   "Zero! It is a number too, a kind hero!"
+  ],
+  [
+   90.62,
+   "Empty shelf means zero. Zero is cool!"
+  ],
+  [
+   106.58,
+   "Next: Part 3, counting together!"
+  ]
+ ],
+ "bursts": [
+  [
+   69.85,
+   72.55
+  ]
+ ],
+ "quiz": [
+  97.88,
+  106.38
+ ],
+ "end": [
+  107.58,
+  107.78,
+  110.08,
+  111.08
+ ],
+ "ma": [
+  63.32,
+  64.32
+ ],
+ "voff": 0.42,
+ "d": [
+  7.344,
+  7.296,
+  11.4,
+  12.48,
+  4.08,
+  10.368,
+  5.856
+ ],
+ "intro": [
+  [
+   0.15,
+   4.2
+  ],
+  [
+   4.5,
+   7.6
+  ]
+ ],
+ "photos": [
+  0
+ ]
+}

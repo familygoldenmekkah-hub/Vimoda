@@ -1,0 +1,130 @@
+{
+ "dur": 148.0,
+ "wins": [
+  3.8,
+  2.4,
+  2.4,
+  2.4
+ ],
+ "m": [
+  10.2,
+  26.71,
+  34.56,
+  49.97,
+  62.31,
+  88.66,
+  98.72,
+  118.75
+ ],
+ "div": [
+  [
+   7.8,
+   "07.55",
+   "PAGI DI SEKOLAH AKIOMIDA"
+  ],
+  [
+   86.26,
+   "08.12",
+   "SAMPAI SEPULUH!"
+  ]
+ ],
+ "flash": [
+  [
+   78.11,
+   81.51
+  ]
+ ],
+ "posters": [
+  [
+   82.01,
+   84.61,
+   "AYO BERHITUNG!"
+  ]
+ ],
+ "subs": [
+  [
+   10.2,
+   "Akiomida School gate opens: let's count!"
+  ],
+  [
+   26.71,
+   "What are numbers? Like what do they look like?"
+  ],
+  [
+   34.56,
+   "Numbers name how many things there are!"
+  ],
+  [
+   41.36,
+   "Count slowly: one, two, three..."
+  ],
+  [
+   49.97,
+   "One, two, three, four, five: five fingers!"
+  ],
+  [
+   62.31,
+   "Two hands make ten! Count them all!"
+  ],
+  [
+   88.66,
+   "Up to ten! What about more? So fun!"
+  ],
+  [
+   98.72,
+   "Count toys on the shelf: six toys!"
+  ],
+  [
+   118.75,
+   "Numbers are playmates, not monsters!"
+  ],
+  [
+   142.0,
+   "Next: Mama Duck visits Akiomida!"
+  ]
+ ],
+ "bursts": [
+  [
+   50.17,
+   52.87
+  ]
+ ],
+ "quiz": [
+  133.3,
+  141.8
+ ],
+ "end": [
+  143.0,
+  143.2,
+  145.5,
+  146.5
+ ],
+ "ma": [
+  -1.0,
+  -1.0
+ ],
+ "voff": 0.42,
+ "d": [
+  15.264,
+  6.6,
+  14.16,
+  11.088,
+  14.496,
+  8.808,
+  9.432,
+  13.152
+ ],
+ "intro": [
+  [
+   0.15,
+   4.2
+  ],
+  [
+   4.5,
+   7.6
+  ]
+ ],
+ "photos": [
+  0
+ ]
+}
