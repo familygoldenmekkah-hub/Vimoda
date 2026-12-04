@@ -1,0 +1,124 @@
+{
+ "dur": 117.3,
+ "wins": [
+  3.8,
+  2.4,
+  2.4,
+  2.4
+ ],
+ "m": [
+  10.2,
+  23.02,
+  32.89,
+  43.28,
+  66.72,
+  73.42,
+  96.09
+ ],
+ "div": [
+  [
+   7.8,
+   "08.18",
+   "LEMBAH MENARA"
+  ],
+  [
+   64.32,
+   "08.29",
+   "PERTANYAAN MIKDAD"
+  ]
+ ],
+ "flash": [
+  [
+   56.17,
+   59.57
+  ]
+ ],
+ "posters": [
+  [
+   60.07,
+   62.67,
+   "BEDA TEMPAT!"
+  ]
+ ],
+ "subs": [
+  [
+   10.2,
+   "Welcome to Tower Valley!"
+  ],
+  [
+   23.02,
+   "Build twenty-three: two tens!"
+  ],
+  [
+   32.89,
+   "Swap! Three tens, two ones!"
+  ],
+  [
+   37.28,
+   "Different order, different number!"
+  ],
+  [
+   43.28,
+   "Same digits, different value!"
+  ],
+  [
+   66.72,
+   "Do not swap the places!"
+  ],
+  [
+   73.42,
+   "Tens stay with tens!"
+  ],
+  [
+   96.09,
+   "Same digits, not same value!"
+  ],
+  [
+   111.3,
+   "Next: number houses!"
+  ]
+ ],
+ "bursts": [
+  [
+   43.48,
+   46.18
+  ]
+ ],
+ "quiz": [
+  102.6,
+  111.1
+ ],
+ "end": [
+  112.3,
+  112.5,
+  114.8,
+  115.8
+ ],
+ "ma": [
+  65.72,
+  66.72
+ ],
+ "voff": 0.42,
+ "d": [
+  11.568,
+  8.616,
+  9.144,
+  11.592,
+  5.448,
+  12.072,
+  5.112
+ ],
+ "intro": [
+  [
+   0.15,
+   4.2
+  ],
+  [
+   4.5,
+   7.6
+  ]
+ ],
+ "photos": [
+  0
+ ]
+}

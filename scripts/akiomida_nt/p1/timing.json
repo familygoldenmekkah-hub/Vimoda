@@ -1,0 +1,130 @@
+{
+ "dur": 129.35,
+ "wins": [
+  3.8,
+  2.4,
+  2.4,
+  2.4
+ ],
+ "m": [
+  10.2,
+  25.37,
+  32.5,
+  49.47,
+  60.44,
+  69.15,
+  83.69,
+  101.32
+ ],
+ "div": [
+  [
+   7.8,
+   "08.00",
+   "DUNIA NILAI TEMPAT"
+  ],
+  [
+   81.29,
+   "08.14",
+   "IKAT BARENG"
+  ]
+ ],
+ "flash": [
+  [
+   41.67,
+   45.07
+  ]
+ ],
+ "posters": [
+  [
+   45.57,
+   48.17,
+   "IKAT SEPULUH!"
+  ]
+ ],
+ "subs": [
+  [
+   10.2,
+   "Welcome to Stick Meadow!"
+  ],
+  [
+   25.37,
+   "So many sticks, how many?"
+  ],
+  [
+   32.5,
+   "Counting one by one: ten!"
+  ],
+  [
+   36.28,
+   "Ten sticks make one bundle!"
+  ],
+  [
+   49.47,
+   "Tie ten sticks into one bundle!"
+  ],
+  [
+   60.44,
+   "Ten ones equal one ten!"
+  ],
+  [
+   69.15,
+   "Two tens make twenty!"
+  ],
+  [
+   83.69,
+   "Twenty-three: two tens, three ones!"
+  ],
+  [
+   101.32,
+   "Place value is our new friend!"
+  ],
+  [
+   123.35,
+   "Next: tower valley!"
+  ]
+ ],
+ "bursts": [
+  [
+   60.64,
+   63.34
+  ]
+ ],
+ "quiz": [
+  114.65,
+  123.15
+ ],
+ "end": [
+  124.35,
+  124.55,
+  126.85,
+  127.85
+ ],
+ "ma": [
+  -1.0,
+  -1.0
+ ],
+ "voff": 0.42,
+ "d": [
+  13.92,
+  5.88,
+  7.872,
+  9.72,
+  7.464,
+  10.536,
+  7.032,
+  11.928
+ ],
+ "intro": [
+  [
+   0.15,
+   4.2
+  ],
+  [
+   4.5,
+   7.6
+  ]
+ ],
+ "photos": [
+  0
+ ]
+}

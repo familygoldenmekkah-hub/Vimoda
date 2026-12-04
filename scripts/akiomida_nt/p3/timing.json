@@ -1,0 +1,114 @@
+{
+ "dur": 90.39,
+ "wins": [
+  3.8,
+  2.4,
+  2.4,
+  2.4
+ ],
+ "m": [
+  10.2,
+  24.46,
+  33.53,
+  41.84,
+  58.99,
+  71.98
+ ],
+ "div": [
+  [
+   7.8,
+   "08.35",
+   "DUSUN RUMAH ANGKA"
+  ],
+  [
+   57.84,
+   "08.43",
+   "KUIS MBAH BILANG"
+  ]
+ ],
+ "flash": [
+  [
+   49.69,
+   53.09
+  ]
+ ],
+ "posters": [
+  [
+   53.59,
+   56.19,
+   "RUMAH ANGKA!"
+  ]
+ ],
+ "subs": [
+  [
+   10.2,
+   "Welcome to Number Houses!"
+  ],
+  [
+   24.46,
+   "Four tens and two ones: forty-two!"
+  ],
+  [
+   28.22,
+   "Each digit has its own house!"
+  ],
+  [
+   33.53,
+   "One ten, nine ones: nineteen!"
+  ],
+  [
+   41.84,
+   "One and one make eleven!"
+  ],
+  [
+   58.99,
+   "Count the tens blocks!"
+  ],
+  [
+   71.98,
+   "Tomorrow: hundreds!"
+  ]
+ ],
+ "bursts": [
+  [
+   42.04,
+   44.74
+  ]
+ ],
+ "quiz": [
+  72.13,
+  80.63
+ ],
+ "end": [
+  85.39,
+  85.59,
+  87.89,
+  88.89
+ ],
+ "ma": [
+  -1.0,
+  -1.0
+ ],
+ "voff": 0.42,
+ "d": [
+  13.008,
+  7.824,
+  7.056,
+  6.552,
+  11.736,
+  11.808
+ ],
+ "intro": [
+  [
+   0.15,
+   4.2
+  ],
+  [
+   4.5,
+   7.6
+  ]
+ ],
+ "photos": [
+  0
+ ]
+}
