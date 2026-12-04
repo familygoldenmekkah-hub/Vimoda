@@ -1,0 +1,27 @@
+[p3] 120/2766 frame, 9.8s, avg 82 ms/frame
+[p3] 240/2766 frame, 18.2s, avg 76 ms/frame
+[p3] 360/2766 frame, 24.7s, avg 69 ms/frame
+[p3] 480/2766 frame, 31.3s, avg 65 ms/frame
+[p3] 600/2766 frame, 38.3s, avg 64 ms/frame
+[p3] 720/2766 frame, 44.6s, avg 62 ms/frame
+[p3] 840/2766 frame, 51.0s, avg 61 ms/frame
+[p3] 960/2766 frame, 57.3s, avg 60 ms/frame
+[p3] 1080/2766 frame, 63.5s, avg 59 ms/frame
+[p3] 1200/2766 frame, 69.9s, avg 58 ms/frame
+[p3] 1320/2766 frame, 76.1s, avg 58 ms/frame
+[p3] 1440/2766 frame, 83.3s, avg 58 ms/frame
+[p3] 1560/2766 frame, 91.3s, avg 59 ms/frame
+[p3] 1680/2766 frame, 98.2s, avg 58 ms/frame
+[p3] 1800/2766 frame, 106.1s, avg 59 ms/frame
+[p3] 1920/2766 frame, 113.3s, avg 59 ms/frame
+[p3] 2040/2766 frame, 119.6s, avg 59 ms/frame
+[p3] 2160/2766 frame, 125.8s, avg 58 ms/frame
+[p3] 2280/2766 frame, 132.2s, avg 58 ms/frame
+[p3] 2400/2766 frame, 138.7s, avg 58 ms/frame
+[p3] 2520/2766 frame, 144.9s, avg 58 ms/frame
+[p3] 2640/2766 frame, 151.8s, avg 57 ms/frame
+[p3] 2760/2766 frame, 158.0s, avg 57 ms/frame
+[p3] SELESAI 2766 frame dalam 158.3s = 57 ms/frame
+audio OK part 3: /tmp/render/audio.wav (92.2s, peak 0.43, voice 6 klip mixed, bed ducking -55%)
+thumb frame 1743
+PART_3_RENDER_DONE

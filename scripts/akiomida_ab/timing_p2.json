@@ -1,0 +1,124 @@
+{
+ "dur": 115.45,
+ "wins": [
+  3.8,
+  2.4,
+  2.4,
+  2.4
+ ],
+ "m": [
+  10.2,
+  19.63,
+  30.17,
+  44.02,
+  67.15,
+  72.5,
+  93.73
+ ],
+ "div": [
+  [
+   7.8,
+   "09.15",
+   "KARTU ANGKA DATANG"
+  ],
+  [
+   64.75,
+   "09.29",
+   "PERTANYAAN TELITI"
+  ]
+ ],
+ "flash": [
+  [
+   56.6,
+   60.0
+  ]
+ ],
+ "posters": [
+  [
+   60.5,
+   63.1,
+   "SEPULUH LAMBANG!"
+  ]
+ ],
+ "subs": [
+  [
+   10.2,
+   "Mama Duck brings digit cards: 0 to 9!"
+  ],
+  [
+   19.63,
+   "Only ten digits for all numbers?"
+  ],
+  [
+   30.17,
+   "One and zero join to write ten!"
+  ],
+  [
+   36.22,
+   "Join digits to write big numbers!"
+  ],
+  [
+   44.02,
+   "Six and nine: same shape, different turn!"
+  ],
+  [
+   67.15,
+   "If cards swap, the writing is wrong!"
+  ],
+  [
+   72.5,
+   "Write slowly and carefully!"
+  ],
+  [
+   93.73,
+   "Ten magic digits, ready to write!"
+  ],
+  [
+   109.45,
+   "Next: digits all around us!"
+  ]
+ ],
+ "bursts": [
+  [
+   93.93,
+   96.63
+  ]
+ ],
+ "quiz": [
+  100.75,
+  109.25
+ ],
+ "end": [
+  110.45,
+  110.65,
+  112.95,
+  113.95
+ ],
+ "ma": [
+  66.15,
+  67.15
+ ],
+ "voff": 0.42,
+ "d": [
+  8.184,
+  9.288,
+  12.6,
+  11.28,
+  4.104,
+  10.632,
+  5.616
+ ],
+ "intro": [
+  [
+   0.15,
+   4.2
+  ],
+  [
+   4.5,
+   7.6
+  ]
+ ],
+ "photos": [
+  0
+ ]
+}

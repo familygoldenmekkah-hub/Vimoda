@@ -1,0 +1,1399 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+/* ---------- SERI AKIOMIDA: ANGKA DAN LAMBANG BILANGAN (3 part, Sekolah Akiomida) - CSS SISTEM DESAIN CAIR v4 + ANIM v7 ANIME PENUH, produksi 9:16 SAJA. Hukum: NOL raster, NOL zum, NOL kotak; CAPANIME; teks >= 24px; zona bawah aman; semua waktu dari TM. ---------- */
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:100%;height:100%;overflow:hidden;
+  font-family:'Poppins','Noto Color Emoji','DejaVu Sans','Noto Sans SC',sans-serif;
+  -webkit-font-smoothing:antialiased}
+body{background:#FFF6E8}
+/* ladang warna organik (radial-gradient raksasa, drift pelan, tanpa
+   filter blur berat - tepi sudah lembut) */
+#sky{position:absolute;inset:0;overflow:hidden;z-index:0}
+.field{position:absolute;border-radius:50%;will-change:transform;opacity:.72}
+#dots{position:absolute;inset:0}
+.dot{position:absolute;border-radius:50%;will-change:transform,opacity}
+.leaf{position:absolute;will-change:transform,opacity}
+/* progres: 5 TITIK BULAT (bukan bar) */
+#prog{position:absolute;top:44px;left:0;right:0;display:flex;justify-content:center;
+  gap:16px;z-index:30}
+.pd{width:18px;height:18px;border-radius:50%;background:rgba(46,58,40,.14);
+  position:relative;overflow:hidden}
+.pf{position:absolute;inset:0;border-radius:50%;
+  background:linear-gradient(135deg,#F0417C,#FFC94D);
+  transform:scale(0);will-change:transform}
+#wm{position:absolute;top:70px;left:0;right:0;text-align:center;z-index:30;
+  color:rgba(46,58,40,.5);font-weight:800;letter-spacing:.2em;text-indent:.2em;
+  font-size:24px}
+/* L8 ANIME PENUH NOL CHAT: lapisan baris melayang gaya pesan dihapus;
+   dialog hadir sebagai CAPANIME (subtitel anime di dalam scene) */
+/* momen dunia: SVG vektor NATIVE full-bleed (nol raster, nol bingkai) */
+#scenes{position:absolute;inset:0;z-index:20}
+.scn{position:absolute;inset:0;opacity:0;will-change:opacity,transform}
+.scn svg{position:absolute;inset:0;width:100%;height:100%}
+.scap{position:absolute;left:70px;right:70px;bottom:452px;text-align:center;
+  font-size:44px;font-weight:800;line-height:1.3;color:#FFFFFF;
+  text-shadow:0 3px 0 rgba(46,58,40,.92),0 -3px 0 rgba(46,58,40,.92),3px 0 0 rgba(46,58,40,.92),
+  -3px 0 0 rgba(46,58,40,.92),0 0 30px rgba(46,58,40,.35);
+  will-change:opacity,transform}
+.scap .spk{letter-spacing:.14em;text-indent:.14em}
+/* poster sinematik: gradien + tipografi raksasa + lengkung organik */
+#posters{position:absolute;inset:0;z-index:25}
+.pst{position:absolute;inset:0;opacity:0;will-change:opacity,transform}
+.pst svg{position:absolute;inset:0;width:100%;height:100%}
+.ptx{position:absolute;left:64px;right:64px;top:44%;text-align:center;
+  font-size:84px;font-weight:800;line-height:1.18;letter-spacing:.02em;
+  background:linear-gradient(120deg,#F0417C,#FF9E5E,#2FBF8F);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 10px 30px rgba(240,65,124,.22));
+  will-change:opacity,transform}
+/* diagram menyala CAIR: full-bleed cahaya lembut (bukan kartu) */
+#flash{position:absolute;inset:0;z-index:45;opacity:0;will-change:opacity,transform;
+  background:radial-gradient(ellipse at 50% 44%,rgba(255,255,255,.92) 0%,
+  rgba(255,246,232,.82) 52%,rgba(255,246,232,0) 100%)}
+.fkick{position:absolute;top:150px;left:0;right:0;text-align:center;
+  font-size:32px;font-weight:800;letter-spacing:.3em;text-indent:.3em;color:#2FBF8F}
+.fkick .fdot{display:inline-block;width:16px;height:16px;border-radius:50%;
+  background:linear-gradient(135deg,#F0417C,#FFC94D);margin-right:14px;
+  vertical-align:middle;box-shadow:0 4px 14px rgba(240,65,124,.4)}
+.ftitle{position:absolute;top:200px;left:64px;right:64px;text-align:center;
+  font-size:64px;font-weight:800;line-height:1.16;
+  background:linear-gradient(120deg,#F0417C,#9B7BF5);-webkit-background-clip:text;
+  background-clip:text;color:transparent}
+.fen{position:absolute;top:308px;left:64px;right:64px;text-align:center;
+  color:rgba(90,80,70,.62);font-weight:600;font-size:30px}
+.fbody{position:absolute;top:390px;left:0;right:0;bottom:540px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px}
+.fl{color:#2E3A28;font-weight:700;font-size:38px;opacity:0;will-change:opacity;
+  display:flex;align-items:center;gap:14px;text-shadow:0 0 18px rgba(255,255,255,.9)}
+.fl .fdot{width:16px;height:16px;border-radius:50%;flex:0 0 16px;
+  background:linear-gradient(135deg,#2FBF8F,#3D8BE8)}
+.fnote{color:#F0417C;font-weight:800;font-size:32px;opacity:0;will-change:opacity;
+  text-shadow:0 0 16px rgba(255,255,255,.9)}
+.fnotes{position:absolute;left:0;right:0;bottom:470px;display:flex;
+  flex-direction:column;align-items:center;gap:10px;z-index:2}
+/* diagram: lingkaran arc + blob organik (dibangun core) */
+.kcell{border-radius:50%;display:flex;align-items:center;justify-content:center;
+  font-family:'JetBrains Mono','DejaVu Sans Mono',monospace;font-weight:800;
+  background:#FFFFFF;color:#2E3A28;box-shadow:0 10px 26px rgba(90,80,60,.18);
+  will-change:transform,opacity}
+.kcell.hi{background:linear-gradient(135deg,#F0417C,#FFC94D);color:#FFFFFF;
+  box-shadow:0 14px 34px rgba(240,65,124,.4)}
+.klab{font-weight:800;color:rgba(90,80,70,.7)}
+.blobm{border-radius:48% 52% 55% 45%/52% 44% 56% 48%;will-change:transform,opacity;
+  display:flex;align-items:center;justify-content:center;
+  font-family:'JetBrains Mono','DejaVu Sans Mono',monospace;font-weight:800;color:#FFFFFF;
+  box-shadow:0 16px 40px rgba(90,80,60,.22)}
+/* kuis: pertanyaan mengambang + angka dalam LINGKARAN (nol kartu) */
+#quiz{position:absolute;inset:0;z-index:50;opacity:0;will-change:opacity,transform;
+  background:radial-gradient(ellipse at 50% 40%,rgba(255,255,255,.94) 0%,
+  rgba(255,246,232,.86) 54%,rgba(255,246,232,0) 100%)}
+.qhd{margin:170px 64px 0;text-align:center;font-size:48px;font-weight:800;
+  background:linear-gradient(120deg,#F0417C,#2FBF8F);-webkit-background-clip:text;
+  background-clip:text;color:transparent}
+.qkick{text-align:center;font-size:30px;font-weight:800;letter-spacing:.3em;
+  text-indent:.3em;color:#2FBF8F;margin-top:120px}
+.qrow{margin:22px 90px 0;color:#2E3A28;font-weight:700;font-size:38px;opacity:0;
+  will-change:opacity;text-align:center;text-shadow:0 0 18px rgba(255,255,255,.9)}
+.qgrid{position:absolute;top:660px;left:0;right:0;display:flex;flex-wrap:wrap;
+  justify-content:center;gap:22px;will-change:opacity}
+.qopt{width:132px;height:132px;border-radius:50%;display:flex;align-items:center;
+  justify-content:center;background:#FFFFFF;color:#2E3A28;
+  font-family:'JetBrains Mono','DejaVu Sans Mono',monospace;font-weight:800;font-size:46px;
+  box-shadow:0 0 0 5px rgba(255,201,77,.55),0 14px 32px rgba(90,80,60,.18);
+  opacity:0;will-change:transform,opacity}
+.qnote{position:absolute;left:80px;right:80px;bottom:440px;text-align:center;
+  color:rgba(90,80,70,.8);font-weight:600;font-size:30px;opacity:0;will-change:opacity}
+.qcta{position:absolute;left:0;right:0;bottom:545px;text-align:center;font-size:40px;
+  font-weight:800;letter-spacing:.04em;opacity:0;will-change:opacity,transform;
+  background:linear-gradient(120deg,#F0417C,#FF9E5E);-webkit-background-clip:text;
+  background-clip:text;color:transparent}
+/* transisi bab: waktu besar + blob daun (bukan kartu) */
+#trans{position:absolute;inset:0;z-index:40;pointer-events:none}
+.tr{position:absolute;inset:0;opacity:0;will-change:opacity,transform}
+.tr svg{position:absolute;inset:0;width:100%;height:100%}
+.ttime{position:absolute;left:0;right:0;top:42%;text-align:center;font-size:110px;
+  font-weight:800;letter-spacing:.04em;
+  background:linear-gradient(120deg,#2FBF8F,#3D8BE8);-webkit-background-clip:text;
+  background-clip:text;color:transparent;filter:drop-shadow(0 8px 24px rgba(47,191,143,.25));
+  will-change:opacity,transform}
+.tlab{position:absolute;left:0;right:0;top:calc(42% + 130px);text-align:center;
+  font-size:34px;font-weight:800;letter-spacing:.2em;text-indent:.2em;
+  color:rgba(46,58,40,.72);will-change:opacity}
+/* subtitle EN: teks mengambang glow (tanpa pil) */
+#sub{position:absolute;left:80px;right:80px;bottom:440px;text-align:center;z-index:55;
+  font-size:40px;font-weight:600;line-height:1.3;color:#2E3A28;opacity:0;
+  text-shadow:0 2px 0 #FFFFFF,0 0 24px rgba(255,255,255,.95),0 0 52px rgba(255,255,255,.7);
+  will-change:opacity}
+/* konfeti bulat */
+#burst{position:absolute;inset:0;z-index:60;pointer-events:none}
+.bp{position:absolute;border-radius:50%;opacity:0;will-change:transform,opacity}
+/* angka naik */
+.rise{position:absolute;font-family:'JetBrains Mono','DejaVu Sans Mono',monospace;
+  font-weight:800;color:rgba(240,65,124,.35);opacity:0;will-change:transform,opacity}
+/* endcard: lingkaran mark + url (tanpa plate) */
+#endc{position:absolute;inset:0;z-index:70;opacity:0;will-change:opacity,transform;
+  background:radial-gradient(ellipse at 50% 42%,rgba(255,255,255,.96) 0%,
+  rgba(255,246,232,.9) 55%,rgba(255,246,232,.85) 100%)}
+.emark{position:absolute;left:50%;top:38%;width:220px;height:220px;margin:-110px 0 0 -110px}
+#eurl{position:absolute;left:0;right:0;top:52%;text-align:center;font-size:56px;
+  font-weight:800;letter-spacing:.14em;text-indent:.14em;
+  background:linear-gradient(120deg,#F0417C,#FF9E5E,#2FBF8F);-webkit-background-clip:text;
+  background-clip:text;color:transparent;will-change:opacity,transform}
+#etag{position:absolute;left:80px;right:80px;top:calc(52% + 90px);text-align:center;
+  font-size:32px;font-weight:700;color:rgba(90,80,70,.72);will-change:opacity}
+#fade{position:absolute;inset:0;background:#FFF6E8;opacity:0;pointer-events:none;z-index:90}
+/*__FONTS__*/
+/* ANIM v5 film layer: kamera per scene + elemen film + bayangan makhluk */
+.cam{position:absolute;inset:0;will-change:transform}
+.fe{position:absolute;left:0;top:0;will-change:transform,opacity}
+.hsh{position:absolute;left:0;top:0;border-radius:50%;
+  background:rgba(46,58,40,.16);will-change:transform,opacity}
+</style></head>
+<body>
+<div id="sky"><div id="dots"></div></div>
+<div id="prog"></div>
+<div id="wm">AKIOMIDA.COM - SITUS MATEMATIKA KITA SEMUA</div>
+<div id="scenes"></div>
+<div id="posters"></div>
+<div id="trans"></div>
+<div id="flash">
+  <div class="fkick" id="fkick"><span class="fdot"></span><span id="fkick_t">ANGKA AKIOMIDA</span></div>
+  <div class="ftitle" id="ftitle"></div>
+  <div class="fen" id="fen"></div>
+  <div class="fbody" id="fbody"></div>
+  <div class="fnotes" id="fnotes"></div>
+</div>
+<div id="quiz">
+  <div class="qkick">MISI DARI BU GURU</div>
+  <div class="qhd" id="qhd"></div>
+  <div id="qrows"></div>
+  <div class="qgrid" id="qgrid"></div>
+  <div class="qnote" id="qnote"></div>
+  <div class="qcta" id="qcta">TULIS JAWABANMU DI KOMENTAR YA!</div>
+</div>
+<div id="burst"></div>
+<div id="sub"><span id="sub_en"></span></div>
+<div id="endc">
+  <svg class="emark" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="100" cy="100" r="92" fill="none" stroke="#F0417C" stroke-width="7"/>
+    <circle cx="100" cy="100" r="64" fill="none" stroke="#FFC94D" stroke-width="3" opacity=".7"/>
+    <path d="M100 52 q34 18 22 62 q-8 30 -30 34 q-16 -34 8 -96 Z" fill="#2FBF8F" opacity=".9"/>
+  </svg>
+  <div id="eurl">AKIOMIDA.COM</div>
+  <div id="etag">TUNTAS! ANGKA TEMAN MENULIS KITA</div>
+</div>
+<div id="fade"></div>
+<script>
+/* TIMING SERI AKIOMIDA ANGKA-LAMBANG PART 3 - dari durasi voice (timeline_ab.py) */
+const TM={"dur":92.19,"wins":[3.8,2.4,2.4,2.4],"m":[10.2,21.82,33.56,44.7,62.62,72.58],"div":[[7.8,"09.30","LAGU ANGKA"],[61.47,"09.43","KUIS BU GURU"]],"flash":[[53.32,56.72]],"posters":[[57.22,59.82,"ANGKA DI MANA-MANA!"]],"subs":[[10.2,"Number song: zero to nine!"],[21.82,"Ducks wear numbers: one to six!"],[26.85,"Numbers help us find things!"],[33.56,"Book pages show digits!"],[44.7,"House boards show digits everywhere!"],[62.62,"Match digits with the duck count!"],[72.58,"Tomorrow: writing big numbers!"]],"bursts":[[10.4,13.1],[44.9,47.6]],"quiz":[72.73,81.23],"end":[87.19,87.39,89.69,90.69],"ma":[-1.0,-1.0],"voff":0.42,"d":[10.368,10.488,9.888,7.32,8.712,13.008],"intro":[[0.15,4.2],[4.5,7.6]],"photos":[0]};
+const ORIENT='portrait';
+const W=1080,H=1920;
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const seg=(t,a,d)=>d>0?(t-a)/d:0;
+const smz=(t,a,d)=>{const x=clamp(seg(t,a,d),0,1);return x*x*(3-2*x)};
+const eio=x=>{x=clamp(x,0,1);return x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2};
+function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+const rnd=mulberry32(240702);
+const FIELDS=[
+ {x:-260,y:-200,s:980,g:'radial-gradient(circle,#D8F2D0 0%,rgba(216,242,208,0) 70%)'},
+ {x:420,y:120,s:900,g:'radial-gradient(circle,#FFE9C9 0%,rgba(255,233,201,0) 70%)'},
+ {x:-160,y:900,s:1000,g:'radial-gradient(circle,#DCF0FF 0%,rgba(220,240,255,0) 70%)'},
+ {x:340,y:1500,s:920,g:'radial-gradient(circle,#FFF1C0 0%,rgba(255,241,192,0) 70%)'}
+];
+FIELDS.forEach(f=>{
+  const el=document.createElement('div');
+  el.className='field';
+  el.style.cssText+=`width:${f.s}px;height:${f.s}px;left:${f.x}px;top:${f.y}px;background:${f.g};`;
+  document.getElementById('sky').appendChild(el);
+  f.el=el;
+});
+const DOTS=[];
+for(let i=0;i<20;i++){
+  const d=document.createElement('div');
+  d.className='dot';
+  const s=8+Math.round(rnd()*16);
+  const cols=['rgba(240,65,124,.16)','rgba(47,191,143,.18)','rgba(61,139,232,.15)','rgba(255,201,77,.24)'];
+  d.style.cssText+=`width:${s}px;height:${s}px;left:${Math.round(rnd()*(W-60)+30)}px;top:${Math.round(rnd()*(H-60)+30)}px;background:${cols[i%4]};`;
+  document.getElementById('dots').appendChild(d);
+  DOTS.push({el:d,ph:i*1.13});
+}
+const PD=[];
+for(let i=0;i<TM.div.length;i++){
+  const segE=document.createElement('div');
+  segE.className='pd';
+  const fl=document.createElement('div');
+  fl.className='pf';
+  segE.appendChild(fl);
+  document.getElementById('prog').appendChild(segE);
+  PD.push(fl);
+}
+const CAST={
+  BUGU:{name:'BU GURU',col:'#3D8BE8'},
+  KIKI:{name:'KIKI',col:'#F0417C'},
+  TATA:{name:'TATA',col:'#2FBF8F'},
+  LOLO:{name:'LOLO',col:'#9B7BF5'},
+  BOBI:{name:'BOBI',col:'#F58A3D'},
+  MOMO:{name:'MOMO',col:'#B87503'}
+};
+const PAL=['#F0417C','#FFC94D','#2FBF8F','#3D8BE8','#9B7BF5'];
+function cfield(){
+  let s='';
+  s+='<ellipse cx="180" cy="300" rx="330" ry="300" fill="#D8F2D0" opacity=".55"/>';
+  s+='<ellipse cx="920" cy="620" rx="320" ry="290" fill="#FFE9C9" opacity=".6"/>';
+  s+='<ellipse cx="220" cy="1500" rx="330" ry="300" fill="#DCF0FF" opacity=".5"/>';
+  s+='<ellipse cx="880" cy="1700" rx="300" ry="270" fill="#FFF1C0" opacity=".55"/>';
+  return s;
+}
+function confettiC(pts){
+  let s='';
+  pts.forEach(p=>{s+='<circle cx="'+p[0]+'" cy="'+p[1]+'" r="'+p[2]+'" fill="'+PAL[p[3]%5]+'" opacity=".5"/>'});
+  return s;
+}
+const MSGS=[
+{t0:TM.m[0], who:'KIKI', stamp:'09.35', kind:'photo', cap:'LAGU ANGKA DI SEKOLAH AKIOMIDA: NOL SAMPAI SEMBILAN!'},
+{t0:TM.m[1], who:'TATA', stamp:'09.37', text:'sekarang kita cari angka di halaman. lihat, bebek kita pakai nomor: satu, dua, tiga sampai enam!'},
+{t0:TM.m[2], who:'KIKI', stamp:'09.39', text:'angka ada juga di buku: angka halaman! halaman satu, halaman dua. angka bantu cari tempat cerita!'},
+{t0:TM.m[3], who:'LOLO', stamp:'09.41', text:'di depan sekolah ada papan nomor rumah! angkanya menunjukkan rumah. keren, angka ada di mana-mana!'},
+{t0:TM.m[4], who:'BUGU', stamp:'09.43', text:'tantangan terakhir, anak hebat! cocokkan lambang angka dengan banyaknya bebek di halaman kita!'},
+{t0:TM.m[5], who:'BUGU', stamp:'09.45', text:'besok kita bermain menulis bilangan besar di Sekolah Akiomida. angka itu lambang bilangan, teman menulis kita. sampai jumpa!'}
+];
+const FLASHES=[
+{t0:TM.flash[0][0],t1:TM.flash[0][1],kick:'ANGKA AKIOMIDA',title:'LAMBANG 0-9',en:'digits around us',ruler:'arc',lines:['angka ada di jam, buku, dan papan rumah'],notes:['COCOKKAN ANGKA DAN BANYAKNYA','TULIS PELAN-PELAN']}
+];
+function mkDiagram(f){
+  const wrap=document.createElement('div');
+  wrap.style.cssText+='display:flex;flex-direction:column;align-items:center;gap:26px;width:100%;';
+  if(f.ruler==='arc'){
+    const row=document.createElement('div');
+    row.style.cssText+='display:flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:center;';
+    const cells=[];
+    for(let i=0;i<10;i++){
+      const hi=i===9;
+      const c=document.createElement('div');
+      c.className='kcell'+(hi?' hi':'');
+      const s=hi?112:78;
+      c.style.cssText+=`width:${s}px;height:${s}px;font-size:${hi?54:38}px;`;
+      c.textContent=i;
+      row.appendChild(c);
+      cells.push(c);
+    }
+    wrap.appendChild(row);
+    const lab=document.createElement('div');
+    lab.className='klab';
+    lab.style.cssText+='font-size:34px;';
+    lab.textContent='LAMBANG ANGKA 0 SAMPAI 9';
+    wrap.appendChild(lab);
+    return {wrap,cells,kind:'arc'};
+  }
+  const mk=(val,lab,col,hi)=>{
+    const box=document.createElement('div');
+    box.style.cssText+='display:flex;flex-direction:column;align-items:center;gap:10px;';
+    const c=document.createElement('div');
+    c.className='kcell'+(hi?' hi':'');
+    c.style.cssText+='width:170px;height:170px;font-size:74px;';
+    if(!hi) c.style.cssText+='border:6px solid '+col+';';
+    c.textContent=val;
+    const lb=document.createElement('div');
+    lb.className='klab';
+    lb.style.cssText+='font-size:34px;';
+    lb.textContent=lab;
+    box.appendChild(c);
+    box.appendChild(lb);
+    return box;
+  };
+  const row=document.createElement('div');
+  row.style.cssText+='display:flex;align-items:center;gap:60px;';
+  row.appendChild(mk(f.duoA,f.duoLabA,'#3D8BE8',false));
+  const ar=document.createElement('div');
+  ar.style.cssText+='font-size:64px;color:#F0417C;font-weight:800;';
+  ar.textContent='=';
+  row.appendChild(ar);
+  row.appendChild(mk(f.duoB,f.duoLabB,'#F0417C',true));
+  wrap.appendChild(row);
+  return {wrap,kind:'duo'};
+}
+const FLASHBODY=FLASHES.map(f=>{
+  const w=document.createElement('div');
+  w.style.cssText+='display:none;flex-direction:column;align-items:center;gap:inherit;width:100%;';
+  const R=mkDiagram(f);
+  w.appendChild(R.wrap);
+  const lines=f.lines.map(tx=>{
+    const ln=document.createElement('div');
+    ln.className='fl';
+    ln.innerHTML='<span class="fdot"></span><span>'+tx+'</span>';
+    w.appendChild(ln);
+    return {el:ln};
+  });
+  const notes=f.notes.map(tx=>{
+    const nn=document.createElement('div');
+    nn.className='fnote';
+    nn.textContent=tx;
+    w.appendChild(nn);
+    return {el:nn};
+  });
+  document.getElementById('fbody').appendChild(w);
+  return {w,R,lines,notes,f};
+});
+const SOAL=['BEBEK PAKAI NOMOR 6. ADA BERAPA BEBEK?','JAM DINDING MENUNJUK ANGKA 7. JAM BERAPA?'];
+const UJIVAL=['1','2','3','4','5','6','7','8','9','10'];
+const qhdEl=document.getElementById('qhd');
+const qrowsEl=document.getElementById('qrows');
+const qnoteEl=document.getElementById('qnote');
+const qctaEl=document.getElementById('qcta');
+qnoteEl.textContent='BANTUAN DARI BU GURU AKIOMIDA';
+const QOPTS=UJIVAL.map(v=>{
+  const c=document.createElement('div');
+  c.className='qopt';
+  c.textContent=v;
+  document.getElementById('qgrid').appendChild(c);
+  return c;
+});
+const QROWS=SOAL.map(s=>{
+  const r=document.createElement('div');
+  r.className='qrow';
+  r.textContent=s;
+  qrowsEl.appendChild(r);
+  return r;
+});
+const RISES=[];
+['0','1','2','3','6','9','10'].forEach((c,i)=>{
+  const el=document.createElement('div');
+  el.className='rise';
+  el.textContent=c;
+  el.style.cssText+=`left:${Math.round(rnd()*(W-260)+80)}px;top:${Math.round(rnd()*(H-700)+350)}px;font-size:${52+Math.round(rnd()*44)}px;`;
+  document.getElementById('burst').appendChild(el);
+  RISES.push({el,ph:i*0.9});
+});
+const DIVS=TM.div;
+const TREES=TM.div.map(d=>{
+  const el=document.createElement('div');
+  el.className='tr';
+  el.innerHTML='<svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">'+cfield()
+   +'<path d="M120 300 q220 -120 380 20 q-160 90 -380 -20 Z" fill="#D8F2D0" opacity=".8"/>'
+   +'<path d="M620 1560 q260 -80 340 60 q-180 100 -340 -60 Z" fill="#FFE9C9" opacity=".8"/></svg>'
+   +'<div class="ttime">'+d[1]+'</div><div class="tlab">'+d[2]+'</div>';
+  document.getElementById('trans').appendChild(el);
+  return {el,time:el.querySelector('.ttime'),lab:el.querySelector('.tlab')};
+});
+/* ---------- SERI AKIOMIDA: ANGKA DAN LAMBANG BILANGAN (3 part, Sekolah Akiomida) - SISTEM DESAIN CAIR v4 + ANIM v7 ANIME PENUH, produksi 9:16 SAJA. Hukum: NOL raster, NOL zum, NOL kotak; CAPANIME; teks >= 24px; zona bawah aman; semua waktu dari TM. ---------- */
+const backOut=(x,s)=>{x=clamp(x,0,1);s=(s==null)?1.9:s;const c=s+1;
+  return 1+c*Math.pow(x-1,3)+s*Math.pow(x-1,2)};
+const springK=(t,f,d)=>{f=f||2.2;d=d||5.2;return Math.exp(-d*t)*Math.cos(6.2832*f*t)};
+const lerpK=(a,b,k)=>a+(b-a)*k;
+const seq=(lt,t0,t1)=>clamp((lt-t0)/(((t1-t0)||1)),0,1);
+const TAU=Math.PI*2;
+
+/* aksesor kepala blok - di ATAS kepala (bukan fitur rupa) */
+const HEADACC6={
+  BUGU:'<g><line x1="30" y1="8" x2="30" y2="-4" stroke="#2E7D32" stroke-width="3.2"/><circle cx="30" cy="-11" r="4.6" fill="#FFC94D"/><circle cx="24" cy="-15" r="4.2" fill="#F0417C"/><circle cx="36" cy="-15" r="4.2" fill="#F0417C"/><circle cx="25" cy="-7" r="4.2" fill="#F0417C"/><circle cx="35" cy="-7" r="4.2" fill="#F0417C"/></g>',
+  KIKI:'<g transform="rotate(-8 30 0)"><path d="M30 0 L13 -9 Q9 0 13 9 Z" fill="#F0417C" stroke="#FFFFFF" stroke-width="2"/><path d="M30 0 L47 -9 Q51 0 47 9 Z" fill="#F0417C" stroke="#FFFFFF" stroke-width="2"/><circle cx="30" cy="0" r="4.6" fill="#FFC94D"/></g>',
+  TATA:'<g transform="rotate(-18 30 0)"><rect x="20" y="-6" width="26" height="9" rx="2.5" fill="#FFC94D" stroke="#FFFFFF" stroke-width="2"/><path d="M20 -6 L13 -1.5 L20 3 Z" fill="#F58A3D"/><rect x="46" y="-6" width="4.5" height="9" fill="#F0417C"/></g>',
+  LOLO:'<path d="M15 6 Q30 -14 45 6 Z" fill="#9B7BF5" stroke="#FFFFFF" stroke-width="2.5"/><rect x="9" y="1" width="27" height="6" rx="3" fill="#7A5CD4"/>',
+  BOBI:'<line x1="30" y1="6" x2="30" y2="-8" stroke="#8A5A28" stroke-width="3"/><ellipse cx="19" cy="-10" rx="10.5" ry="3.8" fill="#F0417C"/><ellipse cx="41" cy="-10" rx="10.5" ry="3.8" fill="#3D8BE8"/><circle cx="30" cy="-9.5" r="3.2" fill="#FFC94D"/>',
+  MOMO:'<path d="M13 8 Q6 -5 21 -7 Q27 -3 23 8 Z" fill="#B87503" stroke="#FFFFFF" stroke-width="2.5"/><path d="M47 8 Q54 -5 39 -7 Q33 -3 37 8 Z" fill="#B87503" stroke="#FFFFFF" stroke-width="2.5"/><circle cx="30" cy="-11" r="4.2" fill="#FFC94D"/>'
+};
+/* rig blocky: s = tinggi total px; parts: bayangan, kakiL, kakiR, torso,
+   lenganL, lenganR, kepala mengambang. Semua ber-outline putih. */
+function mkBlocky(who,s){
+  const col=CAST[who].col, k=s/210, st='will-change:transform,opacity;';
+  const W=(w)=>(w*k).toFixed(1), H=(h)=>(h*k).toFixed(1);
+  const leg=()=>'<div class="fe" style="width:'+W(26)+'px;height:'+H(82)+'px;transform-origin:50% 7.3%;'+st+'"><svg viewBox="0 0 26 82" width="100%" height="100%" style="overflow:visible" xmlns="http://www.w3.org/2000/svg"><rect x="2.5" y="2" width="21" height="78" rx="9" fill="'+col+'" stroke="#FFFFFF" stroke-width="3.5"/></svg></div>';
+  const arm=()=>'<div class="fe" style="width:'+W(18)+'px;height:'+H(62)+'px;transform-origin:50% 11.3%;'+st+'"><svg viewBox="0 0 18 62" width="100%" height="100%" style="overflow:visible" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="14" height="58" rx="7" fill="'+col+'" stroke="#FFFFFF" stroke-width="3"/></svg></div>';
+  let h='<div class="hsh" style="width:'+(74*k).toFixed(0)+'px;height:'+(16*k).toFixed(0)+'px;"></div>';
+  h+=leg()+leg();
+  h+='<div class="fe" style="width:'+W(66)+'px;height:'+H(68)+'px;transform-origin:50% 100%;'+st+'"><svg viewBox="0 0 66 68" width="100%" height="100%" style="overflow:visible" xmlns="http://www.w3.org/2000/svg"><rect x="3" y="3" width="60" height="62" rx="16" fill="'+col+'" stroke="#FFFFFF" stroke-width="3.5"/></svg></div>';
+  h+=arm()+arm();
+  h+='<div class="fe" style="width:'+W(60)+'px;height:'+H(74)+'px;'+st+'"><svg viewBox="0 -20 60 74" width="100%" height="100%" style="overflow:visible" xmlns="http://www.w3.org/2000/svg"><rect x="3" y="6" width="54" height="48" rx="17" fill="'+col+'" stroke="#FFFFFF" stroke-width="4"/>'+HEADACC6[who]+'</svg></div>';
+  return h;
+}
+function grabBlocky(E,G,i,base,s){
+  const b=base+i*6;
+  return {sh:G[i],lgL:E[b],lgR:E[b+1],tr:E[b+2],arL:E[b+3],
+    arR:E[b+4],hd:E[b+5],s:s||210};
+}
+function rigTop(s){const k=s/210;
+  return GY6-(82+68+18+48)*k;}
+function tickBlocky(o,t,st){
+  const k=(o.s||210)/210;
+  const legH=82*k,torsoH=68*k,gap=18*k;
+  const legW=26*k,torsoW=66*k,armW=18*k;
+  const vis=(st.vis==null)?1:st.vis;
+  const hop=st.hop||0, cr=(st.crouch||0), ph=st.phase||0;
+  const x=st.x, gY=st.gY, dir=st.dir||1;
+  const hipY=gY-legH+cr*26*k-hop;
+  const shoulderY=hipY-torsoH+6*k;
+  const br=1+0.008*Math.sin(t*1.15+x*0.01);
+  const amp=st.walking?26:0;
+  const walkPhase=ph;
+  const lL=amp*Math.sin(walkPhase)+cr*34, lR=-amp*Math.sin(walkPhase)-cr*34;
+  o.lgL.style.opacity=o.lgR.style.opacity=o.tr.style.opacity=
+    o.arL.style.opacity=o.arR.style.opacity=o.hd.style.opacity=vis.toFixed(3);
+  o.sh.style.opacity=(vis*(0.18-0.0015*hop)).toFixed(3);
+  o.lgL.style.transform='translate('+(x-legW/2-4*k).toFixed(1)+'px,'+hipY.toFixed(1)+'px) rotate('+lL.toFixed(2)+'deg)';
+  o.lgR.style.transform='translate('+(x+legW/2-4*k).toFixed(1)+'px,'+hipY.toFixed(1)+'px) rotate('+lR.toFixed(2)+'deg)';
+  o.tr.style.transform='translate('+(x-torsoW/2).toFixed(1)+'px,'+(hipY-torsoH+8*k).toFixed(1)+'px) scale('+br.toFixed(4)+')';
+  let aL,aR;
+  if(st.mode==='carry'){const sw=3*Math.sin(t*2.1);aL=aR=-150+sw;}
+  else if(st.mode==='up'){aL=aR=-165+8*Math.sin(t*7+x*0.02);}
+  else if(st.mode==='point'){aR=st.pointDir>0?-95:95;aL=4*Math.sin(t*1.4);}
+  else if(st.mode==='toss'){aR=-60-(st.tossK||0)*115;aL=0;}
+  else if(st.mode==='wave'){aR=-152+18*Math.sin(t*8+x*0.02);aL=-16;}
+  else if(st.mode==='nod'){aL=aR=5*Math.sin(t*2+x*0.01);}
+  else if(st.walking){aL=-24*Math.sin(walkPhase);aR=24*Math.sin(walkPhase);}
+  else{aL=aR=2.5*Math.sin(t*1.3+x*0.013);}
+  o.arL.style.transform='translate('+(x-torsoW/2-3*k).toFixed(1)+'px,'+shoulderY.toFixed(1)+'px) rotate('+aL.toFixed(2)+'deg)';
+  o.arR.style.transform='translate('+(x+torsoW/2-armW+3*k).toFixed(1)+'px,'+shoulderY.toFixed(1)+'px) rotate('+aR.toFixed(2)+'deg)';
+  const bob=(st.walking?6:5)*Math.sin(t*1.7+x*0.013);
+  const nodK=st.mode==='nod'?Math.sin(t*9+x*0.02):0;
+  o.hd.style.transform='translate('+(x-30*k+dir*2).toFixed(1)+'px,'+(shoulderY-gap-74*k+bob-hop*0.35+7*nodK).toFixed(1)+'px) rotate('+(dir*2+6*nodK).toFixed(2)+'deg)';
+  const sw2=74*k,sh2=16*k;
+  o.sh.style.transform='translate('+(x-sw2/2).toFixed(1)+'px,'+(gY-sh2/2).toFixed(1)+'px) scale('+clamp(1-0.008*hop,0.6,1).toFixed(3)+',1)';
+}
+function shotCam(cam,lt,shots){
+  let s=shots[0];
+  for(const q of shots){ if(lt>=q[0]) s=q; }
+  cam.style.transformOrigin='540px 960px';
+  cam.style.transform='translate('+s[2]+'px,'+s[3]+'px) scale('+s[1]+')';
+}
+function el(html,extra){
+  return '<div class="fe" style="'+(extra||'')+'">'+html+'</div>';
+}
+/* bebek flat (nol fitur rupa): badan blob + kepala + paruh + sayap */
+function mkDuck(){
+  return '<div class="fe" style="width:112px;height:96px;">'
+   +'<svg viewBox="0 0 112 96" width="100%" height="100%" style="overflow:visible" xmlns="http://www.w3.org/2000/svg">'
+   +'<line x1="40" y1="82" x2="34" y2="93" stroke="#F58A3D" stroke-width="5" stroke-linecap="round"/>'
+   +'<line x1="66" y1="82" x2="72" y2="93" stroke="#F58A3D" stroke-width="5" stroke-linecap="round"/>'
+   +'<path d="M22 60 q0 -24 30 -24 q36 0 36 24 q0 21 -33 21 q-33 0 -33 -21 Z" fill="#FFD43B" stroke="#FFFFFF" stroke-width="5"/>'
+   +'<circle cx="82" cy="34" r="18" fill="#FFD43B" stroke="#FFFFFF" stroke-width="5"/>'
+   +'<path d="M97 29 l17 5 -17 7 Z" fill="#F58A3D" stroke="#FFFFFF" stroke-width="2"/>'
+   +'<path d="M36 58 q16 -17 36 -8 q-9 15 -36 8 Z" fill="#F5B93B" stroke="#FFFFFF" stroke-width="3"/>'
+   +'</svg></div>';
+}
+/* bola sekolah dua-tone */
+function mkBall(c1,c2){
+  return '<div class="fe" style="width:96px;height:96px;">'
+   +'<svg viewBox="0 0 96 96" width="100%" height="100%" style="overflow:visible" xmlns="http://www.w3.org/2000/svg">'
+   +'<circle cx="48" cy="48" r="42" fill="'+c1+'" stroke="#FFFFFF" stroke-width="6"/>'
+   +'<path d="M20 24 q28 -18 56 0 q-14 22 0 44 q-28 14 -56 0 q14 -22 0 -44 Z" fill="'+c2+'" opacity=".55"/></svg></div>';
+}
+const GY6=1150;
+
+/* ---------- FILM 1: GERBANG SEKOLAH AKIOMIDA (m0). SERIAL: S1 wide gerbang, KIKI
+   berjalan membawa bola di atas kepala lalu set-down squat; S2 medium
+   TATA dan LOLO bergantian angkut bola; S3 wide bola berpop ke barisan,
+   MOMO berlari masuk terakhir; S4 close badge sekolah + semua lompat
+   sorak. ---------- */
+function buildFilm1(m){
+  const TOFF=(m.t0||TM.m[0])-0.15;
+  let h='<div class="cam">';
+  h+=(BGANIME.pagi)();
+  /* gerbang: dua pilar + lengkung + papan nama + tiang bendera */
+  h+=el('<svg viewBox="0 0 760 560" width="760" height="560" style="overflow:visible" xmlns="http://www.w3.org/2000/svg">'
+     +'<rect x="30" y="120" width="86" height="430" rx="24" fill="#F0417C" stroke="#FFFFFF" stroke-width="6"/>'
+     +'<rect x="644" y="120" width="86" height="430" rx="24" fill="#F0417C" stroke="#FFFFFF" stroke-width="6"/>'
+     +'<path d="M20 150 Q380 -70 740 150 L740 210 Q380 -10 20 210 Z" fill="#3D8BE8" stroke="#FFFFFF" stroke-width="6"/>'
+     +'<rect x="220" y="52" width="320" height="86" rx="43" fill="#FFFFFF" stroke="#F0417C" stroke-width="6"/>'
+     +'<text x="380" y="110" text-anchor="middle" font-size="48" font-weight="800" fill="#F0417C">AKIOMIDA</text>'
+     +'</svg>','width:760px;height:560px;');
+  h+=el('<svg viewBox="0 0 40 470" width="40" height="470"><line x1="20" y1="20" x2="20" y2="460" stroke="#1F7A5C" stroke-width="9" stroke-linecap="round"/></svg>','width:40px;height:470px;');
+  h+=el('<svg viewBox="0 0 96 96" width="96" height="96" style="overflow:visible" xmlns="http://www.w3.org/2000/svg">'
+     +'<path d="M6 16 h62 l-19 23 19 23 h-62 Z" fill="#FFC94D" stroke="#4A3728" stroke-width="2"/></svg>','width:96px;height:96px;');
+  /* tiga anak blok + MOMO (7 parts x 4) */
+  h+=mkBlocky('KIKI',380)+mkBlocky('TATA',380)+mkBlocky('LOLO',380)+mkBlocky('MOMO',300);
+  /* tiga bola diangkut + tiga bola berpop ke barisan */
+  for(let j=0;j<3;j++)h+=mkBall(PAL[j%5],'#FFFFFF');
+  for(let j=0;j<3;j++)h+=mkBall(PAL[(j+2)%5],'#FFFFFF');
+  /* badge sekolah + teks dunia */
+  h+=el('<svg viewBox="0 0 220 220" width="220" height="220" style="overflow:visible" xmlns="http://www.w3.org/2000/svg">'
+     +'<circle cx="110" cy="110" r="100" fill="#FFC94D"/><circle cx="110" cy="110" r="100" fill="none" stroke="#FFFFFF" stroke-width="7" opacity=".75"/>'
+     +'<text x="110" y="124" text-anchor="middle" font-size="34" font-weight="800" fill="#FFFFFF">AKIOMIDA</text></svg>',
+     'width:220px;height:220px;');
+  h+=el('<div style="font-size:58px;font-weight:800;color:#2E3A28;text-shadow:0 2px 0 #FFFFFF,0 0 26px rgba(255,255,255,.9);white-space:nowrap;">AYO HITUNG BARENG, ANAK HEBAT!</div>','width:1000px;text-align:center;');
+  h+='</div>';
+  const SHOTS=[[0,1.06,-10,-6],[3.2,1.16,-80,-30],[6.0,1.02,-15,-8],[8.8,1.22,-170,-78]];
+  return {
+    html:h,
+    mount(root){
+      const E=root.querySelectorAll('.cam > .fe');
+      const G=root.querySelectorAll('.cam > .hsh');
+      const cam=root.querySelector('.cam');
+      const gate=E[0],pole=E[1],flag=E[2];
+      const C=[grabBlocky(E,G,0,3,380),grabBlocky(E,G,1,3,380),
+               grabBlocky(E,G,2,3,380),grabBlocky(E,G,3,3,300)];
+      const carry=[E[27],E[28],E[29]];
+      const popc=[E[30],E[31],E[32]];
+      const badge=E[33];
+      const tworld=E[34];
+      const BX=[250,420,590];
+      const LANEX=[300,470,640];
+      const PLAN=[[0.5,2.4,3.0],[2.6,4.4,5.0],[4.6,6.4,7.0]];
+      return function tick(lt){
+        const T=lt+TOFF;
+        shotCam(cam,lt,SHOTS);
+        const br=1+0.007*Math.sin(T*0.9);
+        gate.style.transform='translate(160px,470px) scale('+br.toFixed(4)+')';
+        pole.style.transform='translate(920px,680px)';
+        flag.style.transform='translate(900px,632px) rotate('+(Math.sin(T*2.7)*7+Math.sin(T*4.3)*3.5).toFixed(2)+'deg)';
+        flag.style.transformOrigin='10% 20%';
+        for(let j=0;j<3;j++){
+          const p=PLAN[j], c=C[j];
+          let st={x:-230,gY:GY6,dir:1,phase:(lt-p[0])*9,walking:false,
+            mode:'idle',hop:0,crouch:0,vis:(lt>=p[0])?1:0};
+          if(lt>=p[0]&&lt<p[1]){
+            st.x=lerpK(-230,LANEX[j],seq(lt,p[0],p[1]));
+            st.walking=true;st.mode='carry';
+          }else if(lt>=p[1]&&lt<p[2]){
+            st.x=LANEX[j];st.crouch=Math.sin(Math.PI*seq(lt,p[1],p[2]));
+            st.mode='carry';
+          }else if(lt<p[0]){
+            st.x=-230;
+          }else if(lt>=p[2]&&lt<8.7){
+            const q=seq(lt,p[2],p[2]+0.5);
+            st.x=lerpK(LANEX[j],LANEX[j]-70,q);st.walking=q<1;
+          }else{
+            st.x=LANEX[j]-100;st.mode='up';
+            st.hop=26*Math.abs(Math.sin(Math.PI*((lt-9.0)/0.45%1)));
+          }
+          tickBlocky(c,T,st);
+          const headTop=GY6-(82+68+18+48)*(380/210);
+          const ck=eio(seq(lt,p[1],p[2]));
+          if(ck<=0){
+            carry[j].style.opacity=((st.x>-140&&st.vis>0)?1:0).toFixed(3);
+            carry[j].style.transform='translate('+(st.x-84).toFixed(1)+'px,'
+              +(headTop-84+4*Math.sin(T*2.1)).toFixed(1)+'px) rotate('
+              +(3*Math.sin(T*2.1)).toFixed(2)+'deg)';
+          }else{
+            carry[j].style.opacity='1';
+            const fx=lerpK(st.x-84,BX[j]-84,ck);
+            const fy=lerpK(headTop-84,980,ck);
+            carry[j].style.transform='translate('+fx.toFixed(1)+'px,'+fy.toFixed(1)+'px) rotate('+(3*(1-ck)).toFixed(2)+'deg)';
+          }
+        }
+        /* MOMO berlari masuk terakhir lalu sorak */
+        {
+          const c=C[3];
+          let st={x:-260,gY:GY6,dir:1,phase:(lt-6.6)*13,walking:false,
+            mode:'idle',hop:0,crouch:0,vis:(lt>=6.6)?1:0};
+          if(lt>=6.6&&lt<8.6){st.x=lerpK(-260,790,seq(lt,6.6,8.6));st.walking=true;}
+          else if(lt>=8.6){st.x=790;st.mode='up';
+            st.hop=20*Math.abs(Math.sin(Math.PI*((lt-9.0)/0.4%1)));}
+          tickBlocky(c,T,st);
+        }
+        /* tiga bola berpop ke barisan */
+        for(let j2=0;j2<3;j2++){
+          const q=backOut(seq(lt,7.2+j2*0.14,7.75+j2*0.14));
+          popc[j2].style.opacity=q.toFixed(3);
+          popc[j2].style.transform='translate('+(BX[j2]+150)+'px,'+(1030-60*(1-q)).toFixed(1)+'px) scale('+(0.5+0.5*q).toFixed(3)+')';
+        }
+        /* badge sekolah pop */
+        const kb=backOut(seq(lt,8.9,9.45));
+        const pulse=lt>9.5?(1+0.02*Math.sin(T*2.3)):0;
+        badge.style.opacity=clamp(kb*1.6,0,1).toFixed(3);
+        badge.style.transform='translate(770px,540px) scale('+((0.3+0.7*kb)*(1+pulse)).toFixed(3)+')';
+        const kt=eio(seq(lt,1.2,1.8));
+        tworld.style.opacity=kt.toFixed(3);
+        tworld.style.transform='translate(40px,'+(1200+10*(1-kt)+2.5*Math.sin(T*0.8)).toFixed(1)+'px)';
+      };
+    }
+  };
+}
+/* ---------- SERI AKIOMIDA: ANGKA DAN LAMBANG BILANGAN (3 part, Sekolah Akiomida) - SISTEM DESAIN CAIR v4 + ANIM v7 ANIME PENUH, produksi 9:16 SAJA. Hukum: NOL raster, NOL zum, NOL kotak; CAPANIME; teks >= 24px; zona bawah aman; semua waktu dari TM. ---------- */
+
+/* ---------- FILM 2: KOLAM BEBEK (m7). SERIAL: S1 wide MOMO berjalan
+   memanggil dan melambai; S2 medium enam bebek berpop satu per satu ke
+   barisan dengan nomor 1-6 menempel berurutan; S3 close stempel ENAM
+   BEBEK diceletukkan, MOMO sorak. ---------- */
+function buildFilm2(m){
+  const TOFF=(m.t0||TM.m[7])-0.15;
+  let h='<div class="cam">';
+  h+=(BGANIME.kolam)();
+  h+=el('<div style="font-size:62px;font-weight:800;color:#2E3A28;letter-spacing:4px;white-space:nowrap;">BEBEK MAWAR BERBARIS</div>','width:1000px;text-align:center;');
+  h+=mkBlocky('MOMO',300)+mkBlocky('TATA',380)+mkBlocky('LOLO',380);
+  for(let j=0;j<6;j++)h+=mkDuck();
+  const numCol=['#F0417C','#3D8BE8','#2FBF8F','#9B7BF5','#F58A3D','#B87503'];
+  for(let j=0;j<6;j++){
+    h+=el('<svg viewBox="0 0 120 120" width="120" height="120" style="overflow:visible" xmlns="http://www.w3.org/2000/svg">'
+       +'<circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="'+numCol[j]+'" stroke-width="7"/>'
+       +'<text x="60" y="78" text-anchor="middle" font-size="54" font-weight="800" fill="#2E3A28">'+(j+1)+'</text></svg>',
+       'width:120px;height:120px;');
+  }
+  h+=el('<svg viewBox="0 0 560 78" width="560" height="78" style="overflow:visible" xmlns="http://www.w3.org/2000/svg">'
+     +'<rect x="5" y="6" width="550" height="66" rx="33" fill="#2FBF8F"/>'
+     +'<text x="280" y="50" text-anchor="middle" font-size="40" font-weight="800" fill="#FFFFFF">ENAM BEBEK!</text></svg>',
+     'width:560px;height:78px;');
+  h+='</div>';
+  const SHOTS=[[0,1.05,-12,-8],[2.6,1.16,-130,-44],[5.2,1.18,-90,-60]];
+  return {
+    html:h,
+    mount(root){
+      const E=root.querySelectorAll('.cam > .fe');
+      const G=root.querySelectorAll('.cam > .hsh');
+      const cam=root.querySelector('.cam');
+      const title=E[0];
+      const MOMO=grabBlocky(E,G,0,1,300);
+      const TATA=grabBlocky(E,G,1,1,380);
+      const LOLO=grabBlocky(E,G,2,1,380);
+      const ducks=[];for(let j=0;j<6;j++)ducks.push(E[19+j]);
+      const nums=[];for(let j=0;j<6;j++)nums.push(E[25+j]);
+      const stamp=E[31];
+      const DX=[250,360,470,580,690,800];
+      return function tick(lt){
+        const T=lt+TOFF;
+        shotCam(cam,lt,SHOTS);
+        const kt=eio(seq(lt,0.25,0.75));
+        title.style.opacity=(kt).toFixed(3);
+        title.style.transform='translate(40px,'+(236+16*(1-kt)).toFixed(1)+'px)';
+        /* MOMO: jalan memanggil, lambai sepanjang suaranya */
+        {
+          let st={x:-220,gY:GY6,dir:1,phase:(lt-0.3)*9,walking:false,
+            mode:'idle',hop:0,crouch:0,vis:(lt>=0.3)?1:0};
+          if(lt>=0.3&&lt<1.6){st.x=lerpK(-220,150,seq(lt,0.3,1.6));st.walking=true;}
+          else if(lt>=1.6&&lt<5.4){st.x=150;st.mode='wave';}
+          else if(lt>=5.4){st.x=150;st.mode='up';
+            st.hop=18*Math.abs(Math.sin(Math.PI*((lt-5.8)/0.4%1)));}
+          tickBlocky(MOMO,T,st);
+        }
+        /* TATA dan LOLO masuk dari kiri, menunjuk barisan, lalu sorak */
+        {
+          let st={x:-260,gY:GY6,dir:1,phase:(lt-1.4)*9,walking:false,
+            mode:'idle',hop:0,crouch:0,vis:(lt>=1.4)?1:0};
+          if(lt>=1.4&&lt<3.0){st.x=lerpK(-260,330,seq(lt,1.4,3.0));st.walking=true;}
+          else if(lt>=3.0&&lt<4.9){st.x=330;st.mode='point';st.pointDir=1;}
+          else if(lt>=4.9){st.x=330;st.mode='up';
+            st.hop=20*Math.abs(Math.sin(Math.PI*((lt-5.3)/0.42%1)));}
+          tickBlocky(TATA,T,st);
+        }
+        {
+          let st={x:-360,gY:GY6,dir:1,phase:(lt-1.7)*9,walking:false,
+            mode:'idle',hop:0,crouch:0,vis:(lt>=1.7)?1:0};
+          if(lt>=1.7&&lt<3.3){st.x=lerpK(-360,450,seq(lt,1.7,3.3));st.walking=true;}
+          else if(lt>=3.3&&lt<4.9){st.x=450;st.mode='nod';}
+          else if(lt>=4.9){st.x=450;st.mode='up';
+            st.hop=20*Math.abs(Math.sin(Math.PI*((lt-5.4)/0.42%1)));}
+          tickBlocky(LOLO,T,st);
+        }
+        /* enam bebek berpop satu per satu (dipanggil MOMO) */
+        for(let j=0;j<6;j++){
+          const q=backOut(seq(lt,1.6+j*0.42,2.15+j*0.42));
+          ducks[j].style.opacity=q.toFixed(3);
+          ducks[j].style.transform='translate('+DX[j]+'px,'+(1010-64*(1-q)+4*Math.sin(T*2.2+j)).toFixed(1)+'px) scale('+(0.55+0.45*q).toFixed(3)+')';
+        }
+        /* nomor 1-6 menempel berurutan di atas bebek (hitung sambil
+           tunjuk - pasangan 1 bebek 1 angka) */
+        for(let j=0;j<6;j++){
+          const q=eio(seq(lt,2.1+j*0.42,2.65+j*0.42));
+          nums[j].style.opacity=q.toFixed(3);
+          nums[j].style.transform='translate('+(DX[j]-4)+'px,'+(880-26*(1-q)).toFixed(1)+'px) scale('+(0.4+0.6*q).toFixed(3)+')';
+        }
+        /* stempel ENAM BEBEK */
+        const kb=backOut(seq(lt,5.3,5.85));
+        const pulse=lt>6.0?(1+0.025*Math.sin(T*2.4)):0;
+        stamp.style.opacity=kb.toFixed(3);
+        stamp.style.transform='translate(260px,620px) scale('+((0.3+0.7*kb)*(1+pulse)).toFixed(3)+')';
+      };
+    }
+  };
+}
+
+/* ---------- FILM 3: KONSER ANGKA (m13). SERIAL: S1 wide panggung kecil
+   dengan bendera, KIKI di tengah melambai; S2 medium TATA LOLO BOBI
+   naik panggung berjalan; S3 medium angka 1-5 pop besar berurutan (LAGU
+   BERHITUNG); S4 close teks lagu + semua lompat sorak + konfeti. ---------- */
+function buildFilm3(m){
+  const TOFF=(m.t0||TM.m[13])-0.15;
+  let h='<div class="cam">';
+  h+=(BGANIME.taman)();
+  h+=el('<div style="font-size:86px;font-weight:800;color:#2E3A28;letter-spacing:4px;white-space:nowrap;">LAGU BERHITUNG</div>','width:1000px;text-align:center;');
+  /* panggung + bendera bunting */
+  h+=el('<svg viewBox="0 0 900 260" width="900" height="260" style="overflow:visible" xmlns="http://www.w3.org/2000/svg">'
+     +'<rect x="20" y="120" width="860" height="120" rx="30" fill="#F0417C" stroke="#FFFFFF" stroke-width="7"/>'
+     +'<rect x="20" y="120" width="860" height="34" rx="17" fill="#FF7A9C" opacity=".6"/></svg>',
+     'width:900px;height:260px;');
+  let bunt='<svg viewBox="0 0 900 90" width="900" height="90" style="overflow:visible" xmlns="http://www.w3.org/2000/svg">'
+     +'<path d="M10 20 q220 60 440 0 q220 60 440 0" fill="none" stroke="#8A5A28" stroke-width="5"/>';
+  const bcol=['#F0417C','#FFC94D','#2FBF8F','#3D8BE8','#9B7BF5'];
+  for(let j=0;j<10;j++){
+    bunt+='<path d="M'+(60+j*82)+' 26 l40 0 -20 46 Z" fill="'+bcol[j%5]+'" stroke="#FFFFFF" stroke-width="2"/>';
+  }
+  bunt+='</svg>';
+  h+=el(bunt,'width:900px;height:90px;');
+  h+=mkBlocky('KIKI',380)+mkBlocky('TATA',380)+mkBlocky('LOLO',380)+mkBlocky('BOBI',300)+mkBlocky('MOMO',300);
+  for(let j=0;j<5;j++){
+    h+=el('<svg viewBox="0 0 150 150" width="150" height="150" style="overflow:visible" xmlns="http://www.w3.org/2000/svg">'
+       +'<circle cx="75" cy="75" r="68" fill="'+PAL[j%5]+'"/>'
+       +'<circle cx="75" cy="75" r="68" fill="none" stroke="#FFFFFF" stroke-width="6" opacity=".8"/>'
+       +'<text x="75" y="97" text-anchor="middle" font-size="66" font-weight="800" fill="#FFFFFF">'+(j+1)+'</text></svg>',
+       'width:150px;height:150px;');
+  }
+  h+=el('<div style="font-size:56px;font-weight:800;color:#F0417C;text-shadow:0 2px 0 #FFFFFF,0 0 26px rgba(255,255,255,.9);white-space:nowrap;">SATU DUA TIGA EMPAT LIMA!</div>','width:1000px;text-align:center;');
+  for(let j=0;j<8;j++)h+=el('<svg viewBox="0 0 40 40" width="40" height="40"><circle cx="20" cy="20" r="9" fill="'+PAL[j%5]+'"/></svg>','width:40px;height:40px;');
+  h+='</div>';
+  const SHOTS=[[0,1.05,-12,-8],[2.8,1.15,-90,-30],[5.0,1.06,-20,-12],[7.6,1.2,-170,-76]];
+  return {
+    html:h,
+    mount(root){
+      const E=root.querySelectorAll('.cam > .fe');
+      const G=root.querySelectorAll('.cam > .hsh');
+      const cam=root.querySelector('.cam');
+      const title=E[0],stage=E[1],bunt=E[2];
+      const KIKI=grabBlocky(E,G,0,3,380),TATA=grabBlocky(E,G,1,3,380),
+            LOLO=grabBlocky(E,G,2,3,380),BOBI=grabBlocky(E,G,3,3,300),
+            MOMO=grabBlocky(E,G,4,3,300);
+      const nums=[];for(let j=0;j<5;j++)nums.push(E[33+j]);
+      const song=E[38];
+      const dots=[];for(let j=0;j<8;j++)dots.push(E[39+j]);
+      const NGX=[240,400,560,720,880];
+      return function tick(lt){
+        const T=lt+TOFF;
+        shotCam(cam,lt,SHOTS);
+        const kt=eio(seq(lt,0.25,0.75));
+        title.style.opacity=kt.toFixed(3);
+        title.style.transform='translate(40px,'+(236+16*(1-kt)).toFixed(1)+'px)';
+        const bb=6*Math.sin(T*0.85);
+        stage.style.transform='translate(90px,'+(880+bb*0.5).toFixed(1)+'px)';
+        bunt.style.transform='translate(90px,'+(330+bb*0.7).toFixed(1)+'px)';
+        /* KIKI: pembicara lagu - lambai terus di tengah, lalu lompat sorak */
+        {
+          let st={x:-220,gY:GY6,dir:1,phase:(lt-0.4)*9,walking:false,
+            mode:'idle',hop:0,crouch:0,vis:(lt>=0.4)?1:0};
+          if(lt>=0.4&&lt<1.6){st.x=lerpK(-220,530,seq(lt,0.4,1.6));st.walking=true;}
+          else if(lt>=1.6&&lt<6.4){st.x=530;st.mode='wave';}
+          else if(lt>=6.4){st.x=530;st.mode='up';
+            st.hop=26*Math.abs(Math.sin(Math.PI*((lt-6.8)/0.45%1)));}
+          tickBlocky(KIKI,T,st);
+        }
+        /* TATA LOLO BOBI naik panggung berjalan lalu sorak */
+        const crew=[[TATA,300,0.9],[LOLO,700,1.2],[BOBI,850,1.5]];
+        for(const [c,tx,t0] of crew){
+          let st={x:tx>500?1290:-280,gY:GY6,dir:tx>500?-1:1,
+            phase:(lt-t0)*9,walking:false,mode:'idle',hop:0,crouch:0,
+            vis:(lt>=t0)?1:0};
+          if(lt>=t0&&lt<t0+1.8){st.x=lerpK(tx>500?1290:-280,tx,seq(lt,t0,t0+1.8));st.walking=true;}
+          else if(lt>=t0+1.8&&lt<6.4){st.x=tx;st.mode='nod';}
+          else if(lt>=6.4){st.x=tx;st.mode='up';
+            st.hop=22*Math.abs(Math.sin(Math.PI*((lt-6.8)/0.45%1)));}
+          tickBlocky(c,T,st);
+        }
+        /* MOMO di sisi panggung ikut mengayun */
+        {
+          let st={x:130,gY:GY6,dir:1,phase:(lt-1.0)*9,walking:false,
+            mode:'idle',hop:0,crouch:0,vis:(lt>=1.0)?1:0};
+          if(lt>=1.0&&lt<2.4){st.x=lerpK(-330,130,seq(lt,1.0,2.4));st.walking=true;}
+          else if(lt>=2.4&&lt<6.4){st.x=130;st.mode='wave';}
+          else if(lt>=6.4){st.x=130;st.mode='up';
+            st.hop=18*Math.abs(Math.sin(Math.PI*((lt-7.0)/0.4%1)));}
+          tickBlocky(MOMO,T,st);
+        }
+        /* angka 1-5 pop besar berurutan (lagu berhitung) */
+        for(let j=0;j<5;j++){
+          const q=backOut(seq(lt,3.0+j*0.55,3.6+j*0.55));
+          nums[j].style.opacity=q.toFixed(3);
+          nums[j].style.transform='translate('+NGX[j]+'px,'+(560-50*(1-q)+6*Math.sin(T*2.2+j*1.3)).toFixed(1)+'px) scale('+(0.5+0.5*q).toFixed(3)+')';
+        }
+        const ks=eio(seq(lt,5.6,6.2));
+        song.style.opacity=ks.toFixed(3);
+        song.style.transform='translate(40px,'+(1160+14*(1-ks)).toFixed(1)+'px)';
+        /* konfeti bulat saat sorak */
+        for(let j2=0;j2<8;j2++){
+          const q=eio(seq(lt,7.8+j2*0.06,8.9+j2*0.06));
+          const ang=j2/8*TAU+0.4;
+          dots[j2].style.opacity=(q<1?1:0).toFixed(3);
+          dots[j2].style.transform='translate('+(500+Math.cos(ang)*150*q-20).toFixed(1)+'px,'+(760+Math.sin(ang)*130*q-20).toFixed(1)+'px) scale('+(0.5+0.7*q).toFixed(3)+')';
+        }
+      };
+    }
+  };
+}
+window.FILMBUILD=[buildFilm1,buildFilm2,buildFilm3];
+/* ---------- SERI AKIOMIDA: ANGKA DAN LAMBANG BILANGAN (3 part, Sekolah Akiomida) - SISTEM DESAIN CAIR v4 + ANIM v7 ANIME PENUH, produksi 9:16 SAJA. Hukum: NOL raster, NOL zum, NOL kotak; CAPANIME; teks >= 24px; zona bawah aman; semua waktu dari TM. ---------- */
+
+/* ---- BGANIME: enam latar anime full-bleed 1080x1920 (SVG, nol raster) ---- */
+function bgCloud(x,y,s){
+  return '<g transform="translate('+x+','+y+') scale('+s+')">'
+   +'<ellipse cx="0" cy="0" rx="95" ry="40" fill="#FFFFFF" stroke="#E8E2D2" stroke-width="4"/>'
+   +'<circle cx="-45" cy="-16" r="30" fill="#FFFFFF" stroke="#E8E2D2" stroke-width="4"/>'
+   +'<circle cx="30" cy="-20" r="38" fill="#FFFFFF" stroke="#E8E2D2" stroke-width="4"/>'
+   +'<rect x="-95" y="-4" width="190" height="42" rx="21" fill="#FFFFFF"/></g>';
+}
+function bgSun(x,y,r){
+  let s='<g transform="translate('+x+','+y+')"><circle r="'+r+'" fill="#FFD43B" stroke="#FFFFFF" stroke-width="6"/>';
+  for(let i=0;i<8;i++){const a=i/8*Math.PI*2;
+    s+='<line x1="'+(Math.cos(a)*(r+14)).toFixed(0)+'" y1="'+(Math.sin(a)*(r+14)).toFixed(0)+'" x2="'+(Math.cos(a)*(r+34)).toFixed(0)+'" y2="'+(Math.sin(a)*(r+34)).toFixed(0)+'" stroke="#FFD43B" stroke-width="7" stroke-linecap="round"/>';}
+  return s+'</g>';
+}
+function bgFlower(x,y,s,col){
+  return '<g transform="translate('+x+','+y+') scale('+s+')">'
+   +'<line x1="0" y1="0" x2="0" y2="-34" stroke="#2E7D32" stroke-width="5" stroke-linecap="round"/>'
+   +'<circle cx="0" cy="-42" r="11" fill="'+col+'"/>'
+   +'<circle cx="-12" cy="-50" r="9" fill="'+col+'"/><circle cx="12" cy="-50" r="9" fill="'+col+'"/>'
+   +'<circle cx="-9" cy="-61" r="8" fill="'+col+'"/><circle cx="9" cy="-61" r="8" fill="'+col+'"/>'
+   +'<circle cx="0" cy="-50" r="6.5" fill="#FFC94D"/></g>';
+}
+function bgTree(x,y,s,col){
+  return '<g transform="translate('+x+','+y+') scale('+s+')">'
+   +'<line x1="0" y1="0" x2="0" y2="-120" stroke="#7A5230" stroke-width="22" stroke-linecap="round"/>'
+   +'<circle cx="0" cy="-165" r="82" fill="'+col+'"/>'
+   +'<circle cx="-58" cy="-120" r="52" fill="'+col+'" opacity=".85"/>'
+   +'<circle cx="58" cy="-125" r="55" fill="'+col+'" opacity=".85"/></g>';
+}
+const BGANIME={
+  /* pagi gerbang sekolah: langit cerah, mentari, awan, pagar putih, bunga */
+  pagi(){let s='<svg viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">';
+    s+='<rect width="1080" height="1150" fill="#DFF2FF"/>';
+    s+=bgSun(170,240,76)+bgCloud(760,220,1.1)+bgCloud(430,380,0.8)+bgCloud(930,470,0.7);
+    s+='<path d="M0 1000 q260 -150 520 -30 q280 -140 560 -10 L1080 1100 L0 1100 Z" fill="#A8E6A0"/>';
+    s+='<path d="M0 1080 q300 -100 620 -10 q240 -80 460 10 L1080 1140 L0 1140 Z" fill="#8FD98F"/>';
+    for(let i=0;i<9;i++){const fx=60+i*118, fy=1096+(i%2)*24;
+      s+='<rect x="'+(fx-38)+'" y="'+fy+'" width="76" height="16" rx="8" fill="#FFFFFF" stroke="#E8E2D2" stroke-width="3"/>'
+       +'<line x1="'+fx+'" y1="'+fy+'" x2="'+fx+'" y2="'+(fy-34)+'" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/>';}
+    s+='<rect y="1140" width="1080" height="780" fill="#BEE8B4"/>';
+    s+='<rect y="1140" width="1080" height="24" fill="#A8D89C"/>';
+    s+=bgFlower(120,1300,1.0,'#F0417C')+bgFlower(230,1240,0.8,'#FFC94D')+bgFlower(940,1290,1.0,'#3D8BE8')+bgFlower(1020,1220,0.8,'#F0417C');
+    return s+'</svg>';},
+  /* kelas sekolah: papan angka, jendela, rak mainan, karpet bulat, banner */
+  kelas(){let s='<svg viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">';
+    s+='<rect width="1080" height="1920" fill="#FAECD4"/>';
+    for(let i=0;i<9;i++){const px=90+i*105;
+      s+='<path d="M'+px+' 150 l44 0 -22 62 Z" fill="'+PAL[i%5]+'"/>';}
+    s+='<rect x="80" y="300" width="440" height="330" rx="20" fill="#2E6B4F" stroke="#FFFFFF" stroke-width="8"/>'
+     +'<text x="300" y="450" text-anchor="middle" font-size="64" font-weight="800" fill="#FFFFFF" opacity=".9">1 2 3</text>'
+     +'<text x="300" y="540" text-anchor="middle" font-size="58" font-weight="800" fill="#FFFFFF" opacity=".75">4 5 6</text>';
+    s+='<rect x="620" y="300" width="380" height="290" rx="18" fill="#CFEFFF" stroke="#FFFFFF" stroke-width="8"/>'
+     +'<line x1="810" y1="300" x2="810" y2="590" stroke="#FFFFFF" stroke-width="8"/><line x1="620" y1="445" x2="1000" y2="445" stroke="#FFFFFF" stroke-width="8"/>';
+    const bl=['#F0417C','#3D8BE8','#FFC94D'];
+    for(let i=0;i<3;i++){const bx=650+i*110;
+      s+='<rect x="'+bx+'" y="700" width="80" height="80" rx="14" fill="'+bl[i]+'" stroke="#FFFFFF" stroke-width="5"/>';}
+    s+='<rect x="620" y="790" width="380" height="22" rx="11" fill="#C98A4B" stroke="#FFFFFF" stroke-width="4"/>'
+     +'<circle cx="690" cy="880" r="46" fill="#9B7BF5" stroke="#FFFFFF" stroke-width="5"/>'
+     +'<path d="M646 880 q44 -40 88 0 Z" fill="#FFFFFF" opacity=".4"/>'
+     +'<rect x="830" y="840" width="130" height="80" rx="12" fill="#2FBF8F" stroke="#FFFFFF" stroke-width="5"/>';
+    s+='<rect y="1180" width="1080" height="740" fill="#E9D6B8"/>';
+    s+='<rect y="1180" width="1080" height="22" fill="#D6BF97"/>';
+    s+='<ellipse cx="540" cy="1420" rx="330" ry="90" fill="#FFE3C2" opacity=".85"/>';
+    return s+'</svg>';},
+  /* taman bermain: perosotan, ayunan, pohon, bunga */
+  taman(){let s='<svg viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">';
+    s+='<rect width="1080" height="1150" fill="#DFF2FF"/>';
+    s+=bgSun(900,250,72)+bgCloud(280,250,1.0)+bgCloud(700,420,0.8);
+    s+='<path d="M0 980 q280 -150 560 -30 q260 -120 520 -10 L1080 1090 L0 1090 Z" fill="#A8E6A0"/>';
+    s+='<rect y="1120" width="1080" height="800" fill="#BEE8B4"/>';
+    s+='<rect y="1120" width="1080" height="24" fill="#A8D89C"/>';
+    s+=bgTree(160,1120,1.0,'#2E6B4F')+bgTree(960,1100,0.85,'#3D8563');
+    /* perosotan */
+    s+='<g stroke="#F58A3D" stroke-width="12" stroke-linecap="round">'
+     +'<line x1="620" y1="1120" x2="700" y2="760"/><line x1="800" y1="1120" x2="740" y2="760"/>'
+     +'<line x1="620" y1="1120" x2="800" y2="1120"/></g>';
+    s+='<path d="M700 770 q180 40 240 300 l-120 10 q-40 -220 -160 -260 Z" fill="#3D8BE8" stroke="#FFFFFF" stroke-width="6"/>';
+    /* ayunan */
+    s+='<g stroke="#F0417C" stroke-width="12" stroke-linecap="round">'
+     +'<line x1="220" y1="1120" x2="300" y2="740"/><line x1="420" y1="1120" x2="340" y2="740"/>'
+     +'<line x1="220" y1="1120" x2="420" y2="1120"/><line x1="300" y1="740" x2="340" y2="740"/></g>';
+    s+='<line x1="292" y1="790" x2="288" y2="960" stroke="#8A5A28" stroke-width="7"/>'
+     +'<line x1="348" y1="790" x2="352" y2="960" stroke="#8A5A28" stroke-width="7"/>'
+     +'<rect x="282" y="956" width="76" height="18" rx="9" fill="#8A5A28"/>';
+    s+=bgFlower(80,1300,0.9,'#F0417C')+bgFlower(180,1240,0.75,'#FFC94D')+bgFlower(560,1290,0.9,'#2FBF8F')+bgFlower(660,1230,0.75,'#F0417C');
+    return s+'</svg>';},
+  /* kolam bebek: kolam blob, teratai, pohon, bunga */
+  kolam(){let s='<svg viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">';
+    s+='<rect width="1080" height="1150" fill="#DFF2FF"/>';
+    s+=bgSun(190,250,74)+bgCloud(760,240,1.05)+bgCloud(430,420,0.8);
+    s+='<path d="M0 1000 q260 -140 520 -30 q280 -130 560 -10 L1080 1090 L0 1090 Z" fill="#A8E6A0"/>';
+    s+='<rect y="1120" width="1080" height="800" fill="#BEE8B4"/>';
+    s+='<rect y="1120" width="1080" height="24" fill="#A8D89C"/>';
+    s+=bgTree(140,1130,0.95,'#2E6B4F')+bgTree(970,1110,0.8,'#3D8563');
+    s+='<path d="M180 1330 q140 -170 360 -120 q280 -60 380 90 q80 120 -60 190 q-260 110 -480 40 q-230 -60 -200 -200 Z" fill="#7EC8E8" stroke="#FFFFFF" stroke-width="8"/>';
+    s+='<ellipse cx="420" cy="1400" rx="80" ry="30" fill="#2FBF8F" opacity=".8"/>'
+     +'<ellipse cx="720" cy="1470" rx="70" ry="26" fill="#2FBF8F" opacity=".7"/>'
+     +'<ellipse cx="560" cy="1350" rx="55" ry="20" fill="#57D6A5" opacity=".8"/>';
+    s+=bgFlower(90,1420,0.9,'#F0417C')+bgFlower(1000,1400,0.9,'#FFC94D')+bgFlower(180,1600,0.8,'#3D8BE8')+bgFlower(930,1580,0.8,'#F0417C');
+    return s+'</svg>';},
+  /* ruang makan sekolah: meja panjang, bangku kecil, rak kue, banner */
+  ruangmakan(){let s='<svg viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">';
+    s+='<rect width="1080" height="1920" fill="#FAECD4"/>';
+    for(let i=0;i<9;i++){const px=90+i*105;
+      s+='<path d="M'+px+' 150 l44 0 -22 62 Z" fill="'+PAL[i%5]+'"/>';}
+    s+='<rect x="90" y="330" width="400" height="300" rx="18" fill="#CFEFFF" stroke="#FFFFFF" stroke-width="8"/>'
+     +'<line x1="290" y1="330" x2="290" y2="630" stroke="#FFFFFF" stroke-width="8"/><line x1="90" y1="480" x2="490" y2="480" stroke="#FFFFFF" stroke-width="8"/>';
+    s+='<rect x="640" y="360" width="340" height="200" rx="16" fill="#FFFFFF" stroke="#FFC94D" stroke-width="7"/>'
+     +'<text x="810" y="450" text-anchor="middle" font-size="38" font-weight="800" fill="#F0417C">KUE AKIOMIDA</text>'
+     +'<text x="810" y="510" text-anchor="middle" font-size="30" font-weight="700" fill="rgba(46,58,40,.6)">satu untuk satu anak</text>';
+    s+='<rect y="1180" width="1080" height="740" fill="#E9D6B8"/>';
+    s+='<rect y="1180" width="1080" height="22" fill="#D6BF97"/>';
+    s+='<rect x="120" y="900" width="840" height="150" rx="24" fill="#C98A4B" stroke="#FFFFFF" stroke-width="7"/>'
+     +'<line x1="200" y1="1050" x2="200" y2="1160" stroke="#8A5A28" stroke-width="16"/>'
+     +'<line x1="880" y1="1050" x2="880" y2="1160" stroke="#8A5A28" stroke-width="16"/>';
+    for(let i=0;i<3;i++){const sx=300+i*240;
+      s+='<rect x="'+(sx-55)+'" y="1240" width="110" height="24" rx="12" fill="#F58A3D" stroke="#FFFFFF" stroke-width="4"/>'
+       +'<line x1="'+(sx-40)+'" y1="1264" x2="'+(sx-40)+'" y2="1330" stroke="#F58A3D" stroke-width="12"/>'
+       +'<line x1="'+(sx+40)+'" y1="1264" x2="'+(sx+40)+'" y2="1330" stroke="#F58A3D" stroke-width="12"/>';}
+    return s+'</svg>';},
+  /* sore taman: langit hangat, mentari rendah, pohon, bunga */
+  sore(){let s='<svg viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">';
+    s+='<rect width="1080" height="1150" fill="#FFE3C2"/>';
+    s+='<circle cx="760" cy="900" r="148" fill="#FFC94D" stroke="#FFFFFF" stroke-width="8"/>';
+    s+=bgCloud(240,320,1.0)+bgCloud(880,480,0.8);
+    s+='<path d="M0 980 q300 -170 620 -30 q260 -120 460 10 L1080 1120 L0 1120 Z" fill="#E8B26B"/>';
+    s+='<path d="M0 1090 q340 -120 700 -10 q200 -80 380 20 L1080 1180 L0 1180 Z" fill="#D19A54"/>';
+    s+=bgTree(210,1080,1.05,'#2E6B4F');
+    s+='<rect y="1170" width="1080" height="750" fill="#C98A4B"/>';
+    s+='<rect y="1170" width="1080" height="22" fill="#B3793E"/>';
+    s+=bgFlower(100,1330,0.9,'#FFC94D')+bgFlower(960,1310,0.9,'#F0417C')+bgFlower(200,1560,0.8,'#FFFFFF')+bgFlower(880,1540,0.8,'#FFC94D');
+    return s+'</svg>';}
+};
+
+/* ---- pembuat properti (SVG kecil; posisi dikendalikan tickScene) ---- */
+function pNum(txt,col,r,fs){
+  fs=fs||60;
+  return '<div class="fe" style="width:'+(r*2)+'px;height:'+(r*2)+'px;"><svg viewBox="0 0 '+r*2+' '+r*2+'" width="100%" height="100%" style="overflow:visible" xmlns="http://www.w3.org/2000/svg">'
+   +'<circle cx="'+r+'" cy="'+r+'" r="'+(r-6)+'" fill="#FFFFFF" stroke="'+col+'" stroke-width="8"/>'
+   +'<text x="'+r+'" y="'+(r+fs*0.36)+'" text-anchor="middle" font-size="'+fs+'" font-weight="800" fill="#2E3A28">'+txt+'</text></svg></div>';
+}
+function pSolid(txt,col,r,fs){
+  fs=fs||62;
+  return '<div class="fe" style="width:'+(r*2)+'px;height:'+(r*2)+'px;"><svg viewBox="0 0 '+r*2+' '+r*2+'" width="100%" height="100%" style="overflow:visible" xmlns="http://www.w3.org/2000/svg">'
+   +'<circle cx="'+r+'" cy="'+r+'" r="'+(r-6)+'" fill="'+col+'" stroke="#FFFFFF" stroke-width="7"/>'
+   +'<text x="'+r+'" y="'+(r+fs*0.36)+'" text-anchor="middle" font-size="'+fs+'" font-weight="800" fill="#FFFFFF">'+txt+'</text></svg></div>';
+}
+function pBoard(txt,w,col,fs){
+  fs=fs||40;
+  const h2=fs+56;
+  return '<div class="fe" style="width:'+w+'px;height:'+h2+'px;"><svg viewBox="0 0 '+w+' '+h2+'" width="100%" height="100%" style="overflow:visible" xmlns="http://www.w3.org/2000/svg">'
+   +'<rect x="5" y="5" width="'+(w-10)+'" height="'+(h2-10)+'" rx="26" fill="#FFFFFF" stroke="'+col+'" stroke-width="7"/>'
+   +'<text x="'+(w/2)+'" y="'+(h2/2+fs*0.36)+'" text-anchor="middle" font-size="'+fs+'" font-weight="800" fill="#2E3A28">'+txt+'</text></svg></div>';
+}
+function pStamp(txt,col,fs){
+  fs=fs||38;
+  const w=Math.max(420,txt.length*fs*0.62+120), h2=fs+50;
+  return '<div class="fe" style="width:'+w+'px;height:'+h2+'px;"><svg viewBox="0 0 '+w+' '+h2+'" width="100%" height="100%" style="overflow:visible" xmlns="http://www.w3.org/2000/svg">'
+   +'<rect x="5" y="5" width="'+(w-10)+'" height="'+(h2-10)+'" rx="'+(h2/2-5)+'" fill="'+col+'"/>'
+   +'<text x="'+(w/2)+'" y="'+(h2/2+fs*0.36)+'" text-anchor="middle" font-size="'+fs+'" font-weight="800" fill="#FFFFFF">'+txt+'</text></svg></div>';
+}
+function pPlate(){
+  return '<div class="fe" style="width:130px;height:74px;"><svg viewBox="0 0 130 74" width="100%" height="100%" style="overflow:visible" xmlns="http://www.w3.org/2000/svg">'
+   +'<ellipse cx="65" cy="56" rx="60" ry="15" fill="#FFFFFF" stroke="#D8CBA8" stroke-width="4"/>'
+   +'<path d="M28 52 q37 -44 74 0 Z" fill="#FFC94D" stroke="#FFFFFF" stroke-width="4"/></svg></div>';
+}
+function pQ(){
+  return '<div class="fe" style="width:110px;height:140px;"><svg viewBox="0 0 110 140" width="100%" height="100%" style="overflow:visible" xmlns="http://www.w3.org/2000/svg">'
+   +'<text x="55" y="108" text-anchor="middle" font-size="120" font-weight="800" fill="#F0417C" stroke="#FFFFFF" stroke-width="3">?</text></svg></div>';
+}
+function pHand(){
+  return '<div class="fe" style="width:260px;height:300px;"><svg viewBox="0 0 260 300" width="100%" height="100%" style="overflow:visible" xmlns="http://www.w3.org/2000/svg">'
+   +'<rect x="58" y="150" width="144" height="130" rx="44" fill="#FFD9B8" stroke="#FFFFFF" stroke-width="7"/>'
+   +'<rect x="62" y="40" width="34" height="130" rx="17" fill="#FFD9B8" stroke="#FFFFFF" stroke-width="7"/>'
+   +'<rect x="104" y="16" width="34" height="154" rx="17" fill="#FFD9B8" stroke="#FFFFFF" stroke-width="7"/>'
+   +'<rect x="146" y="30" width="34" height="140" rx="17" fill="#FFD9B8" stroke="#FFFFFF" stroke-width="7"/>'
+   +'<rect x="188" y="70" width="34" height="110" rx="17" fill="#FFD9B8" stroke="#FFFFFF" stroke-width="7"/>'
+   +'<rect x="184" y="216" width="30" height="66" rx="15" fill="#FFD9B8" stroke="#FFFFFF" stroke-width="7" transform="rotate(14 199 216)"/>'
+   +'</svg></div>';
+}
+function pCake(){
+  return '<div class="fe" style="width:150px;height:160px;"><svg viewBox="0 0 150 160" width="100%" height="100%" style="overflow:visible" xmlns="http://www.w3.org/2000/svg">'
+   +'<path d="M40 100 L110 100 L100 152 L50 152 Z" fill="#F58A3D" stroke="#FFFFFF" stroke-width="5"/>'
+   +'<line x1="55" y1="104" x2="52" y2="150" stroke="#FFFFFF" stroke-width="4"/>'
+   +'<line x1="75" y1="104" x2="75" y2="152" stroke="#FFFFFF" stroke-width="4"/>'
+   +'<line x1="95" y1="104" x2="98" y2="150" stroke="#FFFFFF" stroke-width="4"/>'
+   +'<path d="M34 100 q-8 -44 41 -44 q49 0 41 44 Z" fill="#FFC9E0" stroke="#FFFFFF" stroke-width="5"/>'
+   +'<circle cx="75" cy="42" r="13" fill="#F0417C" stroke="#FFFFFF" stroke-width="4"/></svg></div>';
+}
+function pStar(){
+  return '<div class="fe" style="width:130px;height:130px;"><svg viewBox="0 0 130 130" width="100%" height="100%" style="overflow:visible" xmlns="http://www.w3.org/2000/svg">'
+   +'<path d="M65 8 L82 48 L126 52 L93 80 L104 124 L65 100 L26 124 L37 80 L4 52 L48 48 Z" fill="#FFC94D" stroke="#FFFFFF" stroke-width="5"/></svg></div>';
+}
+
+/* ---- pabrik scene: html + mount -> tickScene per frame ---- */
+function mkSceneFactory(cfg){
+  return function(m){
+    const GY=cfg.gY||1160;
+    let back='', front='';
+    const props=(cfg.props||[]).map(p=>Object.assign({fn:'pop',out:9999,wob:0},p));
+    props.forEach(p=>{
+      if(p.front) front+=p.html; else back+=p.html;
+    });
+    const cast=(cfg.cast||[]).map(c=>Object.assign({s:380,dir:1,acts:[]},c));
+    let h='<div class="cam">'+ (BGANIME[cfg.bg]||BGANIME.kelas)() + back;
+    cast.forEach(c=>{ h+=mkBlocky(c.who,c.s); });
+    h+=front+'</div>';
+    return {
+      html:h,
+      mount(root){
+        const E=root.querySelectorAll('.cam > .fe');
+        const G=root.querySelectorAll('.cam > .hsh');
+        const cam=root.querySelector('.cam');
+        const nb=props.filter(p=>!p.front).length;
+        const backEls=[]; for(let i=0;i<nb;i++) backEls.push(E[i]);
+        const castParts=[]; cast.forEach((c,j)=>castParts.push(grabBlocky(E,G,j,nb,c.s)));
+        const frontEls=[]; const nF=props.length-nb;
+        for(let i=0;i<nF;i++) frontEls.push(E[nb+cast.length*6+i]);
+        return function tick(lt){
+          const T=lt+TM.m[cfg.mi];
+          shotCam(cam,lt,cfg.shots||[[0,1.05,-10,-10]]);
+          const stArr=[];
+          cast.forEach((c,j)=>{
+            const parts=castParts[j];
+            let st={x:c.x0,gY:GY,dir:c.dir,phase:(lt-c.t0)*9,walking:false,
+              mode:'idle',hop:0,crouch:0,vis:(lt>=c.t0)?1:0,tossK:0,pointDir:1};
+            if(lt>=c.t0&&lt<c.t1){
+              st.x=lerpK(c.x0,c.x1,seq(lt,c.t0,c.t1)); st.walking=(c.x0!==c.x1);
+            }else if(lt>=c.t1){ st.x=c.x1; }
+            c.acts.forEach(a=>{
+              if(lt>=a[0]&&lt<a[1]){
+                st.mode=a[2];
+                if(a[2]==='point'){st.pointDir=a[3]||1;}
+                if(a[2]==='toss'){st.tossK=eio(seq(lt,a[0],a[0]+0.35));}
+                if(a[2]==='up'||a[2]==='wave'){
+                  st.hop=(a[3]||0)*Math.abs(Math.sin(Math.PI*((lt-a[0])/(a[1]-a[0])*2%1)));
+                }
+              }
+            });
+            stArr.push(st);
+            tickBlocky(parts,T,st);
+          });
+          let bi=0, fi=0;
+          props.forEach(p=>{
+            const el2=p.front? frontEls[fi++] : backEls[bi++];
+            const k=eio(seq(lt,p.t0,p.t1));
+            const ko=clamp(1-seg(lt,p.out,p.out+0.4),0,1);
+            if(!el2) return;
+            let x=p.x, y=p.y, sc=1, rot=0;
+            if(p.fn==='arc'){ x=lerpK(p.x0,p.x,k); y=lerpK(p.y0,p.y,k)-(p.lift||150)*Math.sin(Math.PI*k); sc=0.5+0.5*k; }
+            else if(p.fn==='slide'){ x=lerpK(p.x0,p.x,k); y=p.y; }
+            else if(p.fn==='rise'){ y=p.y+(1-k)*120; sc=0.6+0.4*k; }
+            else if(p.fn==='drop'){ y=p.y-(1-k)*150; sc=0.6+0.4*k; }
+            else { sc=0.3+0.7*backOut(k); }
+            if(k>=1&&p.wob) sc*=1+p.wob*Math.sin(T*2.3+p.x);
+            if(p.follow!=null){
+              const c=cast[p.follow], st=stArr[p.follow];
+              const ht=GY-(82+68+18+48)*(c.s/210);
+              x=st.x+(p.ox||0); y=ht+(p.oy||-70); rot=4*Math.sin(T*2.1);
+            }
+            el2.style.opacity=(k<=0?0:ko).toFixed(3);
+            el2.style.transform='translate('+x.toFixed(1)+'px,'+y.toFixed(1)+'px) scale('+sc.toFixed(3)+')'+(rot?(' rotate('+rot.toFixed(2)+'deg)'):'');
+          });
+        };
+      }
+    };
+  };
+}
+/* rakit 18 scene: film penuh m0/m7/m13 (frag_film) + scene anime baru */
+const CFGS=[{mi:1,bg:'kolam',gY:1210,shots:[[0,1.05,-12,-8],[4.71,1.15,-85,-28]],cast:[{who:'TATA',x0:-220,x1:400,t0:0.41,t1:2.25,acts:[[2.66,10.23,'point',1]]},{who:'LOLO',x0:1300,x1:850,t0:1.13,t1:2.97,dir:-1,acts:[[2.97,10.23,'nod']]},{who:'MOMO',x0:-340,x1:170,t0:1.54,t1:3.38,acts:[[3.58,10.23,'wave']]}],props:[{html:pBoard('BEBEK PAKAI NOMOR!',700,'#F0417C'),x:260,y:560,t0:2.25,t1:2.87,wob:0.02},{html:mkDuck(),x:150,y:760,t0:3.48,t1:3.99,wob:0.02},{html:mkDuck(),x:290,y:730,t0:3.89,t1:4.4,wob:0.02},{html:mkDuck(),x:430,y:760,t0:4.3,t1:4.81,wob:0.02},{html:mkDuck(),x:570,y:730,t0:4.71,t1:5.22,wob:0.02},{html:mkDuck(),x:710,y:760,t0:5.12,t1:5.63,wob:0.02},{html:mkDuck(),x:850,y:730,t0:5.53,t1:6.04,wob:0.02},{html:pQ(),x:920,y:560,t0:6.55,t1:7.06,wob:0.03}]},
+{mi:2,bg:'kelas',gY:1250,shots:[[0,1.05,-12,-8],[4.23,1.14,-80,-26],[7.75,1.08,-30,-14]],cast:[{who:'KIKI',x0:-220,x1:400,t0:0.28,t1:1.55,acts:[[1.83,3.94,'point',1],[4.51,9.72,'up',14]]},{who:'TATA',x0:1300,x1:840,t0:0.7,t1:1.97,dir:-1,acts:[[1.97,5.92,'nod'],[6.06,9.72,'up',14]]},{who:'LOLO',x0:1400,x1:960,t0:0.99,t1:2.25,dir:-1,acts:[[2.25,9.72,'nod']]}],props:[{html:pNum('1','#F0417C',82,58),x:120,y:600,t0:1.83,t1:2.25,wob:0.025},{html:pNum('2','#3D8BE8',82,58),x:310,y:560,t0:2.39,t1:2.82,wob:0.025},{html:pNum('3','#2FBF8F',82,58),x:500,y:600,t0:2.96,t1:3.38,wob:0.025},{html:pNum('4','#9B7BF5',82,58),x:690,y:560,t0:3.52,t1:3.94,wob:0.025},{html:pNum('5','#F58A3D',82,58),x:880,y:600,t0:4.08,t1:4.51,wob:0.025},{html:pBoard('BUKU PAKAI ANGKA HALAMAN!',820,'#2FBF8F',34),x:130,y:640,t0:5.78,t1:6.2,wob:0.02}]},
+{mi:3,bg:'sore',gY:1280,shots:[[0,1.07,-14,-10],[3.31,1.15,-75,-26]],cast:[{who:'LOLO',x0:-220,x1:430,t0:0.37,t1:2.02,acts:[[2.2,7.26,'wave']]},{who:'KIKI',x0:1300,x1:830,t0:0.92,t1:2.57,dir:-1,acts:[[2.57,7.26,'up',14]]},{who:'TATA',x0:-340,x1:170,t0:1.29,t1:2.94,acts:[[3.12,7.26,'nod']]}],props:[{html:pBoard('PAPAN NOMOR RUMAH',780,'#F0417C',34),x:230,y:600,t0:2.39,t1:2.94,out:4.59,fn:'drop',wob:0.02},{html:pBoard('ANGKA ADA DI MANA-MANA!',460,'#FFC94D'),x:310,y:600,t0:4.78,t1:5.33,wob:0.03},{html:pStar(),x:850,y:520,t0:5.51,t1:5.97,wob:0.03}]},
+{mi:4,bg:'kolam',gY:1210,shots:[[0,1.05,-12,-8],[3.35,1.14,-90,-28]],cast:[{who:'BUGU',x0:-220,x1:430,t0:0.29,t1:1.6,acts:[[1.75,5.39,'point',1],[5.54,8.6,'up',16]]},{who:'KIKI',x0:-340,x1:180,t0:0.66,t1:1.97,acts:[[2.11,8.6,'up',16]]},{who:'BOBI',x0:1300,x1:900,t0:0.95,t1:2.26,dir:-1,acts:[[2.26,8.6,'nod']]}],props:[{html:mkDuck(),x:100,y:600,t0:1.6,t1:1.97,wob:0.02},{html:mkDuck(),x:240,y:560,t0:1.97,t1:2.33,wob:0.02},{html:mkDuck(),x:380,y:600,t0:2.33,t1:2.7,wob:0.02},{html:mkDuck(),x:520,y:560,t0:2.7,t1:3.06,wob:0.02},{html:mkDuck(),x:660,y:600,t0:3.06,t1:3.43,wob:0.02},{html:mkDuck(),x:800,y:560,t0:3.43,t1:3.79,wob:0.02},{html:pNum('1','#F0417C',52,40),x:130,y:520,t0:1.9,t1:2.26,wob:0.02},{html:pNum('2','#3D8BE8',52,40),x:270,y:480,t0:2.26,t1:2.62,wob:0.02},{html:pNum('3','#2FBF8F',52,40),x:410,y:520,t0:2.62,t1:2.99,wob:0.02},{html:pNum('4','#9B7BF5',52,40),x:550,y:480,t0:2.99,t1:3.35,wob:0.02},{html:pNum('5','#F58A3D',52,40),x:690,y:520,t0:3.35,t1:3.72,wob:0.02},{html:pNum('6','#B87503',52,40),x:830,y:480,t0:3.72,t1:4.08,wob:0.02},{html:pStamp('BERAPA JUMLAHNYA?','#2FBF8F',42),x:270,y:950,t0:5.1,t1:5.54,wob:0.03}]},
+{mi:5,bg:'sore',gY:1280,shots:[[0,1.05,-12,-8],[4.73,1.14,-80,-26],[9.46,1.16,-40,-30]],cast:[{who:'BUGU',x0:-220,x1:530,t0:0.36,t1:2.18,acts:[[2.36,12.82,'wave']]},{who:'KIKI',x0:1300,x1:870,t0:0.91,t1:2.55,dir:-1,acts:[[2.73,12.82,'wave']]},{who:'TATA',x0:-340,x1:230,t0:1.27,t1:2.91,acts:[[3.09,12.82,'wave']]},{who:'LOLO',x0:1400,x1:1010,t0:1.64,t1:3.27,dir:-1,acts:[[3.46,12.82,'wave']]},{who:'BOBI',x0:-440,x1:60,t0:2,t1:3.64,acts:[[3.82,12.82,'wave',16]]}],props:[{html:pStamp('BESOK: MENULIS BILANGAN BESAR','#3D8BE8',40),x:250,y:560,t0:4,t1:4.55,wob:0.03},{html:pStar(),x:870,y:540,t0:6.37,t1:6.82,wob:0.03},{html:pBoard('ANGKA TEMAN MENULIS KITA',740,'#2FBF8F'),x:170,y:690,t0:8.73,t1:9.28,wob:0.02}]}];
+window.SCENEBUILD=[];
+SCENEBUILD[0]=window.FILMBUILD[2];
+CFGS.forEach(cfg=>{ SCENEBUILD[cfg.mi]=mkSceneFactory(cfg); });
+/* ---------- SERI AKIOMIDA: ANGKA DAN LAMBANG BILANGAN (3 part, Sekolah Akiomida) - SISTEM DESAIN CAIR v4 + ANIM v7 ANIME PENUH, produksi 9:16 SAJA. Hukum: NOL raster, NOL zum, NOL kotak; CAPANIME; teks >= 24px; zona bawah aman; semua waktu dari TM. ---------- */
+const SUBS=TM.subs;
+const SUBS2=SUBS;
+let subIdx=-1;
+const subEl=document.getElementById('sub');
+const subEnEl=document.getElementById('sub_en');
+/* FADE SEQUENCER subtitle: hand-off TEPAT di batas beat - beat lama
+   selesai memudar (0.14s) tepat saat beat baru dimulai, tanpa crossfade
+   (dua teks tidak pernah menumpuk di slot yang sama). */
+function renderSub(t, zoneBusy){
+  if(zoneBusy){ subEl.style.opacity='0'; subIdx=-1; return; }
+  let i=-1;
+  for(let k=0;k<SUBS2.length;k++){ if(t>=SUBS2[k][0]-0.001) i=k; }
+  if(i<0){ subEl.style.opacity='0'; return; }
+  const nxt=i+1<SUBS2.length?SUBS2[i+1][0]:TM.dur;
+  const o=clamp(Math.min(seg(t,SUBS2[i][0],0.22), 1-seg(t,nxt-0.14,0.14)),0,1);
+  if(i!==subIdx){
+    subIdx=i;
+    subEnEl.textContent=SUBS2[i][1];
+  }
+  subEl.style.opacity=(o*0.97).toFixed(3);
+}
+/* ---------- bangun momen dunia (3 scene foto vektor) + 2 poster +
+   intro film (judul + produksi) ---------- */
+/* ANIM v7 ANIME PENUH (L8): SETIAP momen suara = scene film penuh -
+   latar anime, pemeran blok beraksi, properti, shot kamera, CAPANIME.
+   Jendela ketat: mulai 0.15s sebelum suara, selesai 0.35s setelahnya
+   (jeda antar scene = jeda napas ala film). */
+const EVST=[];
+TM.m.forEach(mi=>EVST.push(mi-0.15));
+TM.div.forEach(d=>EVST.push(d[0]));
+TM.flash.forEach(f=>EVST.push(f[0]-0.2));
+TM.posters.forEach(p=>EVST.push(p[0]));
+EVST.push(TM.intro[0][0], TM.intro[1][0], TM.quiz[0], TM.end[0]+0.3, TM.dur);
+function evNext(t0){ let nx=TM.dur; for(const e of EVST){ if(e>t0+0.01&&e<nx) nx=e; } return nx; }
+/* L8 SERIAL FILM: semua lapisan scene HARD-CUT masuk (nol fade masuk),
+   fade keluar 0.18s yang bertumpuk tepat dengan lapisan berikutnya -
+   tidak ada jahitan layar kosong di tengah episode */
+function evWin(a){ return [a, evNext(a+0.1)+0.1]; }
+function hardO(t,a,b){
+  if(t<a||t>b) return 0;
+  return clamp(1-seg(t,b-0.1,0.1),0,1);
+}
+const SCENEW=TM.m.map(mi=>evWin(mi-0.15));
+function capAnime(m){
+  const c=CAST[m.who];
+  if(m.kind==='sticker'){
+    return '<div style="font-size:56px;letter-spacing:.04em;color:'+c.col+'">'+m.stk+'</div>'
+      +'<div style="font-size:34px;font-weight:700;margin-top:12px">'+m.stks+'</div>';
+  }
+  if(m.kind==='photo'){
+    return '<span style="color:'+c.col+'">'+c.name+'</span> · '+m.cap;
+  }
+  const safe=m.text.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+  return '<span class="spk" style="color:'+c.col+'">'+c.name+'</span><br>'+safe;
+}
+const SCENES=TM.m.map((mi,k)=>{
+  const m=MSGS[k];
+  const el=document.createElement('div');
+  el.className='scn';
+  const F=window.SCENEBUILD[k](m);
+  el.innerHTML=F.html
+    +'<div class="scap">'+capAnime(m)+'</div>';
+  document.getElementById('scenes').appendChild(el);
+  return {el,scap:el.querySelector('.scap'),win:SCENEW[k],tick:F.mount(el)};
+});
+const POSTERS=TM.posters.map(p=>{
+  const el=document.createElement('div');
+  el.className='pst';
+  el.innerHTML='<svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">'+cfield()
+   +'<path d="M140 330 q240 -130 420 30 q-190 100 -420 -30 Z" fill="#CFEFD9" opacity=".7"/>'
+   +'<path d="M560 1520 q280 -90 360 70 q-190 110 -360 -70 Z" fill="#FFE3D1" opacity=".7"/>'
+   +confettiC([[130,600,14,0],[960,700,14,1],[120,1400,13,2],[980,1500,14,3]])+'</svg>'
+   +'<div class="ptx">'+p[2]+'</div>';
+  document.getElementById('posters').appendChild(el);
+  return {el,tx:el.querySelector('.ptx'),win:evWin(p[0])};
+});
+/* intro film: kartu judul tipografi -> kartu produksi */
+const intro1El=document.createElement('div');
+intro1El.className='pst';
+intro1El.innerHTML='<svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">'+cfield()
+ +'<path d="M120 300 q240 -140 430 20 q-200 110 -430 -20 Z" fill="#CFEFD9" opacity=".75"/>'
+ +'<path d="M540 1560 q300 -100 380 80 q-200 120 -380 -80 Z" fill="#FFE3D1" opacity=".75"/>'
+ +confettiC([[140,560,15,0],[950,660,15,1],[120,1380,14,2],[980,1480,15,3],[520,200,12,4]])+'</svg>'
+ +'<div class="ptx" style="top:40%;font-size:110px">ANGKA<br>MANA-MANA</div>'
+ +'<div class="ttime" style="top:calc(40% + 300px);font-size:38px">PART 3/3 · ANGKA DAN LAMBANG BILANGAN</div>';
+document.getElementById('posters').appendChild(intro1El);
+const introTitleEl=intro1El.querySelector('.ptx');
+const introTagEl=intro1El.querySelector('.ttime');
+const intro2El=document.createElement('div');
+intro2El.className='pst';
+intro2El.innerHTML='<svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">'+cfield()+'</svg>'
+ +'<div class="ptx" style="top:42%;font-size:88px">AKIOMIDA.COM</div>'
+ +'<div class="ttime" style="top:calc(42% + 220px);font-size:34px">SITUS MATEMATIKA KITA SEMUA</div>';
+document.getElementById('posters').appendChild(intro2El);
+const introProdEl=intro2El.querySelector('.ptx');
+const introProdTagEl=intro2El.querySelector('.ttime');
+const I1=TM.intro[0], I2=TM.intro[1];
+const endcEl=document.getElementById('endc');
+const eurlEl=document.getElementById('eurl');
+const etagEl=document.getElementById('etag');
+const fadeEl=document.getElementById('fade');
+const flashEl=document.getElementById('flash');
+const fkickEl=document.getElementById('fkick_t');
+const ftitleEl=document.getElementById('ftitle');
+const fenEl=document.getElementById('fen');
+const fnotesEl=document.getElementById('fnotes');
+const quizEl=document.getElementById('quiz');
+const qkickEl=document.querySelector('.qkick');
+FLASHBODY.forEach(fb=>{
+  fb.fnotes=document.createElement('div');
+  fb.fnotes.style.cssText='display:flex;flex-direction:column;gap:10px;align-items:center;';
+  fb.notes.forEach(n=>{
+    fnotesEl.appendChild(n.el);
+  });
+});
+/* konfeti bulat: 2 burst x 18 partikel lingkaran */
+const BURSTS=TM.bursts.map((b,bi)=>{
+  const parts=[];
+  for(let i=0;i<18;i++){
+    const p=document.createElement('div');
+    p.className='bp';
+    const s=10+Math.round(rnd()*16);
+    p.style.cssText+=`width:${s}px;height:${s}px;left:50%;top:44%;background:${PAL[(i+bi)%5]};`;
+    document.getElementById('burst').appendChild(p);
+    const ang=i/18*Math.PI*2+bi*0.4;
+    const dist=190+ (i%5)*95;
+    parts.push({el:p,ang,dist,dx:Math.cos(ang)*dist,dy:Math.sin(ang)*dist,delay:i*0.016});
+  }
+  return {win:[b[0],b[1]],parts};
+});
+function renderFrame(t){
+  /* ladang warna: drift super pelan */
+  for(const f of FIELDS){
+    f.el.style.transform=`translate(${(Math.sin(t*0.09)*46).toFixed(1)}px,${(Math.cos(t*0.075)*38).toFixed(1)}px)`;
+  }
+  for(const d of DOTS){
+    d.el.style.opacity=(0.5+0.35*Math.sin(t*0.7+d.ph)).toFixed(3);
+    d.el.style.transform=`translate(${(Math.sin(t*0.3+d.ph)*20).toFixed(1)}px,${(Math.cos(t*0.26+d.ph)*16).toFixed(1)}px)`;
+  }
+  /* L8 ANIME PENUH NOL CHAT: lapisan baris melayang dihapus - semua
+     momen suara kini SCENE FILM penuh (lihat SCENES di bawah). */
+  const sceneOn=SCENEW.some(w=>t>=w[0]&&t<=w[1]);
+  /* momen dunia: scene vektor full-bleed (nol raster) */
+  for(const sc of SCENES){
+    const win=sc.win;
+    const o=hardO(t,win[0],win[1]);
+    sc.el.style.opacity=o.toFixed(3);
+    sc.el.style.display=o>0.004?'block':'none';
+    const kb=seg(t,win[0],win[1]-win[0]);
+    sc.el.style.transform=`scale(${(1+0.025*kb).toFixed(4)})`;
+    const k1=eio(clamp(seg(t,win[0]+0.35,0.3),0,1));
+    const kOut=clamp(1-seg(t,win[1]-0.55,0.3),0,1);
+    sc.scap.style.opacity=(k1*kOut).toFixed(3);
+    sc.scap.style.transform=`translateY(${(18*(1-k1)).toFixed(1)}px)`;
+    /* ANIM v5: film bergerak kontinu selama window terbuka */
+    if(sc.tick){ sc.tick(t-win[0]); }
+  }
+  /* poster sinematik + intro film */
+  const POSTALL=POSTERS.concat([
+    {el:intro1El,tx:introTitleEl,tag:introTagEl,win:evWin(I1[0]),fast:true},
+    {el:intro2El,tx:introProdEl,tag:introProdTagEl,win:evWin(I2[0])}
+  ]);
+  for(const p of POSTALL){
+    const win=p.win, df=p.fast?0.08:0.15, dd=p.fast?0.45:0.45;
+    const o=hardO(t,win[0],win[1]);
+    p.el.style.opacity=o.toFixed(3);
+    p.el.style.display=o>0.004?'block':'none';
+    const kb=seg(t,win[0],win[1]-win[0]);
+    p.el.style.transform=`scale(${(1+0.02*kb).toFixed(4)})`;
+    const k1=eio(clamp(seg(t,win[0]+df,dd),0,1));
+    const pOut=clamp(1-seg(t,win[1]-0.5,0.3),0,1);
+    p.tx.style.opacity=(k1*pOut).toFixed(3);
+    p.tx.style.transform=`translateY(${(22*(1-k1)).toFixed(1)}px)`;
+    if(p.tag){
+      p.tag.style.opacity=(eio(clamp(seg(t,win[0]+df+0.15,0.4),0,1))*pOut).toFixed(3);
+      p.tag.style.transform=`translateY(${(14*(1-k1)).toFixed(1)}px)`;
+    }
+  }
+  /* transisi bab: waktu besar + blob daun */
+  TREES.forEach((tr,k)=>{
+    const d0=TM.div[k][0];
+    const w2=evWin(d0);
+    const o=hardO(t,w2[0],w2[1]);
+    tr.el.style.opacity=o.toFixed(3);
+    tr.el.style.display=o>0.004?'block':'none';
+    const k1=eio(seg(t,d0+0.15,0.6));
+    tr.time.style.opacity=k1.toFixed(3);
+    tr.time.style.transform=`translateY(${(20*(1-k1)).toFixed(1)}px)`;
+    tr.lab.style.opacity=eio(seg(t,d0+0.4,0.5)).toFixed(3);
+  });
+  /* diagram menyala CAIR (satu #flash dibagi 3 window: hanya window
+   aktif yang menulis status elemen bersama) */
+  {
+    let activeF=-1, oF=0;
+    for(let fi=0;fi<FLASHBODY.length;fi++){
+      const f=FLASHBODY[fi].f;
+      const w3=evWin(f.t0-0.2);
+      const o=hardO(t,w3[0],w3[1]);
+      if(o>oF){oF=o;activeF=fi;}
+    }
+    if(activeF>=0&&oF>0.004){
+      const fb=FLASHBODY[activeF], f=fb.f;
+      flashEl.style.opacity=oF.toFixed(3);
+      flashEl.style.display='block';
+      const kIn=eio(clamp(seg(t,f.t0-0.2,0.5),0,1));
+      flashEl.style.transform=`scale(${(0.97+0.03*kIn).toFixed(4)})`;
+      fkickEl.textContent=f.kick;
+      ftitleEl.textContent=f.title;
+      fenEl.textContent=f.en;
+      for(let k2=0;k2<FLASHBODY.length;k2++) FLASHBODY[k2].w.style.display=k2===activeF?'flex':'none';
+      /* FADE SEQUENCER flash: masuk stagger pendek, keluar SERENTAK
+         selesai 0.3s sebelum window tutup - tidak ada ghost teks */
+      const fOut=clamp(1-seg(t,f.t1-0.3,0.3),0,1);
+      fkickEl.parentElement.style.opacity=(kIn*fOut).toFixed(3);
+      ftitleEl.style.opacity=(kIn*fOut).toFixed(3);
+      fenEl.style.opacity=(eio(clamp(seg(t,f.t0+0.15,0.4),0,1))*fOut).toFixed(3);
+      fb.lines.forEach((ln,j)=>{ ln.el.style.opacity=(eio(clamp(seg(t,f.t0+0.45+j*0.1,0.4),0,1))*fOut).toFixed(3); });
+      fb.notes.forEach((nn,j)=>{ nn.el.style.opacity=(eio(clamp(seg(t,f.t0+0.7+j*0.1,0.4),0,1))*fOut).toFixed(3); });
+      if(fb.R.kind==='arc'){
+        fb.R.cells.forEach((c,j)=>{
+          const kk=eio(clamp(seg(t,f.t0+0.3+j*0.055,0.4),0,1))*fOut;
+          c.style.opacity=kk.toFixed(3);
+          c.style.transform=`scale(${(0.4+0.6*kk).toFixed(3)})`;
+        });
+      }else if(fb.R.kind==='vote'){
+        const kA=eio(clamp(seg(t,f.t0+0.35,0.5),0,1))*fOut;
+        fb.R.A.b.style.opacity=kA.toFixed(3);
+        fb.R.A.b.style.transform=`scale(${(0.5+0.5*kA).toFixed(3)})`;
+        const kB=eio(clamp(seg(t,f.t0+0.5,0.5),0,1))*fOut;
+        fb.R.B.b.style.opacity=kB.toFixed(3);
+        fb.R.B.b.style.transform=`scale(${(0.5+0.5*kB).toFixed(3)})`;
+      }else{
+        fb.R.wrap.style.opacity=(eio(clamp(seg(t,f.t0+0.35,0.5),0,1))*fOut).toFixed(3);
+      }
+    }else{
+      flashEl.style.opacity='0';
+      flashEl.style.display='none';
+    }
+  }
+  /* kuis lingkaran */
+  {
+    const qw=evWin(TM.quiz[0]);
+    const q0=qw[0], q1=qw[1];
+    const o=hardO(t,q0,q1);
+    quizEl.style.opacity=o.toFixed(3);
+    quizEl.style.display=o>0.004?'block':'none';
+    const k1=eio(seg(t,q0+0.25,0.6));
+    qkickEl.style.opacity=k1.toFixed(3);
+    qhdEl.style.opacity=k1.toFixed(3);
+    QROWS.forEach((r,j)=>{ r.style.opacity=eio(seg(t,q0+0.5+j*0.4,0.55)).toFixed(3); });
+    QOPTS.forEach((c,j)=>{
+      const kk=eio(seg(t,q0+1.1+j*0.09,0.4));
+      c.style.opacity=kk.toFixed(3);
+      c.style.transform=`scale(${(0.4+0.6*kk).toFixed(3)})`;
+    });
+    qnoteEl.style.opacity=eio(seg(t,q0+2.1,0.5)).toFixed(3);
+    const kc=eio(seg(t,q0+2.6,0.5));
+    qctaEl.style.opacity=kc.toFixed(3);
+    qctaEl.style.transform=`translateY(${(14*(1-kc)).toFixed(1)}px)`;
+  }
+  /* konfeti bulat + angka naik */
+  for(const b of BURSTS){
+    for(const p of b.parts){
+      const tt=t-b.win[0]-p.delay;
+      if(tt<0||tt>1.4){ p.el.style.opacity='0'; continue; }
+      const k=eio(seg(tt,0,1.1));
+      p.el.style.opacity=(1-seg(tt,0.9,0.5)).toFixed(3);
+      p.el.style.transform=`translate(${(p.dx*k).toFixed(1)}px,${(p.dy*k-90*k).toFixed(1)}px) scale(${(0.5+0.5*k).toFixed(3)})`;
+    }
+  }
+  for(const r of RISES){
+    let on=false;
+    for(const b of TM.bursts){
+      if(t>=b[0]&&t<=b[1]+0.6){ on=true; }
+    }
+    if(on){
+      r.el.style.opacity=(0.5+0.3*Math.sin(t*1.1+r.ph)).toFixed(3);
+      r.el.style.transform=`translateY(${(-46*(0.5+0.5*Math.sin(t*0.6+r.ph))).toFixed(1)}px)`;
+    }else{
+      r.el.style.opacity='0';
+    }
+  }
+  /* progres titik: terisi mengikuti transisi bab */
+  for(let k=0;k<TM.div.length;k++){
+    PD[k].style.transform=`scale(${clamp(smz(t,TM.div[k][0],0.5),0,1).toFixed(3)})`;
+  }
+  /* subtitle EN mengambang - ARBITER ZONA BAWAH: hanya SATU teks di
+     zona bawah; scene-cap/flash-notes/quiz-note menempati slot, sub
+     mundur total (bukan setengah tampil) */
+  const zoneBusy=sceneOn
+    ||TM.flash.some(w=>t>=w[0]-0.2&&t<=w[1]+0.2)
+    ||(t>=TM.quiz[0]&&t<=TM.quiz[1]);
+  renderSub(t, zoneBusy);
+  /* endcard: lingkaran mark + url, lalu fade ke krem */
+  {
+    const o=clamp(seg(t,TM.end[0],0.7),0,1);
+    endcEl.style.opacity=o.toFixed(3);
+    endcEl.style.display=o>0.004?'block':'none';
+    const k1=eio(seg(t,TM.end[0]+0.35,0.7));
+    eurlEl.style.opacity=k1.toFixed(3);
+    eurlEl.style.transform=`translateY(${(20*(1-k1)).toFixed(1)}px)`;
+    etagEl.style.opacity=eio(seg(t,TM.end[0]+0.75,0.6)).toFixed(3);
+    fadeEl.style.opacity=clamp(seg(t,TM.dur-0.85,0.85),0,1).toFixed(3);
+  }
+}
+
+window.__ready=true;
+</script>
+</body>
+</html>

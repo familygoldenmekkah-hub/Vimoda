@@ -1,0 +1,118 @@
+{
+ "dur": 92.19,
+ "wins": [
+  3.8,
+  2.4,
+  2.4,
+  2.4
+ ],
+ "m": [
+  10.2,
+  21.82,
+  33.56,
+  44.7,
+  62.62,
+  72.58
+ ],
+ "div": [
+  [
+   7.8,
+   "09.30",
+   "LAGU ANGKA"
+  ],
+  [
+   61.47,
+   "09.43",
+   "KUIS BU GURU"
+  ]
+ ],
+ "flash": [
+  [
+   53.32,
+   56.72
+  ]
+ ],
+ "posters": [
+  [
+   57.22,
+   59.82,
+   "ANGKA DI MANA-MANA!"
+  ]
+ ],
+ "subs": [
+  [
+   10.2,
+   "Number song: zero to nine!"
+  ],
+  [
+   21.82,
+   "Ducks wear numbers: one to six!"
+  ],
+  [
+   26.85,
+   "Numbers help us find things!"
+  ],
+  [
+   33.56,
+   "Book pages show digits!"
+  ],
+  [
+   44.7,
+   "House boards show digits everywhere!"
+  ],
+  [
+   62.62,
+   "Match digits with the duck count!"
+  ],
+  [
+   72.58,
+   "Tomorrow: writing big numbers!"
+  ]
+ ],
+ "bursts": [
+  [
+   10.4,
+   13.1
+  ],
+  [
+   44.9,
+   47.6
+  ]
+ ],
+ "quiz": [
+  72.73,
+  81.23
+ ],
+ "end": [
+  87.19,
+  87.39,
+  89.69,
+  90.69
+ ],
+ "ma": [
+  -1.0,
+  -1.0
+ ],
+ "voff": 0.42,
+ "d": [
+  10.368,
+  10.488,
+  9.888,
+  7.32,
+  8.712,
+  13.008
+ ],
+ "intro": [
+  [
+   0.15,
+   4.2
+  ],
+  [
+   4.5,
+   7.6
+  ]
+ ],
+ "photos": [
+  0
+ ]
+}

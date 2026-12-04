@@ -1,0 +1,32 @@
+[p2] 120/3464 frame, 10.9s, avg 91 ms/frame
+[p2] 240/3464 frame, 19.6s, avg 82 ms/frame
+[p2] 360/3464 frame, 26.3s, avg 73 ms/frame
+[p2] 480/3464 frame, 32.4s, avg 68 ms/frame
+[p2] 600/3464 frame, 38.8s, avg 65 ms/frame
+[p2] 720/3464 frame, 45.0s, avg 62 ms/frame
+[p2] 840/3464 frame, 51.1s, avg 61 ms/frame
+[p2] 960/3464 frame, 57.2s, avg 60 ms/frame
+[p2] 1080/3464 frame, 63.4s, avg 59 ms/frame
+[p2] 1200/3464 frame, 69.7s, avg 58 ms/frame
+[p2] 1320/3464 frame, 75.9s, avg 58 ms/frame
+[p2] 1440/3464 frame, 82.0s, avg 57 ms/frame
+[p2] 1560/3464 frame, 88.2s, avg 57 ms/frame
+[p2] 1680/3464 frame, 94.5s, avg 56 ms/frame
+[p2] 1800/3464 frame, 100.9s, avg 56 ms/frame
+[p2] 1920/3464 frame, 109.1s, avg 57 ms/frame
+[p2] 2040/3464 frame, 116.0s, avg 57 ms/frame
+[p2] 2160/3464 frame, 122.2s, avg 57 ms/frame
+[p2] 2280/3464 frame, 128.4s, avg 56 ms/frame
+[p2] 2400/3464 frame, 134.7s, avg 56 ms/frame
+[p2] 2520/3464 frame, 141.0s, avg 56 ms/frame
+[p2] 2640/3464 frame, 147.3s, avg 56 ms/frame
+[p2] 2760/3464 frame, 153.4s, avg 56 ms/frame
+[p2] 2880/3464 frame, 159.6s, avg 55 ms/frame
+[p2] 3000/3464 frame, 165.7s, avg 55 ms/frame
+[p2] 3120/3464 frame, 172.0s, avg 55 ms/frame
+[p2] 3240/3464 frame, 178.1s, avg 55 ms/frame
+[p2] 3360/3464 frame, 184.8s, avg 55 ms/frame
+[p2] SELESAI 3464 frame dalam 190.1s = 55 ms/frame
+audio OK part 2: /tmp/render/audio.wav (115.5s, peak 0.43, voice 7 klip mixed, bed ducking -55%)
+thumb frame 1842
+PART_2_RENDER_DONE

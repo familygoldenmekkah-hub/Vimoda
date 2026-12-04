@@ -1,0 +1,130 @@
+{
+ "dur": 142.29,
+ "wins": [
+  3.8,
+  2.4,
+  2.4,
+  2.4
+ ],
+ "m": [
+  10.2,
+  27.79,
+  33.6,
+  57.99,
+  69.68,
+  82.69,
+  95.4,
+  114.5
+ ],
+ "div": [
+  [
+   7.8,
+   "09.00",
+   "KELAS ANGKA AKIOMIDA"
+  ],
+  [
+   93.0,
+   "09.14",
+   "LATIHAN MENULIS"
+  ]
+ ],
+ "flash": [
+  [
+   50.19,
+   53.59
+  ]
+ ],
+ "posters": [
+  [
+   54.09,
+   56.69,
+   "KENAL ANGKANYA!"
+  ]
+ ],
+ "subs": [
+  [
+   10.2,
+   "Akiomida class of numbers begins!"
+  ],
+  [
+   27.79,
+   "What are digits? Different from numbers?"
+  ],
+  [
+   33.6,
+   "Numbers count things; digits write them!"
+  ],
+  [
+   40.94,
+   "Three is written with digit 3!"
+  ],
+  [
+   57.99,
+   "Digit one: one straight stroke!"
+  ],
+  [
+   69.68,
+   "Digit two: curved like a swan!"
+  ],
+  [
+   82.69,
+   "Swapped digits mean swapped numbers!"
+  ],
+  [
+   95.4,
+   "Practice writing: one, two, three!"
+  ],
+  [
+   114.5,
+   "Digits are the writing of numbers!"
+  ],
+  [
+   136.29,
+   "Next: ten magic digits!"
+  ]
+ ],
+ "bursts": [
+  [
+   58.19,
+   60.89
+  ]
+ ],
+ "quiz": [
+  127.59,
+  136.09
+ ],
+ "end": [
+  137.29,
+  137.49,
+  139.79,
+  140.79
+ ],
+ "ma": [
+  -1.0,
+  -1.0
+ ],
+ "voff": 0.42,
+ "d": [
+  16.344,
+  4.56,
+  15.288,
+  10.44,
+  11.76,
+  8.712,
+  8.496,
+  11.688
+ ],
+ "intro": [
+  [
+   0.15,
+   4.2
+  ],
+  [
+   4.5,
+   7.6
+  ]
+ ],
+ "photos": [
+  0
+ ]
+}
