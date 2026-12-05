@@ -1,0 +1,24 @@
+[p3] 120/2475 frame, 8.7s, avg 72 ms/frame
+[p3] 240/2475 frame, 17.0s, avg 71 ms/frame
+[p3] 360/2475 frame, 23.2s, avg 65 ms/frame
+[p3] 480/2475 frame, 29.4s, avg 61 ms/frame
+[p3] 600/2475 frame, 35.7s, avg 59 ms/frame
+[p3] 720/2475 frame, 42.0s, avg 58 ms/frame
+[p3] 840/2475 frame, 48.3s, avg 57 ms/frame
+[p3] 960/2475 frame, 54.7s, avg 57 ms/frame
+[p3] 1080/2475 frame, 61.1s, avg 57 ms/frame
+[p3] 1200/2475 frame, 67.3s, avg 56 ms/frame
+[p3] 1320/2475 frame, 73.7s, avg 56 ms/frame
+[p3] 1440/2475 frame, 80.1s, avg 56 ms/frame
+[p3] 1560/2475 frame, 86.8s, avg 56 ms/frame
+[p3] 1680/2475 frame, 95.3s, avg 57 ms/frame
+[p3] 1800/2475 frame, 101.6s, avg 56 ms/frame
+[p3] 1920/2475 frame, 107.8s, avg 56 ms/frame
+[p3] 2040/2475 frame, 114.1s, avg 56 ms/frame
+[p3] 2160/2475 frame, 120.3s, avg 56 ms/frame
+[p3] 2280/2475 frame, 126.7s, avg 56 ms/frame
+[p3] 2400/2475 frame, 133.3s, avg 56 ms/frame
+[p3] SELESAI 2475 frame dalam 137.1s = 55 ms/frame
+audio OK part 3: /tmp/render/audio.wav (82.5s, peak 0.43, voice 6 klip mixed, bed ducking -55%)
+thumb frame 1567
+PART_3_RENDER_DONE

@@ -1,0 +1,114 @@
+{
+ "dur": 82.51,
+ "wins": [
+  3.8,
+  2.4,
+  2.4,
+  2.4
+ ],
+ "m": [
+  10.2,
+  20.11,
+  29.95,
+  38.57,
+  56.75,
+  66.45
+ ],
+ "div": [
+  [
+   7.8,
+   "07.32",
+   "GALERI KARTU"
+  ],
+  [
+   55.6,
+   "07.38",
+   "KUIS PAK TULIS"
+  ]
+ ],
+ "flash": [
+  [
+   47.45,
+   50.85
+  ]
+ ],
+ "posters": [
+  [
+   51.35,
+   53.95,
+   "KATA BILANGAN!"
+  ]
+ ],
+ "subs": [
+  [
+   10.2,
+   "Welcome to the Card Gallery!"
+  ],
+  [
+   20.11,
+   "Digit and word together!"
+  ],
+  [
+   24.23,
+   "Read the card out loud!"
+  ],
+  [
+   29.95,
+   "Five says LIMA, six says ENAM!"
+  ],
+  [
+   38.57,
+   "Nine, ten: reading done!"
+  ],
+  [
+   56.75,
+   "Read every card in order!"
+  ],
+  [
+   66.45,
+   "You read and write numbers!"
+  ]
+ ],
+ "bursts": [
+  [
+   30.15,
+   32.85
+  ]
+ ],
+ "quiz": [
+  66.6,
+  75.1
+ ],
+ "end": [
+  77.51,
+  77.71,
+  80.01,
+  81.01
+ ],
+ "ma": [
+  -1.0,
+  -1.0
+ ],
+ "voff": 0.42,
+ "d": [
+  8.664,
+  8.592,
+  7.368,
+  7.584,
+  8.448,
+  9.456
+ ],
+ "intro": [
+  [
+   0.15,
+   4.2
+  ],
+  [
+   4.5,
+   7.6
+  ]
+ ],
+ "photos": [
+  0
+ ]
+}

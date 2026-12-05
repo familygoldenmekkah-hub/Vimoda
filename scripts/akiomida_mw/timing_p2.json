@@ -1,0 +1,124 @@
+{
+ "dur": 109.26,
+ "wins": [
+  3.8,
+  2.4,
+  2.4,
+  2.4
+ ],
+ "m": [
+  10.2,
+  20.79,
+  27.87,
+  35.5,
+  54.89,
+  66.63,
+  83.61
+ ],
+ "div": [
+  [
+   7.8,
+   "07.18",
+   "BENGKEL PENA"
+  ],
+  [
+   52.49,
+   "07.26",
+   "SAAT MENULIS"
+  ]
+ ],
+ "flash": [
+  [
+   44.34,
+   47.74
+  ]
+ ],
+ "posters": [
+  [
+   48.24,
+   50.84,
+   "TULIS RAPI!"
+  ]
+ ],
+ "subs": [
+  [
+   10.2,
+   "Welcome to the Pen Workshop!"
+  ],
+  [
+   20.79,
+   "One: one straight line!"
+  ],
+  [
+   27.87,
+   "Curve first, then a flat line!"
+  ],
+  [
+   30.93,
+   "Slow writing looks neat!"
+  ],
+  [
+   35.5,
+   "Three: two small curves!"
+  ],
+  [
+   54.89,
+   "Write in order, no rushing!"
+  ],
+  [
+   66.63,
+   "If it is crooked, rewrite!"
+  ],
+  [
+   83.61,
+   "Neat numbers are nice to read!"
+  ],
+  [
+   103.26,
+   "Next: number words!"
+  ]
+ ],
+ "bursts": [
+  [
+   35.7,
+   38.4
+  ]
+ ],
+ "quiz": [
+  94.56,
+  103.06
+ ],
+ "end": [
+  104.26,
+  104.46,
+  106.76,
+  107.76
+ ],
+ "ma": [
+  65.63,
+  66.63
+ ],
+ "voff": 0.42,
+ "d": [
+  9.336,
+  5.832,
+  6.384,
+  7.536,
+  10.488,
+  6.384,
+  9.552
+ ],
+ "intro": [
+  [
+   0.15,
+   4.2
+  ],
+  [
+   4.5,
+   7.6
+  ]
+ ],
+ "photos": [
+  0
+ ]
+}

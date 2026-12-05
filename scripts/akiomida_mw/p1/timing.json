@@ -1,0 +1,130 @@
+{
+ "dur": 122.21,
+ "wins": [
+  3.8,
+  2.4,
+  2.4,
+  2.4
+ ],
+ "m": [
+  10.2,
+  21.24,
+  30.27,
+  46.31,
+  58.12,
+  68.25,
+  78.13,
+  96.27
+ ],
+ "div": [
+  [
+   7.8,
+   "07.00",
+   "PERPUSTAKAAN ANGKA"
+  ],
+  [
+   75.73,
+   "07.12",
+   "TEBAK ANGKA HILANG"
+  ]
+ ],
+ "flash": [
+  [
+   38.51,
+   41.91
+  ]
+ ],
+ "posters": [
+  [
+   42.41,
+   45.01,
+   "BACA ANGKANYA!"
+  ]
+ ],
+ "subs": [
+  [
+   10.2,
+   "Welcome to the Number Library!"
+  ],
+  [
+   21.24,
+   "One, two, three: I can read!"
+  ],
+  [
+   30.27,
+   "Four, five, six, read slowly!"
+  ],
+  [
+   46.31,
+   "Seven to ten: reading done!"
+  ],
+  [
+   58.12,
+   "Which number is missing?"
+  ],
+  [
+   62.38,
+   "Reading in order helps us find it!"
+  ],
+  [
+   68.25,
+   "Seven is missing!"
+  ],
+  [
+   78.13,
+   "Numbers are everywhere!"
+  ],
+  [
+   96.27,
+   "Tomorrow: writing numbers!"
+  ],
+  [
+   116.21,
+   "Next: writing numbers!"
+  ]
+ ],
+ "bursts": [
+  [
+   68.45,
+   71.15
+  ]
+ ],
+ "quiz": [
+  107.51,
+  116.01
+ ],
+ "end": [
+  117.21,
+  117.41,
+  119.71,
+  120.71
+ ],
+ "ma": [
+  -1.0,
+  -1.0
+ ],
+ "voff": 0.42,
+ "d": [
+  9.792,
+  7.776,
+  6.936,
+  10.56,
+  8.88,
+  5.88,
+  7.536,
+  9.84
+ ],
+ "intro": [
+  [
+   0.15,
+   4.2
+  ],
+  [
+   4.5,
+   7.6
+  ]
+ ],
+ "photos": [
+  0
+ ]
+}
